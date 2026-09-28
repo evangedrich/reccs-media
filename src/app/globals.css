@@ -69,6 +69,12 @@ body {
 .font-balinese   { font-family: var(--font-noto-balinese),  var(--font-julia-mono), monospace, sans-serif; }
 .font-korean     { font-family: var(--font-noto-korean),    var(--font-julia-mono), monospace, sans-serif; }
 
+/* The unpreloaded full JuliaMono layer, named directly rather than reached through the
+   body stack's unicode-range. Only fontWarmer.tsx uses it: warming by family pulls the
+   face whatever characters the sample happens to contain, where warming through the
+   normal stack would need a sample with a glyph outside the core range to pull anything. */
+.font-julia-full { font-family: var(--font-julia-full), monospace, sans-serif; }
+
 /* Wrap excerpt text in this to render it with the whole, unsubset script fonts instead
    of the title subsets. The .font-<script> classes above are unchanged — this just
    rebinds what their variable points at for the subtree, so checkFont() needs no special

@@ -51,21 +51,100 @@ export const modTradNovels = [
     id: "AFNEMTN",
     title: {original: "የሺንጋ ቃያ", transliteration: "Yä-Šinga Qaya", translation: "Shinega’s Village"},
     author: "Sahle Sellassie",
-    group: {people: "Gurage", language: "Chaha", location: "Central Ethiopia, ET"},
+    group: {people: "Gurage", language: "Chaha", location: "Gurage Zone, ET"},
     info: [
       /* `የሺንጋ መንደር = Yä-Šinga Mändär in standard Amharic`, */
       `Based on the author’s own experiences being brought up in a small town in the Gurage Zone of rural Ethiopia, <i>Shinega’s Village</i> contrasts quiet village life with the intrusive modernity of Addis Ababa. Originally published in 1956 in the Chaha language, the novel was translated into English by Leslau Wolf in 1964.`,
       `<b>SAHLE SELLASSIE BERHANE MARIAM</b> is a Gurage author who has written in the Chaha, Amharic, and English languages. His works include six novels, a memoir, and translations of five Western European classics.`
     ],
     excerpt: [
-      `Kerwege, similarly shaken, stood up, leaned against the wall, and said in a low voice:`,
-      `“Zomo, who told you that I had given birth? Or did the news travel to Atat by the wind?”`,
-      `“My dear, I knew that you were due, and when I reached the village, I heard that you had delivered,” he said. “However, it’s not kind of you to leave so early. Even if you weren’t worried about yourself, you should have thought about this little boy of yours; you caught a cold in the morning!”`,
-      `Kerwege thought it would be cold outside because she had stayed indoors, but it was warm outside. The sky was clear. The grass outside had shaken off the dew and the smell had entered the house and was sweet. But inside the house it was dark. The door was closed so that she and her baby could not see the sun’s rays.`,
-      `It was believed that if the sun’s rays fell on them, they would get sick.`
+      `In the village of Wardéna it was evening. A fire of dry olive wood burned without smoke in the open fireplace in Bala’s house, fiickering and casting shadows upon the round walls. Small calves, hungry for their mothers’ udders, bawled in the stable part of the room, for it was time for the cowherd to drive the village cattle home. In Bala’s house the lowing of the returning cattle could be heard.`,
+      `While Matebet, the maid-servant, rinsed the kettle to prepare evening coffee, Bala’s wife lay on a mat near the fireplace warming herself. She did not feel well; she was far gone in pregnancy, and the birth of the child was expected tonight or tomorrow. Bala sat on the left side of the door, the lower half of which was closed, in the <i>kakat</i>, the part of the big room reserved for the head of the family and for guests. His gourd water-pipe rested on the ground in front of him and he sucked slowly on its wooden tube. As he sat there smoking in silence, he seemed to be pondering whether Kerwagé would give birth to a second daughter, or to a son. Naturally, Bala hoped for a son.`,
+      `Presently, as the cattle neared the house, Bala put down the tube of his pipe. He wrapped a little tobacco in a twist of the fiber of the false-banana plant, pouched it in his right cheek, and went outside to receive his cattle. One of his cows, the white one Gwad, if she was not welcomed with a swallow of tobacco juice would wander on into the darkness as if she had had nothing to eat all day. Her ear had been cut to break her of this habit of wandering, but it had not helped. She was already moving around the house toward the field of false-banana plants when Bala called her by name: Gwad! Gwad! She came back for her tobacco juice.`,
+      `Four of the cattle entered the house, where Matebet led them to their places and tied them. The male servant Atshéwa led Bala’s other cattle to his second house—for Bala was a man of wealth who owned not only two houses but also many head of cattle, only a few of which were pastured with the cattle of the village. Matebet prepared the clay tripod in the fireplace and put the iron kettle on to boil.`,
+      `Bala wrapped himself in his blanket-toga, slipped off his trousers, and lay down in the <i>kakat</i>. His small daughter Theresa came up running and sat down beside him. Bala asked her to rub his back with her little hand. Theresa kissed his cheek. She slid the toga down slightly and started rubbing.`,
+      `Kerwagé’s labor began and she sighed heavily where she lay near the fire. At her daughter’s birth, her labor had been severe and as a result she had used to say that she hoped God would never give her another child. But no one believed that she was sincere, for she did not yet have a son. Matebet, a woman of compassion, heard her mistress’ heavy sighs and in pity laid a curse upon herself, crying: “O mistress, may I suffer in your stead!” For Matebet herself was a mother and knew what labor pains can be.`,
+      `The coffee was ready now and Yibgyeta, a young man whose house was nearby, appeared for the evening gathering for the first time in over two weeks. He entered and greeted the household by saying: “How did you spend the day?” Bala raised his head and said to him:`,
+      `“Is that you, Yibgyeta? Where have you been these days that we haven’t seen you?” Without waiting for an answer, he went on: “Has your wife come back yet or does she still stay away from you?`,
+      `Yibgyeta, shy because of his youth, said, “she came back today.”`,
+      `“So, that’s why you have come to our evening gathering...your wife has returned to you and can watch your house.”`,
+      `While the men conversed, Matebet prepared the coffee. She fetched the fiber base for the kettle and placed the kettle upon it. She washed the black ceramic cups and put them on a wooden tray. Atshéwa, the male servant, who had milked the cows in the other house and given them salt-earth to lick, now joined the gathering. Kerwagé did not move from her place beside the fire and was silent except for occasional sighs. When she was asked if she would take coffee with milk, she refused. But little Theresa said: “There are more than enough cups. Why am I not given my coffee too?”`,
+      `“Child,” Matebet said brusquely, “do you expect to receive coffee before your elders have had their second cup?”`,
+      `Bala, however, sipped a little from his cup and gave the rest to his daughter. “Here, take mine.” Theresa was pleased and took the coffee with a smile.`,
+      `When the coffee-drinking was over. Matebet, agitated by her mistress’ pain and still crying to her in compassion, hastily put the tripod away, carried the coffee kettle into the <i>derar</i>, the storage part of the room separated from the rest by a wooden partition, and put away the cups, the tray, and the kettle-base. Kerwagé now asked that the women of the village be called to act as midwives, and Bala, sure that his wife was in labor, had the ground in the other house prepared with mats and straw so that he might rest there while Kerwagé gave birth. Atshéwa took his spear—for that day a cow had been killed in the neighborhood for a death commemoration, and the hyenas out in the fields could smell the blood and were dangerous. He went to call the women of the east side of the village, while Yibgyeta took his stick and went to call the women of the west side. The women of the village hurried to Kerwagé in their compassion for her, carrying torches of sticks and of broomsage because the night was now pitch black and because of the hyenas. When they arrived, Bala picked up his small daughter, put on his wooden sandals, and went to his other house. Atshéwa and Yibgyeta went with him to keep him company through the night.`,
+      `It was now midnight and everything was quiet. There was no sound of cattle or of goats or donkeys, not even the sound of a cock or a dog, nothing except the blowing wind and now and then the far-away howl of a hyena. One could also hear Kerwagé crying with pain from time to time. When she cried out, the women with her cried too: “O holy Mary, save us!” Bala grew worried but in order to conceal his disturbance, as a man should, he talked of other things. Now and then he caressed the cheek of his little daughter, asleep beside him, with the back of his hand.`,
+      `The hyena made the waiting household very afraid that Kerwagé might die, for the superstition holds that if a hyena howls when someone is sick, then death is near. Atshéwa said: “O hyena, weep for yourself alone!”`,
+      `“Amen,” said Yibgyeta. “Let her weep for only herself.”`,
+      `Bala, being a Cathohc, did not believe in such superstitions and told Atshéwa and Yibgyeta that they were talking nonsense. Deep in his heart, however, he was probably also afraid.`,
+      `At cockcrow there was a new sound from the main house. Matebet, carrying her big knife on her shoulder from fear of the hyenas, came panting to Bala.`,
+      `“Girl, what news do you bring!” cried Bala, afraid that something had happened to his wife.`,
+      `“Master, my mistress has delivered a child!”`,
+      `Bala breathed out his relief like a bellows.`,
+      `“Is it a son or a daughter?”`,
+      `“Master, I don’t know what it is!” She ran back to the main house to ask. On her way, she tripped over a stone but scrambled up unaware that she had fallen. In a moment she returned, panting as before.`,
+      `“Master, you have a son!”`,
+      `For the second time Bala gave thanks to God.`,
+      `Matebet was so excited that Atshéwa and Yibgyeta began to laugh at her and awakened Theresa. Bala picked his daughter up and went back to the other house. Everyone congratulated Kerwagé and then returned home to sleep.`,
+      `During the morning many people came to congratulate her. Zemwet, too, an old friend of Kerwagé’s, came from the village of Atat with her son Degemu, who was about six years old and already a student. She entered the house and went to where Kerwagé lay and kissed her, saying: “May I be split with pain in your stead!” Degemu also kissed Kerwagé, but silently.`,
+      `Pleased with her friend’s coming, Kerwagé with effort sat up and leaned against the wall. In a weak voice she said:`,
+      `“Zemo, who told you that I had given birth? Or did the news travel to Atat by the wind?”`,
+      `“My dear, I knew that you were due, and when I reached the village, I heard that you had delivered. The news has not yet gone so far as Atat.”`,
+      `“And so you have been out early in the cold morning as you should not be. If you don’t think of yourself, you should think of your little son. The cold and dampness will kill him.”`,
+      `Kerwagé had not been outside and thought it was cold, but the sun was bright. The sky was clear. Morning dew fell from the grass in the fields, it penetrated the house, and one could smell it. Inside the house, however, the room was partially dark. The door was just ajar so that the sun could not enter. It was feared that if the sun touched the woman-in-childbed and her baby, they would fall sick.`
     ],
     excerptOrig: [
-      `ሳመናም። ኬርወጌ አበጐዳኽይታ ብትችን ኽይነኽይታ ሳረናም ተፍተተረችም ተድገተረችም መደር ተረሳችም ዘንግር ተሻመኸችም ቾናችምታ የዝምወት በምወተ ቃረኽይታ ተሳረችናም።`,
+      `ድየ አዉዛወዘም። በኸራር ምጀቻ የጠረቅ ዌራ እሳት ጥርጥር ይብር። ያዶተኹና ጡ የዘገዶ ቅሲ መገራ በጋድር ቈመቦም እምቤ ይብሮ። የሬ ዜማንቸ ዮጆ ኧሬአታ ደነገም ያቸን ዀረንም የኸሬ ኧሬ በረቌ ቧ ቲብሮ በቤት በቾኔዬ ቸነም እንዝር ይደርግ።`,
+      `ማተቤት የገፓት ቃዋ ቶሬ በድየ ጀበን ትታጣጣ ኬርወጌ ገገኽይታ አንሳረና የኸሬ በምጃቼ ተገተረችም እሳት ይምወቅና። ንቃር የጥቅያጠችም የኸሬ በኳ በረገ ትጨንቴ ቧርም ይቍሬ። የቤት አበኽይታ ባላ በቃቅት በጂፐ ቾናም የቤት ቈመተታ ብወቅብወቅ ያሜ “እንቁስ መነም በቾኔ” የቤት እመና ኧርች ትጨንቴ ገረድ ባረም ያትያን ቃር ይመስር።`,
+      `ቀሪ በኰሺኧጋ ዮጃሬ ወረጀ ቲቸኖ ባላ ቈመተታ ኦናም ትማባዀ በከብሳሳ ሸፋነረም በከነ ዳንጋታ ሰንጠም ይትቅየፐኖኤ ወጣም። ጓድ ኧራም ተትማባዀ ውጨቶ ባንትቅየፕወሪ ገፓት ገፓት ቴበራም የዋረ ቃር ኸማ የጀግጀግት ይፈካ። አመረታ ይቴንሸ ቧርም እንዝርመታ ባንጭዬ ወፍካ አንች ባረም። ኧዃም ጎነ ዠፐረም ውርግ ቲብር ባላ ጓድ ባረም ጠናንም። ጓድ ያባታ ቃር ቢሰማ የትምባዀ የኸረ ኸማ ኻረም ተዠፐረም። ኧሬ ቤት በትዠፐሮ አንቅየ ማተቤት በመደር መደረዅና ወሰደችም አገደችኖም። በኽማንቅየ ታጣጣን የረፐረ ጀበን ጎንዝየ ጎንዘችም ብሳት ኦናችንም።`,
+      `ባላ ሱሌኧታ ኦጣም ቡሉኮኧታ ተኽተረም በቃቀት ገፍ ባረም። እርስየ ገረደታ ተሬዛ ትትሮጥ ቸነችም በሜየቴ ቾናችም። አባኽይታ “እንዴ ብርስየ ኧጃኽይ ግየሸታ ሟሸን” ባረናም። ኽይትም ያባኽይታ ዳንጋታ ሳምወችንምታ በግየሸታ የረፐረ ቡሉኮ ወስጥ ዠፕወረችንምታ ግየሸታ ሟሶት ቀነሰችም።`,
+      `ኬርወጌ መጥ ቀነሰናም የኸረ በተገተረችም መደር አንኸ ትብር። የተሬዛ የጨነችና ግዝየ መጥ ጀንጅር ቃር አጀገረናም የረፕሬ ተኻንቅየ እግዘር ትከ ኢያቤ ባረችም ተሜናችም ባነ። የርች ወርድየ አነፐረኔ ጭን ተመኛተኽይታ ውረሙ ባረም ያመረና ሰብ አነፐረ።`,
+      `አዶተኽይታ አንኽ ትትብር ሜራ ማተቤት ዋት ዋት ባረችም “አዲ እያ ንትቅየም” ባረችም ትትሰተብ። በኽ በቾናሰብ ኽይት ባንኸሬ የጨነ እሸታ አነፐረ። የመጥ ቡሼነትመታ ጀፐረችም ትኽይን ተኸ ታነ ሰብ እንም ኽይትንያ።`,
+      `ማተቤት ዋት ዋት ትትብርም ታነች ቃዋ ይወጣወ ወቅት ይብግየታ ይውሪ ዮነዀ ኧርች በዄት ሳምተታ የባሌ ዮክየር ቸነም።`,
+      `“ወኼ ዋሪም?” ባረም ቲገባ ባላ ተትገተረወ መደር አንገት ነሳም አዠንምታ፣`,
+      `“ይብግየታንኸዌ በዝ ግብት ኤ ፈካኸም ባነ ኤንማኸ ኢያዥከ?” ቧረንም።`,
+      `ኢብግየታ መልስ ይውኔ ቴቅየም ባላ ደፐረወም ተሳረንም፣`,
+      `“ዛ ምሽራኸ በረቀጠችናኸም ዋረችም ዌ ቸነችንኸም?”`,
+      `ኢብግየታ የዴንግያም ሰብ ኸማ ቲቅመጭም፣`,
+      `“ኧኳ ቸነችም” ቧረንም።`,
+      `ባላ ዠፐረም፣`,
+      `“ኧኳውክየር የቸነኸሽ ተኸ የቸኖ? ቤት ይቅየንኸ ሰብ ነከብኸም?” ቧረንም።`,
+      `ባላ ቲብግየታ ቲትጮዶም ታነቦ ቃዋ ወጣም። ማተቤት ቼፋት ሸችም አቸነችም ጀበን ሰቼ ኦጣችንም። ሲን አጠበችም በሲን ኧጨ ኦናችኖም። ኽም ግዝየ አትሼወ የኻ ቤት ዋጋ በቃጬት አገፓም አነበኖም። ኤወዅና አበኖም ታነ የቃዋ ቸነም ገፓም።`,
+      `ሰብ ተደመደም ቃዋ ቲትቃዊ ኬርወጌ አትቃር አትዝረኸ። “ቃዋ ኤብ የድጉፕወም ያውኸ” ቢዉርያም ኤፐችም።`,
+      `ኻ ጋምወ እርስወት ተሬዛ ዝረክየችም፣`,
+      `“ሲን የሰራኸር ባነሜ ቃዋ የምር ዀነንም?”`,
+      `ማተቤት ጦቅነት ባሪቅ፣`,
+      `“ኼት ቴያሜ ቃዋ ያኽይይውክየቴ” ባረችም አጥራቀረችናም።`,
+      `ባላ ጭን ሰማናምታ የኹት ያዊ የረፐረ ቃዋ ጀምወጐረምታ፣`,
+      `“የኽይ ይዬ ኹታ” ባረናም።`,
+      `ትሬዛ ሳረናም ሙሽርቅ ባረችምታ ያባኽይታ ቃዋ ተቅየፕወረችንም።`,
+      `ተቃውም ቲጀፕወሪ ኬርወጌ ግየሸ ይጠብጠማዬ “የቃያ እሽታ ጥረኒ” ባረችም። ኻ ጋምወ ዛ ሜራ ማተቤት ትትሰተብ ትትሰተብ ጎንዝየኽይታ ከፈረችም ጀበን ደራር ወሰደችንም። ቼፋት ተሲንም መደር መደረዂና ዠፐረችኖም።`,
+      `ባላም ምሽትታ መጥ የጠበጠና ኸማ ባትርጋገጠ እንቅየ “በኻ ቤት ገፍ ኧብርቴ መደር ጨጭኒ” ባረም። ኢብግየታ ጉማታ ጠበጠም የረን ወኸት እሽታ ይጠሬ ቲከራ አትሼወማ ጨዀታ ጠበጠም የተት ቃየ አሽታ ይጠሬ ወንደም።`,
+      `ሰስትራ ቦነኼ የተዝኻር ኧራም አንጪም ባነ። ተኽ የቸነ ደም የሸታና ጐንቸ ሸርሽር ባሮም። ማተቤት እንጪም ኧጀኽይታ ኻ ቤት ትገቤ ሰነፈችምታ ወኼ ተበቸ ባጋተኽይታ ኦናችወም ያባኽታ መደር ትጭየጬ ኻ ቤት ገፓችም።`,
+      `ዝም ተዝም የቃያ እሽታ ኬርወጌ መጥ የጠበጠና ኸማ ቢዩጅየማ ዋትዋት ባረማም ተረሰማም። ኽ ክረ ድየ ኤን ቦኴ ኤትየ ጠነማ የረፐሬ ናሰኸነማ ክፈያ ጠበጠማም ናሰኽነማ ጦት አተከሰማም ቲድራከተማ ቸነማም። የቃያ እሽታ ቲቸነማም ባላ አርስወት ገረደታ ክረታም አፈር ያግዘግዝ የረፐሬ ኰቤኧታ ነቀጠም ኻ ቤተታ ገፓም። አትሼወ ቲብግየታ ተቃያ እሽታ ኧግር በቸነቦ አንቅየ የባላኧጥዋ ይኸረውዬ ተኹት ኻ ቤት ገፓም ቾኖም።`,
+      `ግዝየ ዘፍዊተምወ ቲኸር አፈር ተሰሜ ጭጭ ባረም። ኧሬ ቧ ይብር ቃር ኤነ ፌቅ እማር ይረቊ ቃር ዳር ኤነ። የኵታራ ዌም የግየ ቃር ዳር ኤትሰማ። በቤት ደን በቾኔዬ ጭን እንፋስ ቲረፍስ ቸነም እንዝር ይደርግ።`,
+      `ኬርወጌ መጥ አቸም ቲብስባ አታት ግዝየ ኧከስችም ኧከስችም “እዮ” ባረችም ትቶን ቀሪ ቀሪ ይትሰማ። እዮ በባረችም ቍጥር ተኽይት ያነማ እሽታ ቃረኽነማ ከፍ አመነማም “ማርያም ኤቸዅ” ይብረማ።`,
+      `ባላ የምሽተታ ኦያት በሰማ ቍጥር ኽይን ይጠውጥን። በኸረም ጭን የምስም ኸማ ኤኽይርፕወ ኸማ እንጐድ ጮዳ ይትጮድ። ኧከሰም ኧከሰም በሜየቴ የትገተረች እርስየ ገረደታ ደንጋኽይታ በፍወረጀታ ይሟሽና።`,
+      `ቲትቍሬም ታነዊ በረቌ ጐንቸ አዝማመረም ነቈም። ዝካቲረቍ በቃያ የጮረን ሰብ በረፐረ ይሞቴ ቧርም ይሰርፍዊ። ኬርወጌ መጥ ያጀገረናሜ በቤት እሽታ ተገመያ ንቃር አትጣነቀም።`,
+      `ኻ ጋምወ አትሼወ ቦጣ ኸማ “ጐንቾ የገጋኸ ብኽይ” ቧረንም። ኢብግየታም ቦጣ ኸማ “አሚን የገገታ የብኽይ” ባረም።`,
+      `ባላ ጭን ካቶሊክ የረፐሬ በዝካ ዘንጋ ቤያምር። አትሼወ ቲብግየታ ቲያትሳትቦ ሰማኖምታ “ዛቈርኹም” ባረኖም። በኽይነቴ ጭን የጔታ ዘንጋ ባንኸሬ ኹትም ቲያጣንት አንቸን።`,
+      `ድየ ኵታራ ቲኸር እሽታ በረፐረማፕወ ቤት ጫዉጫው ይውሪ ቃር ተሰማም። ማተቤት ዛ ተበቸኽይታ ባጋተኽይታ ኦናችወም ትትሮጥ ቲያንሰኸስኽና ያባኽይቴ ገፓችም።`,
+      `አባኽይታ የቤት እመታ አሽ ቃር ኸረችም ባረም ጠነቈንም ተሳረናም፣`,
+      `“ገረ ምር ወሬ አቸነኽይም?”`,
+      `ኽይትም ቦጣች ኸማ ቧረችንም፣`,
+      `“አባ አዶተና ተነፈችም”`,
+      `“ኢግዜር አንድ ኧግባኸ” ባላ ባረም እንፏተታ ዮናፍወ ኽማ ቦጣ አንቅየ ደፐረወም ተሳረናም፣`,
+      `“ኧርቹ ገረድ?”`,
+      `“አባ የኸረ ቃርሽ አንኻርኹ” ማተቤት ባረችም።`,
+      `ዛም ትትሮጥ ትትሰሬ ትትገባ ቤማ አምር ጀከመናም ዮጠቀችም የትረሳች ኽማ ታትኽይር ጭን ትከ የኸረ ቃር ተሳረችም ዛም ቲያንስኽስኽና ተዠፐረችምታ፣`,
+      `“አባ የርች ወርድየ ጨነኸም” ቧረችንም።`,
+      `ባላ ዄተነ፣`,
+      `“ኢግዘር አንድ ኧግባኸ” ባረም።`,
+      `አትሼወ ቲብግየታ ማተቤት ትትውራታ አዘቦም ክይስ ክይስ ባሮም ቲደቆ የተሬዛ ቦሬት ነሰቦያም ኻ ጋምወ ባላ ገረደታ ክረታም ኸራረታ ገፓም።`,
+      `በኽ የረፐረ ገመያ ትሽታም ጭን ደረም ቤት ቤተታ ተብራጨም ቦሬተታ ፈካም።`,
+      `በመረጋ ቅረረ ብዘ ሰብ ጭን ይደሬ ቸነም። ዝምወትም፣ የኬርወጌ ንቅ አበጐዳ፣ ተማሪ ኧርቸኽይታ ደገሙ አኽየተረችም። ታጣጥ ቸነችም።`,
+      `ቤት ብትገባም፣`,
+      `“ንትረባ ብወርቀጭ ንበር ድቢፕወም ኧርች ጠን” ባረችም ኬርወጌ የትገተረችወ መደር ወረችም ሳመችናም።`,
+      `ኧርችመኽይታ የኽይት ኸማ ቴትሰተብም የኬርዋኬ ወረም ሳመናም። ኬርወጌ አበጐዳኽይታ ብትችን ኽይነኽይታ ሳረናም ተፍተተረችም ተድገተረችም መደር ተረሳችም ዘንግር ተሻመኸችም ቾናችምታ የዝምወት በምወተ ቃረኽይታ ተሳረችናም።`,
       `“ዝሞ የጨነኹ ኽማ ሟን አደናኽይም? ዌ አቸም የኳ ወሬ ትምትሽ ያር?”`,
       `“ያገድኽይን እያሽ የትቅያጥኽይ ኸማ ኻርኹም አዥኼ ትንቸን የጨነኽይ ኸማ በረን ቤት ሰማኹም። ወሬ የዚፍቴ አጣጥሽ አንሰና።”`,
       `“በኸረም የጋት ኤነም ኽማ ወጣኽይምሽ። ያኽይ ባንባኽይ የዝ የጨንቅራ ትካኽይ በጋት ገሪ አትቀጠርኽዪም።”`,
@@ -283,12 +362,21 @@ export const modTradNovels = [
       `Qumaq began to chatter “<i>Taka taka taka</i>...” while playing on the sleeping platform. Her mother knew it was bedtime.`,
       `“Daughter, I’ll help you undress and you’ll go to bed. It’s now quite late... I’ll take your boots off. <i>Iii!</i> My, my, they’re soaking wet! My girl is really getting around! She just got those boots! I’ll soak a piece of leather for you to make a new sole. I’ll let it soak overnight.”`,
       `She put a piece in a plate to soak. Qumaq undressed for bed, talking all the while. “Mother <i>ai! Apaapa!</i> I’d like to eat some black crowberries!”`,
-      `“Take a tew, but that’s all for today. I don’t want you getting sick`,
-      `to your stomach!”`,
+      `“Take a few, but that’s all for today. I don’t want you getting sick to your stomach!”`,
       `“Yes! By the way, Mother, I don’t have a daddy, do I?” Being just a child, she said whatever crossed her mind. Her mother answered, “No, it’s true, you don’t. Long ago your father died, a very long time ago. We’ll see him only in the hereafter... Long ago he fell into the water while travelling far away... He often told us to behave properly. So you too will try to behave yourself!”`,
       `“<i>Ai!</i> He died when I was very little!”`,
       `Mother and daughter had finished talking to each other and tried to go to sleep. But no sooner had Qumaq fallen asleep than she began to sleepwalk. She stood up and walked, sobbing, “Mother, carry me on your back... Let’s both go walking...”`,
       `Sanaaq reached out and pulled her daughter close, to put her back to sleep.`
+    ],
+    excerptOrig: [
+      `ᐊᕐᓇᖅ, ᓴᓈᖅ, ᐊᓪᓕᐊᓴᕆᐊᖅᑐᖅ; ᐊᒫᒃ ᐱᐅᓯᓕᕕᓂᖅ: ᐊᐅᓪᓚᓚᖕᒐᑦᓱᓂᒎᖅ, ᐃᒪᐃᑦᑐᓂᒃ ᓇᒃᓴᑐᖅ ᐊᒃᓱᓈᒥᒡᓗ ᓇᖕᒪᐅᑕᒃᓴᒥᓂᒃ, ᐅᓗᒥᓂᒡᓗ ᓇᑲᑎᕆᐅᒃᓴᒥᓂᒃ, ᐊᒻᒪᓗ ᐳᐊᓗᒥᒃ ᓄᑦᓲᑎᒃᓴᒥᓂᒃ, ᑕᖁᐊᕐᒥᓂᒡᓗ, ᑏᓂᒡᓗ, ᓂᑭᒥᒡᓗ, ᐅᖅᓱᒥᒡᓗ, ᐊᒻᒪᓗ ᓱᐴᕈᑎᒥᓂᒃ, ᒫᑦᓯᑎᒥᒡᓗ, ᐅᕐᑯᒻᒥᐊᓴᒥᓂᒡᓗ ᑲᑦᓯᐱᑖᖃᖅᓱᓂ.`,
+      `ᓴᓈᖅ, ᐊᑎᖓ, ᐱᓱᓕᖅᑐᖅ ᓇᑎᕐᓈᕌᓗᒃᑰᓱᓂ, ᖁᑎᐊᓗᒃᑯᑦ. ᓱᓕ ᐅᖕᒐᒻᒧᐊᓱᓂ, ᕐᑭᖕᒦᓄᑦ ᒪᓕᒃᑕᖅ, ᒪᕐᕉᓄᑦ, ᑲᔪᐊᓗᖕᒡᒧᓗ, ᕐᑭᕐᓂᒧᓪᓗ. ᑕᐃᒪᒎᖅ, ᐊᖅᑯᑎᒥᓂ, ᐊᕐᑭᒡ ᒋᓯᓕᖅᑐᖅ; ᒥᓪᓗᕋᓱᐊᓚᖕᒐᓯᑦᓱᓂᒎᖅ, ᕿᖕᒦᓄᑦ ᐸᖕᒐᓛᕆᔭᐅᓯᔪᑦ, ᐊᕿᒡᒌᑦ. ᑕᐃᒪᒎᖅ, ᐸᖓᓛᕆᓐᓂᓕᕐᒪᑎᒃ, ᕿᖕᒪᑐᒍᓗᓕᖅᑯᖅ ᐃᒫᒃ: "ᐊᐅ ᐊᐅ ᑲᔪᐊᓗᒃ ᐊᐅ ᐊᐅ!" ᖃᖕᒪᑐᓐᖏᓚᖅ, ᓴᓈᖅ. ᑕᐃᒃᑯᐊᒎᖅ, ᖃᖕᒪᑐᕋᓗᐊᕐᒪᒋᒃ, ᐅᑎᓐᖏᑐᒃ, ᑲᔪᓯᑐᐃᓐᓇᑑᒃ. ᑕᐃᒪᒎᖅ, ᑎᖏᑐᐃᓐᓇᓕᖅᑐᑦ ᐊᕿᒡᒌᑦ; ᕿᖕᒦᓄᑦ ᑎᖏᔨᔭᐅᒐᒥ, ᑕᐃᒪ ᐱᓱᑐᐃᓐᓇᓕᖅᑐᖅ ᑕᐃᓐᓇ, ᐅᖓᒻᒧᐊᒋᑦᓴᓕᖅᑯᖅ. ᑕᐃᒪ, ᐅᓪᓗᒍᒻᒥᑖᕋᓱᐊᓯᕗᖅ, ᐃᓄᑐᐊᖅ, ᐃᒐᑦᓱᓂ, ᖃᑦᑕᒍᓗᖕᒥᒃ ᑏᓕᐅᕈᑎᖃᖅᓱᓂ. ᑏᓕᐅᓚᒐᓕᕋᒥ, ᐃᒥᖅᑕᓕᖅᑯᖅ ᑕᓯᐊᕈᐊᐱᖕᒥᑦ, ᐃᒐᓕᐅᖅᓱᓂᓗ ᐅᖅᑯᐊᓕᓂᕐᒥ, ᕿᔪᒃᑕᓱᓂᓗ ᐃᑦᓱᑎᓂᒃ. ᑕᐃᒪ ᓂᕆᓕᖅᑐᖅ; ᑏᓕᐊᖓ ᖃᓚᓚᐅᖅᑎᓇᒍ, ᓂᕆᔪᖅ ᐅᖅᓱᑐᖅᓱᓂ. ᑕᐃᒪ, ᕿᖕᒥᖏᒃ ᐊᖁᐱᔫᒃ ᓴᓂᐊᓂ, ᖄᓗᕿᐅᓂᑯᕕᓂᖏᓐᓂᒃ ᓴᐅᓂᑯᖏᓐᓂᓗ, ᕿᖕᒥᖏᒃ ᑯᓂᓯᓗᒃᑑᒃ, ᓂᕆᓂᕐᓗᑯᒐᓚᖏᓐᓂᒃ. ᕿᒥᖓᑕ, ᐊᐃᑉᐹ, ᑲᔪᐊᓗᒃ, ᓴᐅᓂᑯᒥᒃ ᖃᖅᑯᓱᓂ ᓴᐅᓐᓂᕙᓱᖔᓕᖅᑐᖅ. ᑕᐃᒪ ᑕᐃᓐᓇ, ᐃᓄᐊ, ᓴᓈᖅ ᑲᑉᐱᐊᓱᒃᑐᐹᓘᓕᕋᒥ: ᖃᓄᖅ ᓴᐅᓐᓃᔭᕐᓂᐊᒪᖔᑦ, ᑭᒃᓴᓕᖅᑐᖅ; ᑕᖁᐊᖓ, ᐅᖅᓱᖅ, ᓄᖑᓐᖏᑲᓗᐊᕐᒪᑦ ᐃᖅᑲᐃᓴᓕᖅᑯᖅ ᐃᓱᒪᑦᓱᓂ: "ᐅᖅᓱᒥᒃ ᐄᖅᑲᑎᕙᓱᖔᓕᕈᒃᑯ ᐊᖏᔪᓐᖑᐊᕌᓘᑎᓪᓗᒋᑦ, ᓴᐅᓃᔭᕋᔭᖅᑰᑐᖅ." ᐊᓱᐃᓛ, ᕿᖕᒥᖅ, ᐅᖅᓱᓂᒃ ᐊᐃᑦᑐᑐᓕᖅᑕᖓ, ᕿᖕᒥᖅ, ᐅᖕᓱᑐᖅᑎᕙᓱᖔᓕᖅᑕᖓ, ᑕᖁᐊᑐᐊᒥᓂᒃ ᓄᖑᑦᓯᒐᒥ. ᑕᐃᒪ, ᓴᐅᓐᓂᓯᒪᒍᓐᓇᐃᓴᓕᕐᒪᑦ, ᐊᓕᐊᓱᓕᖅᑐᖅ; ᑭᓯᐊᓂ ᐅᖅᓱᒧᑦ, ᑲᒡᒍᐊᑕᐅᔨᐊᖃᕋᒥ, ᓴᐅᓐᓃᔭᖅᑐᖅ.`,
+      `ᑕᐃᒪ, ᓴᐅᓐᓂᓯᒪᒍᓐᓇᐃᒪᑦ ᑭᓯᐊᓂ, ᑏᑐᓯᔪᖅ; ᖃᔫᒃ ᑕᖃᕋᓂ, ᐅᒃᑯᓯᖕᒥᓂᒃ ᑏᑑᑎᓕᒃ. ᑕᐃᒪ, ᑏᑑᑎᖃᖅᓱᓂ, ᐸᐅᒥᑎᖅᑐᐊᓘᓕᖅᑐᖅ ᐊᒡᒐᖏᑦ ᖃᓂᖓᓗ; ᐊᒡᓛᑦ ᓂᐅᖅᑲᕕᐅᓂᖅᑖᑐᖅ ᐸᐅᕐᒥᒃ. ᑕᐃᒪ, ᐊᓪᓕᐊᓴᓯᑦᓴᖁᖅ, ᐸᐅᒥᑎᖅᓯᒪᔪᐊᓘᑦᓱᓂ; ᑕᑯᖅᑲᔭᓐᖏᓇᒥ ᐸᐅᖕᒍᒋᐊᖅ, ᐃᖕᒥᓂᒃ <ᐅᖑᔪᕆᓐᖏᑐᖅ. ᐊᓪᓕᐊᓴᓂᒃ ᑕᑯᓕᖅᑯᖅ; ᐊᓱᐃᓛ ᓄᑦᓱᖃᑦᑕᓕᖅᑐᖅ ᐅᓗᒥᓂᓪᓗ, ᓇᑲᑎᕆᖃᑦᑕᓱᓂ ᓄᓱᖅᑲᔭᓐᖏᑕᒥᓂᒃ. ᑕᐃᒪ, ᓄᑦᓱᕕᖏᑦ ᓄᖑᖕᒪᑕ, ᐊᓯᖕᒋᓐᓄᑦ ᐊᕚᓚᕿᐊᓄᑦ ᐊᐃᓯᖕᒥᔪᖅ, ᑕᐃᒃᑯᓂᖓ, ᓄᑦᓱᖄᖅᑕᒥᓂᒃ, ᕿᒪᐃᑲᐃᓐᓇᓱᓂ. ᑕᐃᒪ, ᓄᑦᓱᓕᕇᕐᒥᔪᖅ ᐊᓯᖏᓐᓂᒃ, ᓄᑦᓱᑯᐊᓗᖃᑦᑕᓱᓂ ᐊᐅᒃᑲᓂᖅᑐᐹᓘᓕᖅᑐᖅ; ᓄᖅᑲᖁᖅ. ᑕᐃᒪ, ᓄᑦᓱᕈᓐᓇᐃᖁᖅ. ᓇᖕᒪᐅᑕᕐ ᒥᓂᒃ ᐸᕐᓇᓕᖅᑯᖅ, ᓄᓇᒧᑦ ᐃᓯᕕᑦᓱᒍ; ᐊᓱᐃᓛ ᓇᖕᒥᐅᓯᕗᖅ; ᐊᖅᑐᓴᓚᖓᔪᕕᐊᓘᓕᖅᑐᖅ ᐊᓪᓕᐊᓴᖅᑐᐹᓘᒐᒥ. ᓇᖕᒥᐅᕇᕋᒥ, ᓱᐴᕈᓯᔭᓯᔪᖅ, ᐳᔪᐊᒡᒋᑕᐸᓕᐊᐱᓕᖅᑐᖅ; ᑳᒃᑐᐹᓘᓕᖅᓱᓂ ᓄᖑᑎᒐᒥ ᑕᖁᐊᒥᓂᒃ. ᑕᐃᒪ ᓇᖕᒥᕋᓱᐊᓯᔪᖅ, ᐅᔭᕋᓱᔾᔪᒨᖅᓱᒋᑦ ᓇᖕᒪᓚᖓᔭᖏᑦ; ᑕᐃᒪ ᓇᖕᒥᕆᓯᕗᖅ, ᓂᑯᕕᒃᓴᒐᖅᑐᖅ ᐊᖅᑐᓴᒧᑦ.`,
+      `ᐱᓱᓯᕗᖅ ᐊᖏᕐᕋᒧᑦ; ᐊᖅᑯᑎᒥᓂ, ᐱᑑᒪᖃᑦᑕᓕᖅᑐᖅ ᐅᓐᓄᒍᔾᔭᐅᕕᓕᑦᓴᕋᓗᐊ ᐊᖅᑯᑎᒥᓂ. ᑕᐅᒪᒎᖅ, ᒪᔪᕋᓯᖕᒥᔪᖅ, ᑕᖃᔪᐹᓘᓕᖅᑐᖅ, ᒪᔪᕋᖅᓱᓂ ᑕᖃᐃᖅᓯᕋᑐᐃᓐᓇᒨᓕᖅᑐᖅ ᖃᑦᑕᒍᓗᖕᒥᓄᓪᓗ ᓄᓂᕙᓪᓛᓴᕋᓗᐊ ᐸᓂᖕᒥᓄᑦ, ᒥᓇᕆᓚᖓᔭᒪᓂᒃ ᒥᑭᔪᒍᓗᖕᓂᒃ. ᐸᐃᔨᐊᒥᓂᒃ ᐃᓱᒪᔪᐹᓘᓕᕋᒥ; ᐊᖏᕐᕋᓕᕋᒥ, ᓱᒐᓗᓕᖅᑐᖅ ᐃᓱᒪᓂᖓ. ᑕᐅᒪ, ᐊᖏᕐᕋᒥᓄᑦ, ᑎᑭᓴᖅᑐᖅ. ᑕᐃᒃᑯᐊᓕ, ᕿᖕᒥᓕᔭᐅᑎᖏᒃ, ᑎᑭᓯᒪᓕᕇᖅᑑᒃ ᓯᕗᓂᖓᓂ ᑎᑭᒌᖅᑐᕕᓃᒃ; ᑕᐃᒪ, ᑎᑭᓕᕐᒪᑦ, ᐸᓂᖓ ᑕᑯᕙᓪᓚᓕᖅᑐᖅ ᐃᒪᐃᓕᑦᓱᓂ: "ᐊᓈᓇᒐ! ᐊᓈᓇᒐ!" ᓚᑦᓱᓂ. ᐅᓪᓚᓕᖅᑐᖅ, ᐸᕐᕆᐊᑐᖅ, ᐹᓪᓚᑲᑦᑕᓴᒻᒪᕆᓕᖅᑐᖅ ᑐᐊᕕᕋᓱᒧᓪᓘᓃᑦ ᐊᒡᓛᑦ ᐳᓯᒐᖅᑐᐊᓘᓕᖅᑐᖅ ᐅᔭᕋᕐᒧᑦ; ᐊᓱᐃᓛ, ᐊᓈᓇᒥᓄᑦ ᑎᑭᐅᑦᑐᖅ, ᓇᒡᓕᒋᔭᐅᓕᖅᑐᖅ –ᐅᐱᓐᓇᕋᓂ– ᐳᓯᒐᕐᓂᐅᓴᕋᓗᐊ, ᐱᖕᒪᑦ. ᓄᓂᕚᒐᓛᐱᖕᒥᓂᒡᓗ, ᐊᐃᑦᑐᑕᐅᑦᓱᓂ, ᑯᓂᕙᓱᖔᖅᓱᒍᓗ ᓈᒃᑭᓱᒍᓗ ᑕᓯᐅᖅᓱᒍᓗ. ᐱᓕᖅᑐᖅ ᐊᓈᓇᖓ.`,
+      `ᑕᐃᒪ, ᑎᑭᒐᒥ, ᓇᖕᒪᐃᓕᖅᑐᖅ; ᑕᖃᔪᐹᓘᑦᓱᓂ, ᐃᑎᓂᖅᑐᖅ; ᑕᐃᒃᑯᐊ ᓇᖕᒪᖏᑦ, ᐃᑐᖅᑳᑕᖏᑦ: "ᑎᒍᔭᐅᓚᐅᕐᓕᓐ – ᐅᑯᐊ!" ᓚᓕᖅᑐᖅ. ᐊᓱᐃᓛ, ᑎᒍᔭᐅᖕᒪᑕ, ᐃᑎᓕᖅᑐᖅ ᑎᑭᒍᒻᒥᑖᓕᖅᑐᖅ. ᐸᓂᖓ, ᕐᑯᒪᖅ, ᐊᑎᖓ, ᓴᓂᐊᓂ ᐃᒃᓯᕙᑎᓪᓗᒍ, ᐆᔪᖅᑐᓕᖅᑐᖅ: ᐴᒍᑕᖃᖅᓱᓂ ᑭᐊᓯᖕᒥᓗ ᑐᓕᒪᒥᒡᓗ ᖁᒥᐅᓯᐊᕐᒥᓂᒃ; ᐆᔪᖅᑐᑐᖅ. ᐆᔪᖅᑐᓱᓂ, ᐃᒪᐃᓕᔪᖅ: "ᐅᓗᒐ! ᖁᒪᖅ! ᖃᐃᓚᐅᕈᒃ!" ᐊᓱᐃᓛ, ᐱᔨᑦᓯᓯᔪᖅ ᐊᓈᓇᒥᓂᒃ ᐆᔪᖅᑐᖃᑕᐅᑦᓴᕋᓗᐊ. ᐊᓈᓇᖓᓕ, ᐅᓂᒃᑳᑐᐊᑦᓴᕋᓗᐊ ᕿᖕᒥᒥᓂᒃ ᓴᐅᓐᓂᑐᕕᓂᕐᒥᒃ ᐃᒫᒃ: "ᑲᔪᐊᓗᒃ, ᓴᐅᓐᓂᑐᐊᓘᖕᒪᑦ, ᐅᖕᓱᑐᐊᒥᒃ ᐄᖅᑲᑎᕙᓱᖔᓕᖅᑲᐅᕙᕋ; ᖃᓄᖅ ᓴᐅᓐᓂᓯᒪᒍᓐᓇᐃᓂᐊᕐᒪᖔᑦ? ᑕᖁᐊᑐᐊᕋᓂᒃ ᐊᓐᓇᑐᒃᓴᒐᓕᖅᑲᐅᕗᖅ, ᑲᔪᐊᓗᒃ, ᒪᕋᓚᑐᐃᓐᓇᓕᖅᑲᐅᕗᖅ ᐊᑯᓂᐊᓗᒻᒪᕆᒃ ᓴᐅᓐᓂᓯᒪᓕᕋᒥ, ᑏᓕᐅᖅᑎᓗᖓ."`,
+      `ᐸᓂᒍᓗᐊᓗ ᐅᖃᓕᒪᖃᑦᑕᒥᔪᖅ ᐊᐱᖅᓱᓱᓂᓗ: "ᐊᓈᓈᒃ, ᕿᖕᒥᐊᓗᕗᑦ?" ᐊᖏᖅᑐᖅ, ᐊᓈᓇᖓ; "ᐋ!" ᓂᔾᔭᓗᒃᑖᓯᑦᓴᒥᑦᓱᓂ: "ᑕᑲ ᑕᑲ ᑕᑳ", ᖁᒪᖅ ᓂᔾᔭᓗᒃᑖᓕᖅᑯᖅ ᐱᓐᖑᐊᑦᓴᕋᓗᐊ ᐃᒡᓕᒥ; ᐅᓯᖅᑎᓚᖓᓕᖅᓱᑎᒃ, ᐊᓈᓇᖓ ᐅᖃᓯᒋᕗᖅ: "ᐸᓃᒃ, ᐅᓯᖅᑎᓕᕐᓚᒋᑦ ᐅᓐᓄᑐᐊᓘᖕᒪᑦ, ᑲᒪᓪᓚᓕᕐᓚᒋᑦ!.. ᐄ!.. ᐃᓗᒻᒨᓕᑦᓴᒪᕆᒃᑲᕕᑦ! ᐱᓱᓐᖏᓚᖅ! ᑲᒥᒃᑖᕋᑖᓚᐅᔪᔪᖅ! ᐊᓚᒃᓴᒥᒃ ᑭᓂᑦᓯᔨᐅᔾᔨᓕᖅᑯᖓ, ᐅᓐᓄᐊᖅ ᑭᓂᑦᓯᓂᐊᕐᒪᑦ." ᐴᒍᑕᕐᒧᑦ ᑭᓂᑦᓯᔨᐅᔾᔨᓕᖅᑯᖅ.`,
+      `ᐅᓯᖅᑎᓚᖓᓕᖅᓱᓂ, ᐅᖃᓕᒪᖃᑦᑕᓕᖅᑐᖅ ᖁᒪᖅ: "ᐊᓈᓇᖓᐃ! ᐊᐹᐸ! ᐸᐅᕐᖔᐱᖕᒥᒃ!" ᐊᓈᓇᖓ ᐅᖃᖅᑐᖅ: "ᐱᓱᖓᓚᐅᑲᓕᕆᑦ ᓈᓐᖑᓕᑦᓴᕈᐊᕋᕕᑦ." ᖁᒪᖅ: "ᐋ! ᐊᓈᓇᒡᓕ, ᐊᑖᑕᖃᓐᖏᓚᖓ", ᓚᒍᓗᓕᕆᕗᖅ. ᓱᓇᑐᐃᓐᓇᒥᒃ ᐃᓱᒪᑲᓪᓚᖃᑦᑕᕋᒥ ᐱᐊᕋᐅᒧᑦ. ᐊᓈᓇᖓ ᐅᖃᓯᒋᕗᖅ: "ᐋ ᐊᑖᑕᐃᓪᓕᓇ, ᑐᖁᔪᕕᓈᓘᓚᐅᔪᔪᖅ ᖃᒻᒥᐅᖏᑦᑐᐊᓗᒃ, ᑭᓯᐊᓂ ᑕᑯᒍᒫᕐᑕᕗᑦ, ᓯᓚᐅᕐᖏᓕᖅᐸᑦ; ᓇᒃᑲᑐᕕᓈᓘᓚᐅᔪᔪᖅ, ᒪᖃᐃᑦᓱᓂ; ᐃᓄᑦᓯᐊᖑᖁᔨᖃᑦ – ᑕᓚᐅᔪᖕᒪᑦ ᐅᕙᑦᑎᓂᒃ; ᐃᓄᑦᓯᐊᖑᒐᓱᒃᐸᓂᐊᖅᑯᑎᑦ." ᖁᒪᖅ ᓂᓪᓕᓴᓂᖅᑯᖅ: "ᐊᐃ! ᒥᑭᔪᒍᓘᑎᓪᓗᖓ ᑐᖁᔪᕕᓈᓗᒃ..." ᑕᐃᒪᓕ ᓯᓂᒐᓱᓯᕘᒃ, ᐸᓂᒌᒃ, ᐅᖃᓕᒪᐅᑎᒌᕐᒪᑎᒃ.`,
+      `ᑕᐃᓐᓇ, ᓯᓂᓕᖅᓱᓂ, ᖁᒪᖅ, ᐃᑎᓪᓕᒪᓯᒃᑯᐊᓗᓐᖏᓂᕚ, ᒪᑭᑦᓱᓂ ᐱᓱᒃᓱᓂᓗ ᕿᐊᒐᓚᑦᓴᕋᓗᐊ: "ᐊᓈᓈᒃ, ᐊᒫᓚᐅᓐᖓ, ᐱᓱᓪᓗᓄᒃ", ᓚᑦᓴᕋᓗᐊ. ᐊᓈᓇᖓᓕ ᑎᒍᓯᔪᖅ ᖁᒪᕐᒥᒃ ᐃᓐᓇᑎᑦᓱᒍᓗ; ᑕᐃᒪ, ᓯᓂᓯᒋᕆᕗᖅ.`
     ],
     bioURL: "https://en.wikipedia.org/wiki/Mitiarjuk_Nappaaluk",
     infoURL: "https://en.wikipedia.org/wiki/Sanaaq",
@@ -1110,7 +1198,7 @@ export const modTradNovels = [
       `<b>JUKUNA MONA CHUGUNA</b> was a Walmajarri woman from the Great Sandy Desert in Western Australia. She left the desert with her husband in the 1950s to live and work on cattle and sheep stations in the Kimberley’s Fitzroy Valley. In middle age, Jukuna took up painting and became a well-regarded artist, holding exhibitions of her work around Australia and overseas. She was a natural teacher and great storyteller.`
     ],
     excerpt: [
-      `When I was a child I lived in the sand dune country of the Great Sandy Desert to the south of Fitzroy Crossing. My father’s birthplace is near the waterhole called Wirtuka. My father got his name, Kirikarrajarti, right there. It’s a name that came from the ngarrangkarni. In the ngarrangkarni, two men came to Wirtuka and found the place overrun with possums. They were all fighting and biting each other, some up in the trees and others down in holes in the ground. As they fought they were hissing, ‘Kkir! Kkir!’ so the two men called the place Kirikarrajarti, because of the hissing noise the possums made. My father’s jarriny is the possum, and he is called Kirikarraarti after this place where the possums were fighting.`,
+      `When I was a child I lived in the sand dune country of the Great Sandy Desert to the south of Fitzroy Crossing. My father’s birthplace is near the waterhole called Wirtuka. My father got his name, Kirikarrajarti, right there. It’s a name that came from the ngarrangkarni. In the ngarrangkarni, two men came to Wirtuka and found the place overrun with possums. They were all fighting and biting each other, some up in the trees and others down in holes in the ground. As they fought they were hissing, ‘Kkir! Kkir!’ so the two men called the place Kirikarrajarti, because of the hissing noise the possums made. My father’s jarriny is the possum, and he is called Kirikarrajarti after this place where the possums were fighting.`,
       `My mother came from another group of people, who belonged to Japirnka waterhole. When my parents had been together for a while, I was conceived, and my jarriny comes from near the jila Mantarta. Near Mantarta is a smooth sandhill called Lantimangu.`,
       `It’s a place where spirit children live. When a husband and wife walk near there, one of the spirits thinks, I’ll go to them. I’ll make them a mother and father. One time my parents got a lot of edible gum from turtujarti trees that were growing all around there, on the flat down from Lantimangu. That night my father had a dream and saw a child standing behind him, but when he turned around it disappeared. Next day he said to his wife, ‘This gum might be the jarriny for our baby.’ He had a feeling about it. Then my mother knew she was expecting me, and so my spirit comes from that sandhill called Lantimangu.`,
       `There was a really bad spirit child living at Lantimangu. He was my spirit brother. He threw a fighting stick at my grandmother and hit her on the back because she was digging up a root vegetable from his place. He snatched the roots from her and left her there on the ground, crippled.`,
@@ -1421,7 +1509,7 @@ export const stirrPoetry = [
     title: { original: "𐒖𐒐𐒐𐒗𐒕𐒐 𐒆𐒚𐒑𐒖𐒕", transliteration: "Alleyl dumay", translation: "As night falls" },
     meta: { piece: true },
     author: "Raage Ugaas",
-    group: {people: "Somali", language: "Somali", location: "Somali, ET"},
+    group: {people: "Somali", language: "Somali", location: "Somali Region, ET"},
     info: [
       `Raage Ugaas was engaged to a girl, who was blessed by God with beauty. Raage was very fond of her and was in love with her. But, the girl was eventually married off to his rival Garaad Faarax Wiilwaal. When the news reached Raage, he became so upset, he recited this poem called Alleyl Dumay.`,
       `<b>RAAGE UGAAS WARFAA</b> was a chief, poet, and Somali military warrior who lived around the middle of the 19th century. Considered by many Somali to be the best <i>halabuur</i>, Raage Ugaas is remembered for his poems, stories, and interesting events. He was the first to employ <i>guudmaar</i>, an allegorical technique that old poets used to send and convey secret messages.`
@@ -1522,8 +1610,37 @@ export const stirrPoetry = [
     ]
   },
   {
+    id: "AFNCSTP",
+    title: {original: "Yarima Aji Amneni", translation: "Prince Aji, Son of Amne"},
+    author: "Palmata Banjiram",
+    group: {people: "Kanuri", language: "Kanuri", location: "Chad"},
+    info: [
+      `The Kanem-Bornu empire, founded in the 8th century and dismantled in the 20th, once ruled a vast territory covering much of North-Central Africa. Its rulers were venerated through praise poems, like “Yarima Aji Amneni”, in Arabic literay style; the roots of this tradition, however, lay in the pre-Islamic system of thought, at the center of which was the authority of the royal lineage. In early Kanem, the presence of the <i>mai</i> (king) and nobility were necessary for rituals that led to rain and bountifulness. Without their position as sacral rulers who could lead the necessary rituals and offerings, the people may face droughts, poor harvests, famine, and other turmoil. It is in this way that the subjects of the early mai of Kanem venerated their king, who was believed to be the source of life, death, illness or good health.`
+    ],
+    excerpt: [
+      `Hi! Young lady! Be careful young lady!<br>When his neighbour is sweeping out his compound, the Yerima<br>Breaks his head with cones of sugar.`,
+      `<+>Yarima Ali[Yerima Aji held office in the reign of Shehu Hashim; his grandfather, the “Invincible”, was Shehu Lamina]</+>, his mother Amne,<br>the last of his line to rule in <+>Gajiram[today a town in the north-east of Nigeria, as are the towns listed in the following lines, all then subject to the Yerima’s administration]</+>:<br>The honey of Kummowa town;<br>Kumai in the east, the town of your female slave;<br>You, a son of Amne of the Shuwa Arab tribe,<br>A son of Mairema, who never turns his back on his assailents,<br>Owner of Tawai and of Bariri town.`,
+      `Since I was born I have never seen a good man except you,<br>Since I was born and grew up to be as old as I am now,<br>I have never seen a good man except you.`,
+      `Fire of the town of Barari,<br>Smoke of Kukawa called “Ngwali”.<br>Yerima Aji, whose mother was Amne,<br>Owner of Tawai, my lord Aji.<br>East, the town of Barari is yours,<br>In the west, you own Bara, the pagan town;<br>Son of a man invincible.`,
+      `A calabash spoon will get one over the difficulty of eating hot food;<br>for the dangers of river water, a canoe is the remedy;<br>For hunger possession of a milch cow is the remedy;<br>For cold, a blanket is the remedy;<br>A large leather sheet is a protection against a tornado;<br>Aji, whose mother was Amne and father the Invincible,<br>is one’s remedy against all that troubles;<br>The kid of a long-haired goat may show a likeness<br>to its dam in its forehead, its ribs or its legs;<br>Son of the Invincible, you are the remedy against all that troubles. `
+    ],
+    excerptOrig: [
+      `Kaiya, fero ate! Laburrade fero ate!<br>Yerimate, kumoskinze fato furajinga<br>Kelanze dongur sukurbelan rezono.`,
+      `Gaji bela Gajirambe,<br>Yarima Aji Amneni:<br>Kumagon bela Kummowabe;<br>Kumai bela kirbe gidimima;<br>Tata Ta Amne Shuwarambe;<br>Mairemami, galte maratin bago,<br>Tawaima, bela Bararima.`,
+      `Tambuskenan kam ngila ruskoni,<br>Kabu tambuske akkairo wuragoskon,<br>Kam ngila ruskoni.`,
+      `Kannu bela Bararibe,<br>Kanje Kukawa Ngwalibe.<br>Yerima Aji Amnemi,<br>Tawaima, Maini Aji.<br>Gidin, bela Bararima,<br>Puten, Bara bela kirdibema;<br>Darimi.`,
+      `Ago kannuwaro, jeni kurgun;<br>Nki burumbero magara kurgun;<br>Kinaro kinara kurgun;<br>Kakuro bargo kurgun;<br>Deleye dilagero kurgun;<br>Aji Amnemi Darimi kurgun nagunotibe;<br>Tata kani tukushibe biya ngumnyin,<br>biya shitilan, biya dunnulan chukuto;<br>Darimi, kurgan nagunotibe.`
+    ],
+    mediaURL: [],
+    location: { x: 15.000, y: 14.500, name: "Njimi" },
+    ref: [
+      { id: "patterson-1925", type: "book", title: "Kanuri songs", contributors: [ { firstName: "J. R.", lastName: "Patterson", role: "author" } ], pubDate: { year: 1925 }, location: "Kaduna, Nigeria", publisher: "Government Printer", meta: { type: "info", grade: "C", notes: "Preface by H. R. Palmer." } },
+      { id: "behique-kanem-religion-2023", type: "webpage", title: "Rambling on Pre-Islamic Kanem Religion", contributors: [{ firstName: "Behique", lastName: "Dunama", role: "author" }], publisher: "Dream Variants", url: "https://thedreamvariation.blogspot.com/2023/07/rambling-on-pre-islamic-kanem-religion.html", pubDate: { year: 2023, month: 7 }, meta: { grade: "B" } }
+    ]
+  },
+  {
     id: "AMNOSTP",
-    title: { original: "ᐃᒪᕕᖕᒧᑦ ᓴᕐᕙᕗᖓ", transliteration: "Imavingmut sarvavunga", translation: "I dive into the ocean" },
+    title: { original: "ᐃᒪᕕᖕᒧᑦ ᓴᕐᕙᕗᖓ", transliteration: "Imavingmut sarvavunga", translation: "The great sea moves me" },
     meta: { piece: true },
     author: "Uvavnuk",
     group: {people: "Inuit", language: "Inuktitut", location: "Nunavut, CA"},
@@ -1549,7 +1666,7 @@ export const stirrPoetry = [
       { id: "freuchen-1961-book-of-the-eskimos", type: "book", title: "Book of the Eskimos", contributors: [ { firstName: "Peter", lastName: "Freuchen", role: "author" }, { firstName: "Dagmar", lastName: "Freuchen", role: "editor" } ], pubDate: { year: 1961 }, url: "https://archive.org/details/bookofeskimos0000freu", publisher: "World Publishing Company", location: "Cleveland and New York", medium: "Print (First Edition)", meta: { notes: "A foundational ethnographic text covering the Thule expeditions. It details social structures, hunting rituals, and the transition from traditional law to colonial governance. Includes critical accounts of the polar 'Long Night' and the cultural importance of drum dances and storytelling.", grade: "C", tags: ["Inuit", "Arctic", "Thule", "Greenland", "Ethnography", "Drum Dance", "Oral History", "Polar Exploration"] } }
     ],
   },
-  {
+  /*{
     id: "AMEASTP",
     title: { original: `Hadíhí:dǫ:s`, translation: "Four Throwing Songs" },
     intermediary: "Chief Joseph Logan",
@@ -1558,7 +1675,7 @@ export const stirrPoetry = [
       `In the old times, perhaps a thousand years ago, men of each Iroquois nation had these songs for contesting magic power. Only magicians belonged to this society, and only magicians danced. All the old songs which they used referred to their powers. While they were dancing they demonstrated these powers by “throwing,” or “shooting sharp objects,” such as “horns” [antler, which gives to part of the ritual the name of <i>gai”don’</i> (sharp point)], or one would sing “something [like a bear] is running around.” The magician would then transform himself into a bear and run around there in the room. Another would make a twig stand of itself in the center of the room while the other medicine men danced around it. Still another would in turn go to the fire and remove red hot stones and juggle them. A man lacking this kind of power could not do this.`,
       `Later they decided to abandon these songs. But the old songs kept continually molesting the people who felt compelled to do something about it; and so the old magicians held council. They decided that they cannot abandon the songs, and that they must carry on. They have continued through all the generations that followed. Now only the songs have power. Now only the one who wears the mask has the power to juggle live embers when he is impersonating the ancients. No one any longer tosses hot rocks.`
     ],
-    /*excerpt: [
+    excerpt: [
       `<i>Da onenh góhiiya’ enskenongóhden’</i><br>So now right here I shall sing for you`,
       `<i>nengén ne’ songwaniyosgo’yeni.</i><br>who have set down this feast for us.`,
       `<i>Da onen di’ engihwa’nee’ga’</i><br>So now moreover I will speak kindly`,
@@ -1583,7 +1700,7 @@ export const stirrPoetry = [
       `<i>da naaye’ di” skasawah’kwa’ nengen ne’ ongwaena’ deyenagaenhe’sta’.</i><br>And moreover it shall commence at the beginning of this our song (and go on) to the end of the song.`,
       `<i>wegondaya we’egondaya’a wegondaya yoohinen he é</i>`,
       `<i>gagwegongi’ he’keyadele’a’a wa’aga’anonhsayendondye’ a’a’</i><br>All my grandchildren’s houses stretched out in a row.`
-    ],*/
+    ],
     excerpt: [
       `So now right here I shall sing for you<br>who have set down this feast for us.`,
       `So now moreover I will speak kindly<br>to this one to help her, as <+>He[the Creator]</+> said, so that when the ceremony is finished<br>this one well disposed she shall be. So now<br>then I shall go through with it.`,
@@ -1619,6 +1736,58 @@ export const stirrPoetry = [
     ref: [
       { id: "fenton-1942-songs-iroquois-longhouse", type: "book", title: "Songs from the Iroquois longhouse: program notes for an album of American Indian music from the eastern woodlands", contributors: [ { firstName: "William N.", lastName: "Fenton", role: "author" }, { firstName: "", lastName: "Archive of American Folk Song", role: "contributor" } ], pubDate: { year: 1942 }, url: "https://catalog.hathitrust.org/Record/102161232", publisher: "Smithsonian Institution (Publication 3691) / Library of Congress", location: "Washington, D.C.", medium: "Print (First Edition) / Program Notes", meta: { notes: "A primary ethnomusicological resource for the Haudenosaunee. It covers the 'Great Feather Dance', 'Midwinter Festival Chants', and 'Medicine Man’s Celebration'. It explains the use of the water drum and horn rattle and the specific ceremonial protocols of the Seneca, Onondaga, and Cayuga nations.", grade: "D", tags: ["Haudenosaunee", "Iroquois", "Longhouse", "Seneca", "Onondaga", "Cayuga", "William Fenton", "Ethnomusicology", "Water Drum", "Midwinter Festival"] } },
       { id: "drumhop-pg182-grand-river-seneca-medicine-songs", type: "webpage", title: "Grand River Seneca: Songs from the Iroquois Longhouse (Hadi’hi’du:s)", containerTitle: "Drumhop: Six Nations Music", contributors: [ { firstName: "Lowell", lastName: "Blanchard", role: "curator" }, { firstName: "Raymond", lastName: "Spragg", role: "singer" }, { firstName: "William N.", lastName: "Fenton", role: "original_collector" } ], pubDate: { year: 2024 }, url: "https://drumhop.com/music.php?page=182", publisher: "Onasakenrat / Drumhop", location: "Six Nations of the Grand River, Ontario", medium: "Digital Audio Archive", meta: { notes: "Digital access to the Hadi’hi’du:s (Society of Medicine Men) songs. These recordings are characterized by the rapid, high-pitched beat of the 'Little Water Drum' and the sharp rhythmic accompaniment of the horn rattle. It represents a sacred ceremonial cycle used for healing.", grade: "D", tags: ["Seneca", "Haudenosaunee", "Little Water Drum", "Hadi’hi’du:s", "Medicine Society", "Six Nations", "Grand River", "Archival Audio"] } }
+    ]
+  },*/
+  {
+    id: "AMEASTP",
+    title: { original: "Tsi Karhá:kta" /*`Teiohnionkwarákta`*/, translation: "At the Wood’s Edge" },
+    intermediary: "Sakayengwaraton",
+    group: {people: "Iroquois", language: "Mohawk", religion: "Gaihwi:io", location: "New York, US"},
+    info: [
+      `The Ancient Rites of the Condolence Council are the series of civic and spiritual recitals conducted in the course of installing a successor and restoring community balance after the death of a prominent Haudenosaunee political leader. The text is a stunningly innovative cultural achievement, combining aspects of poetry, oratory, drama, and politics into a single ceremonial format. The excerpt provided here, <i>At the Wood’s Edge</i>, is an elegant and sensitive address that precedes the ceremony proper, welcoming in the participating delegates from their travels. It comes to us from a book kept by Sakayengwaraton (whose name means “Disappearing Mist”, referring to the haze which rises from the ground on an autumn morning and vanishes as the day advances) that was used to preside over sessions of the Condolence Council. The text, originally composed around 1142, was first written down in the latin script, by a Mohawk leader called Chief David, in the 1750s.`
+    ],
+    excerpt: [
+      `Now today I have been greatly startled by your voice coming through the forest to this opening. You have come with troubled mind through all obstacles. You kept seeing the places where they met on whom we depended, my offspring. How then can your mind be at ease? You kept seeing the footmarks of our forefathers; and all but perceptible is the smoke where they used to smoke the pipe together. Can then your mind be at ease when you are weeping on your way?`,
+      `Great thanks now, therefore, that you have safely arrived. Now, then, let us smoke the pipe together. Because all around are hostile agencies which are each thinking, “I will frustrate their purpose.” Here thorny ways, and here falling trees, and here wild beasts lying in ambush. Either by these you might have perished, my offspring, or, here by floods you might have been destroyed, my offspring, or by the uplifted hatchet in the dark outside the house. Every day these are wasting us; or deadly invisible disease might have destroyed you, my offspring.`,
+      `Great thanks now, therefore, that in safety you have come through the forest. Because lamentable would have been the consequences had you perished by the way, and the startling word had come, “Yonder are lying bodies, yea, and of leaders!” And they would have thought in dismay, what had happened, my offspring.`,
+      `Our forefathers made the rule, and said, “Here they are to kindle a fire; here, at the edge of the woods, they are to condole with each other in few words.” But they have referred to the Council House all business to be duly completed, as well as for the mutual embrace of condolence. And they said, “Thither shall they be led by the hand, and shall be placed on the principal seat.”`,
+      `Now, therefore, you who are our friends of the Wolf clan:`,
+      `&emsp;&emsp;The broad woods.<br>&emsp;&emsp;Grown up to bushes again.<br>&emsp;&emsp;Beautiful plain.<br>&emsp;&emsp;Protruding stone.<br>&emsp;&emsp;Between two lines.<br>&emsp;&emsp;Two families in a long-house,<br>&emsp;&emsp;one at each end.<br>&emsp;&emsp;Drooping wings.`,
+      `Such is the extent of the Wolf clan.`,
+      `Now, then, thy children of the two clans of the Tortoise:`,
+      `&emsp;&emsp;On the hill side.<br>&emsp;&emsp;A person standing there.<br>&emsp;&emsp;<i>Wahkérhon.</i><br>&emsp;&emsp;<i>Kahentóhon.</i><br>&emsp;&emsp;<i>Tokwén:io.</i><br>&emsp;&emsp;<i>Ka’ihekwarà:ke.</i>`,
+      `Such is the extent of the Tortoise clan.`,
+      `Now these thy brothers of the Bear clan:`,
+      `&emsp;&emsp;The Forks.<br>&emsp;&emsp;It is a high hill.<br>&emsp;&emsp;Dry branches fallen to the ground.<br>&emsp;&emsp;The springs.`,
+      `Now these have been added lately:`,
+      `&emsp;&emsp;Taken over the woods.<br>&emsp;&emsp;White.<br>&emsp;&emsp;The place of flags, rushes.<br>&emsp;&emsp;Outlet of the river.<br>&emsp;&emsp;To the old place.`,
+      `Such is the extent of the Bear clan.`,
+      `These were the clans in ancient times.`
+    ],
+    excerptOrig: [
+      `Ó:nen wehniserá:te wakatierenhkó:wa tesawennawén:rate ne kén:te iorhó:ton. Tesahahishón:ne tonwenhratstanión:ne ne kén:te kahronhwán:ion. Tesatkahthohseróntie ronatennosentónhkwe ionkwa'nikonhtáhkwenne, koniennetáhkwen. Ne káti ken naioianerá:tie ne sanikón:ra? Tahsatkahthohserón:ne ratiianarén:ion onkwa'sotsherashonhkén:ha; ne ok tetkanó:ron ne shé:kon aioienkwaróhthake tsi ratihrotonhkwákwe. Ne káti ken naioianerá:tie ne sanikón:ra tesakahserentonión:ne?`,
+      `Niawenhkó:wa káti nón:wa ó:nen skennén:tsi tshisaiatirhé:hon. Ó:nen nón:wa ohserón:ni tenihrohkwaién:en. Asekén: tshiwakwé:kon teiunenniatén:ion ne ne konnerhón:nion, “Iehenskerihwahtón:te.” Kén: iotnionkwaratón:nion, ne ón:ni kén: iotata'kará:hon, ne ón:ni kén: kontisahsó:ton. Né: tens aesaiatienénhton, koniennetáhkwen, ne ón:ni kén: kahnekón:nion né: tens aesaiatienénhton, koniennetáhkwen, ne ón:ni kén: wa'seraketótahnese kén: tewahsataién:ha kanonhsaktá:tie. Niatewehniserá:ke ionkwakarón:ni; ón:ni tátkon iah tekakonhsón:te ohsonterahkó:wa né: tens aesaiatienénhton, koniennetáhkwen.`,
+      `Niawenhkó:wa káti nón:wa ó:nen skennén:tsi thatesarhatiá:kon. Asekén: kanó:ron tsi naiawénhon ne ne aesahahiiénenhon, ne ne aiakotierénhon aiaká:wen, “Í:si teieiataké:ron, áhkwah teiakonakarón:ton!” Aiakawé:ron oh nonné:ken niioterenhhá:tie, ne koniennetáhkwen.`,
+      `Rotirihwí:son onkwa'sótshera, ne rón:en, “Kén: heniontatsistaiénhahse. Kén: teiohnionkwarákta ehteniontatitenrán:ion orihwókón:ha.” Kén:sane ieshotirihwaién:en orihwakwé:kon iatenkarihwentá:seron, ne ne áhkwah teniontatiatohserónhko. Ne ón:ni ne rón:en, “Etho nón:we heniontatenónhsine, kanaktakwenniió:ke heniontatité:ron.”`,
+      `Ó:nen káti í:se sewe'riénhskwe satahionníshon:`,
+      `&emsp;&emsp;Karhatión:ni.<br>&emsp;&emsp;Ohskawaserénhon.<br>&emsp;&emsp;Kéntio.<br>&emsp;&emsp;Oneniú:te.<br>&emsp;&emsp;Teseró:ken.<br>&emsp;&emsp;Tehotitsinhará:kwen.<br>&emsp;&emsp;Ohrekión:ni.<br>&emsp;&emsp;Teioiewén:ton.`,
+      `Étho ne ní:wa ne akothahionníshon.`,
+      `Ó:nen ne ne she'há:wa teiakotará:ke raniahténshon:`,
+      `&emsp;&emsp;Kanehsatà:ke.<br>&emsp;&emsp;Onkwe'tié:te.<br>&emsp;&emsp;Wahkérhon.<br>&emsp;&emsp;Kahentóhon.<br>&emsp;&emsp;Tokwén:io.<br>&emsp;&emsp;Ka'ihekwarà:ke.`,
+      `Étho ne ní:wa ne raniahténshon.`,
+      `Ó:nen ne ne tsiataté:ken rohskerewá:ke:`,
+      `&emsp;&emsp;Teiaó:ken.<br>&emsp;&emsp;Tsononté:se.<br>&emsp;&emsp;Otskwiraké:ron.<br>&emsp;&emsp;Ohnawé:ron.`,
+      `Ó:nen ne ne ónhwa keháhshon:ha:`,
+      `&emsp;&emsp;Karhawenhratón.<br>&emsp;&emsp;Kará:ken.<br>&emsp;&emsp;Teio'hé:ro.<br>&emsp;&emsp;Teiohswé:ken.<br>&emsp;&emsp;Okstén:ke.`,
+      `Étho ne ní:wa rohskerewá:ke.`,
+      `Eh nikatarakéhne orihwaká:ion.`
+    ],
+    infoURL: "",
+    mediaURL: [""],
+    textURL: "",
+    ref: [
+      { id: "horatio-1883", type: "book", title: "The Iroquois Book of Rites", contributors: [ { firstName: "Horatio", lastName: "Hale", role: "editor" }, { firstName: "John Smoke Johnson", lastName: "Sakayengwaraton", role: "editor" }, { firstName: "John Buck", lastName: "Skanawati", role: "editor" } ], pubDate: { year: 1883 }, location: "Philadelphia", publisher: "D.G. Brinton", url: "http://archive.org/details/iroquoisbookofri00hale", meta: { grade: "C" } },
+      { id: "michelson_2024_mohawk_dictionary", type: "book", title: "A Dictionary of Kanien’kéha (Mohawk) with Connections to the Past", contributors: [ { firstName: "Gunther", lastName: "Michelson", role: "author" }, { firstName: "Karin", lastName: "Michelson", role: "author" } ], pubDate: { year: 2024 }, location: "Toronto", publisher: "University of Toronto Press", meta: { grade: "A" } }
     ]
   },
   {
@@ -1813,13 +1982,23 @@ export const stirrPoetry = [
     info: [
       `The preparations for the <i>nhiok</i> female naming ritual begin on the day preceding the return of the men from their collective hunt.`,
       `The <i>berarubu</i> (manioc cakes baked in a stone oven) are prepared by the mothers (<i>nã</i>) and the mothers’ sisters (<i>nã kaok</i>) of the female name-recipients. The fathers make the artefacts that will be used during the ceremony, that is the <i>krokroktire</i> (large feathered headdress with one row of red macaw feathers and another of harpy eagle feathers) and the <i>pre</i> (large belt made of cotton beads).`,
-      `The female name-recipients are painted in their houses by their mothers with the <i>kuo ku ã ok</i> design, this painting being carried out entirely with a palm-rib stylet both on the body and the face. In the afternoon, the men gather in the men’s house in the middle of the plaza (<i>ngob</i>) and start singing the three first verses of the <i>nhiok</i> chant. After repeating this for a long time, they start to move outwards towards the female name-recipient’s house, dancing and singing.`
+      `The female name-recipients are painted in their houses by their mothers with the <i>kuo ku ã ok</i> design, this painting being carried out entirely with a palm-rib stylet both on the body and the face. In the afternoon, the men gather in the men’s house in the middle of the plaza (<i>ngob</i>) and start singing the three first verses of the <i>nhiok</i> chant, including the <i>min ngrere</i> (note: all three are given in the excerpt for context). After repeating this for a long time, they start to move outwards towards the female name-recipient’s house, dancing and singing.`
     ],
     excerpt: [
-      `Let us all walk and arrive<br>Where the kokotire crocodile lies on the water<br>With side warming up<br>Nhiok goes bathing with her head bent`
+      `<i>I</i>. <b>Large hummingbird’s chant</b>`,
+      `Hummingbird and parrot<br>Nhiok is standing<br>Hummingbird is bathing`,
+      `<sp><i>II</i>. <b>Crocodile’s chant</b>`,
+      `Let us all walk and arrive<br>Where the kokotire crocodile lies on the water<br>With side warming up<br>Nhiok goes bathing with her head bent`,
+      `<sp><i>III</i>. <b>Small hummingbird’s chant</b>`,
+      `The feathers are drying in the sun<br>I am going to wait and then kill crocodile<br>Male hummingbird cannot see<br>Nhiok bathing bent`
     ],
     excerptOrig: [
-      `Góra me mrãm boi nе<br>min kókótire ngo ató<br>mãna nhiok kóré kuman ibô ne<br>eae eae eae gu ga`
+      `<i>I</i>. <b>Nhuiti ngrere</b>`,
+      `Anbiuinhiuire a na kruoi<br>Nhiok nhoikóré pari bê<br>ngo tó djua eae eae eae gu ga`,
+      `<sp><i>II</i>. <b>Min ngrere</b>`,
+      `Góra me mrãm boi nе<br>min kókótire ngo ató<br>mãna nhiok kóré kuman ibô ne<br>eae eae eae gu ga`,
+      `<sp><i>III</i>. <b>Nhuigrire ngrere</b>`,
+      `Amin angró tutchi kamã<br>ne ba kamã kótó a bin<br>Nhiui - mu nhiokóré pumu ketere<br>kumã ibônhodja eae eae eae gu ga`
     ],
     infoURL: "https://folkways.si.edu/traditional-music-of-the-world-vol-7-ritual-music-of-the-kayapo-xikrin-brazil/american-indian-world/album/smithsonian",
     bioURL: "https://pib.socioambiental.org/en/Povo:Kayap%C3%B3_Xikrin",
@@ -1844,6 +2023,12 @@ export const stirrPoetry = [
       `Deep,<br>long shadow.<br>&emsp;&emsp;True:<br>&emsp;&emsp;I am alone.<br>Vast and dense cold.<br>Deep shadow.<br>Suddenly I move,<br>awaken.<br>&emsp;&emsp;I am truly alone.`,
       `I was long asleep within me.<br>Emerge to keep vigil,<br>move.<br>Yes, I was asleep within me.<br>&emsp;&emsp;I am truly alone.`,
       `Emerge,<br>ascend.<br>Suddenly I raise my head.<br>Emerge,<br>move.<br>Awaken.<br>&emsp;&emsp;But I am still alone.<br>&emsp;&emsp;Truly alone.`
+    ],
+    excerptOrig: [
+      `Pytũ…<br>Ajejopypa.<br>&emsp;&emsp;Cheño gueteri.`,
+      `Hypy<br>mba’e hũ puku<br>&emsp;&emsp;¡Ajéiko!<br>&emsp;&emsp;Cheño gueteri.<br>Tuicha ro’y anambusu.<br>Hypy.<br>Aku’e sapy’a.<br>Apáy.<br>&emsp;&emsp;Cheño gueteri.`,
+      `Heta ake chepype.<br>Asẽ.<br>Aku’e.<br>Heta ake chepype ra’e.<br>&emsp;&emsp;Cheño gueteri.`,
+      `Asẽ.<br>Ajupi.<br>Añakãrapu’ãsapy’a<br>Asẽ.<br>Aku’e.<br>apáymara’e.<br>&emsp;&emsp;Cheño gueteri.<br>&emsp;&emsp;Cheño gueteri.`
     ],
     infoURL: "",
     mediaURL: ["https://youtu.be/MkbI5AbrZHc?start=128","https://youtu.be/CIs9yyuxpC8"],
@@ -2375,7 +2560,7 @@ export const stirrPoetry = [
       `Luk-of-Heaven was a Uone man. Reportedly he was a master speaker who knew all the stories of olden times. When he became an old man he got sick, worsened, and died. Now when he had closed his eyes in death, those beside him did not decide to bury his body quickly.`,
       `When he had died and was lying on his mat, his body was lying there but his spirit was going about everywhere, reportedly walking on the seas and under the seas and going to the lands abroad and the lands nearby, until finally his spiritual voyage was finished, and his spirit returned again into his body, and he came to life again.`,
       `He then composed a song, supposedly a song about his spiritual travels around ths earth. And there were many who were astounded at this man’s travels, and also at how he could compose this song after having died and come to life, and was again clever and could fit the words of the song together so that they would go along well. And those who were with him learned the song.`,
-      `<b>LUELEN BERNART</b>, born November 28, 1866, was a Pohnpeian nobleman of the Likitan clan (which held the title of Nahnken, prime minister) with strong ties to the ruling families of two of the five kingdoms of Pohnpei. His book, a compilation of the legends, myths, chants, songs, spells, and botanical lore of Pohnpei, was the first written by a Micronesian.`
+      `<b>LUELEN BERNART</b>, born November 28, 1866, was a Pohnpeian nobleman of the Likitan clan (which held the title of Nahnken, prime minister) with strong ties to the ruling families of two of the five kingdoms of Pohnpei. His book, a compilation of the legends, myths, chants, songs, spells, and botanical lore of Pohnpei, was the first written in latin script by a Micronesian.`
     ],
     excerpt: [
       `<i>1.</i>`,
@@ -2454,7 +2639,7 @@ export const cultFeatFilms = [
     id: "AFNECFF",
     title: { original: "ላምብ", transliteration: "Lamibi", translation: "Lamb" },
     year: 2015,
-    group: {people: "Amhara", language: "Amharic", location: "Amhara, ET"},
+    group: {people: "Amhara", language: "Amharic", location: "Amhara Region, ET"},
     info: [
       `When his father must travel to Addis Ababa to look for work, a boy is sent to live with his distant relatives. He takes his pet sheep, but the upcoming holiday spells danger for his friend.`,
       `Dir/Scr <b>YARED ZELEKE</b> left his native Ethiopia at age 10 to live with his father in the United States, where he received his training in filmmaking at New York University. For his first feature film, <i>Lamb</i>, he cast actors from traditional theater, locals from rural villages, and a clever lamb.`
@@ -3241,7 +3426,7 @@ export const presMusDrama = [
     id: "AFNEPMD",
     title: {original: "ኣሸንዳ", transliteration: "Ashenda"},
     century: null,
-    group: {people: "Tigrayan", language: "Tigrinya", location: "Tigray, ET"},
+    group: {people: "Tigrayan", language: "Tigrinya", location: "Tigray Region, ET"},
     info: [
       `For one week late in the rainy season of Kiremt, when the green fields are setting seeds for harvest and the <+>ashenda[Kniphofia foliosa]</+> plant is in flower, girls and young women in the Tigray region of northern Ethiopia and Eritrea participate in a series of performances of song, poetry, and dance. Although the festival is known by many names, including Ayeni Wari in Axum, Shadey in Agew, Mariya in Adigrat, and Ashenda in Gondar, its features remain largely the same across the communities in which it’s celebrated: women dress up and entertain the families of their neighborhood, with festivities culminating in a competition.`,
       `Spectators typically give the girls donations for their efforts, which proceeds typically benefit the poorest in the community. Excess contributions typically go to the church. Though there are prominent Christian facets of the tradition, its roots likely rest in more local cultural ceremony. Recent adoption of the festival as ‘intangible cultural heritage’ by the Ethiopian state in some cases threatens to limit the relaxing of social constraints experienced by its female participants through a commodification and standardization that has come with its increased observability.`

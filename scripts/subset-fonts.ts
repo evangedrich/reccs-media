@@ -16,6 +16,55 @@ import subsetFont from "subset-font";
 const FONTS_DIR = join(process.cwd(), "src/app/fonts");
 const HASH_FILE = join(FONTS_DIR, ".subset-hash");
 
+// ---------------------------------------------------------------------------
+// The JuliaMono core layer
+//
+// `preload` is all-or-nothing per localFont() call, so the eight JuliaMono faces
+// fonts.ts serves were 630 KB of preload hints on the critical path of every route —
+// measured at 508ms of FCP on a throttled connection. Most of that weight is glyphs
+// for entry titles: the subset covers all 1756 codepoints the site can render, but
+// only 399 of them occur outside the media dataset, and an entry title is never on
+// screen at first paint.
+//
+// So JuliaMono ships as two layers. The core layer is cut to those 399 codepoints
+// (~50 KB/face) and carries a `unicode-range` naming exactly them; the existing full
+// subset stays as an unpreloaded second family for everything else. A character in
+// the range renders from the preloaded core; anything else falls through.
+//
+// Splitting by WEIGHT instead would have been wrong and is worth spelling out, since
+// it is the obvious move: CSS picks a family per character and only then matches
+// weight *within* that family, falling through solely on a missing glyph. A core
+// family holding 400+700 would therefore serve `A` at font-weight 900 as synthetic
+// bold rather than reaching the real Black face in the next family. Both layers carry
+// all eight weights for that reason — they differ only in which characters they claim.
+//
+// next/font refuses any option that isn't an explicitly written literal, so the range
+// can't be imported into a localFont() call — which is just as well: the whole call is
+// generated here instead, beside the cut it describes, and the two can never drift apart
+// by hand.
+const CORE_MODULE_FILE = join(FONTS_DIR, "juliaMono.ts");
+
+// Which codepoints each layer can actually draw, for check-core-coverage.ts. A build
+// artifact for that check, not something the app imports.
+const COVERAGE_FILE = join(process.cwd(), "scripts/julia-coverage.json");
+
+/** Source files whose characters belong to the full layer, not the core one. */
+const DATASET_SOURCES = ["lib/local-media.ts"];
+
+// The eight faces the body font serves, in both layers — fonts.ts re-exports them. The
+// two lists must match: a face in one and not the other is either a weight that silently
+// falls back to the full layer or a file cut for nothing.
+const JULIA_CORE_FACES: { file: string; weight: string; style: "normal" | "italic" }[] = [
+  { file: "JuliaMono-Light.woff2",         weight: "300", style: "normal" },
+  { file: "JuliaMono-Regular.woff2",       weight: "400", style: "normal" },
+  { file: "JuliaMono-RegularItalic.woff2", weight: "400", style: "italic" },
+  { file: "JuliaMono-SemiBold.woff2",      weight: "600", style: "normal" },
+  { file: "JuliaMono-Bold.woff2",          weight: "700", style: "normal" },
+  { file: "JuliaMono-BoldItalic.woff2",    weight: "700", style: "italic" },
+  { file: "JuliaMono-ExtraBold.woff2",     weight: "800", style: "normal" },
+  { file: "JuliaMono-Black.woff2",         weight: "900", style: "normal" },
+];
+
 // Self-hosted font families to subset: directory name -> weight files live directly
 // inside it; subsets are written to its `subset/` sub-directory.
 //
@@ -171,9 +220,14 @@ function assertNoEmptyTables(woff2: Buffer, label: string): void {
   }
 }
 
-function collectUsedText(): string {
+function collectUsedText(exclude: string[] = []): string {
   let raw = "";
   for (const file of walkSource(join(process.cwd(), "src/app"))) {
+    // juliaMono.ts is generated below and lives under src/app. It is pure ASCII,
+    // so reading it would change nothing, but skipping it keeps the character set a
+    // function of hand-written source alone — no scan that feeds on its own output.
+    if (file === CORE_MODULE_FILE) continue;
+    if (exclude.some((suffix) => file.endsWith(suffix))) continue;
     raw += readFileSync(file, "utf8");
   }
   // Drop HTML/JSX tags so markup like <i>, <br>, <span> isn't counted as glyphs;
@@ -189,6 +243,190 @@ function collectUsedText(): string {
 
   // Sort for a stable, deterministic hash regardless of scan order.
   return [...chars].sort().join("");
+}
+
+/**
+ * The codepoints a font's `cmap` actually draws. Read from an sfnt cut rather than the
+ * woff2 one purely because it is uncompressed and so can be walked without decoding.
+ *
+ * This is the difference between the characters *asked* for and the ones the typeface
+ * turns out to have. JuliaMono has no glyph for several the site uses (ﷺ, ＋, CJK), and a
+ * unicode-range that claims them would send the browser through the core face, then the
+ * unpreloaded 75 KB full face, before finally reaching the OS font that can draw them —
+ * a wasted download per character, which is the exact trap layout.tsx already documents
+ * for the unsubset font. So the range is built from coverage, not from intent.
+ */
+function cmapCodepoints(ttf: Buffer): Set<number> {
+  const numTables = ttf.readUInt16BE(4);
+  let cmapOff = -1;
+  for (let i = 0; i < numTables; i++) {
+    const rec = 12 + i * 16;
+    if (ttf.toString("ascii", rec, rec + 4) === "cmap") cmapOff = ttf.readUInt32BE(rec + 8);
+  }
+  if (cmapOff < 0) throw new Error("subset has no cmap table");
+
+  // Prefer a format 12 subtable (full Unicode) over format 4 (BMP only).
+  let best = -1;
+  let bestFormat = -1;
+  const numSub = ttf.readUInt16BE(cmapOff + 2);
+  for (let i = 0; i < numSub; i++) {
+    const rec = cmapOff + 4 + i * 8;
+    const off = cmapOff + ttf.readUInt32BE(rec + 4);
+    const format = ttf.readUInt16BE(off);
+    if ((format === 12 && bestFormat !== 12) || (format === 4 && bestFormat < 0)) {
+      best = off;
+      bestFormat = format;
+    }
+  }
+  if (best < 0) throw new Error("subset has no format 4 or 12 cmap subtable");
+
+  const covered = new Set<number>();
+  if (bestFormat === 12) {
+    const nGroups = ttf.readUInt32BE(best + 12);
+    for (let g = 0; g < nGroups; g++) {
+      const rec = best + 16 + g * 12;
+      const start = ttf.readUInt32BE(rec);
+      const end = ttf.readUInt32BE(rec + 4);
+      const startGlyph = ttf.readUInt32BE(rec + 8);
+      for (let cp = start; cp <= end; cp++) if (startGlyph + (cp - start) !== 0) covered.add(cp);
+    }
+  } else {
+    const segX2 = ttf.readUInt16BE(best + 6);
+    const endsAt = best + 14;
+    const startsAt = endsAt + segX2 + 2;
+    const deltasAt = startsAt + segX2;
+    const rangeAt = deltasAt + segX2;
+    for (let s = 0; s < segX2 / 2; s++) {
+      const end = ttf.readUInt16BE(endsAt + s * 2);
+      const start = ttf.readUInt16BE(startsAt + s * 2);
+      if (start > end) continue;
+      const delta = ttf.readInt16BE(deltasAt + s * 2);
+      const rangeOffset = ttf.readUInt16BE(rangeAt + s * 2);
+      for (let cp = start; cp <= end && cp !== 0xffff; cp++) {
+        let glyph: number;
+        if (rangeOffset === 0) glyph = (cp + delta) & 0xffff;
+        else {
+          const at = rangeAt + s * 2 + rangeOffset + (cp - start) * 2;
+          if (at + 1 >= ttf.length) continue;
+          const g = ttf.readUInt16BE(at);
+          glyph = g === 0 ? 0 : (g + delta) & 0xffff;
+        }
+        if (glyph !== 0) covered.add(cp);
+      }
+    }
+  }
+  return covered;
+}
+
+/**
+ * `U+20-7E,U+A0-FF,U+101,…` — codepoints as a @font-face `unicode-range`, contiguous runs
+ * collapsed. Fed from cmapCodepoints above, so the declaration always describes glyphs
+ * that exist in the files it is generated beside.
+ */
+function unicodeRangeOf(codepoints: Iterable<number>): string {
+  const cps = [...new Set(codepoints)].sort((a, b) => a - b);
+  const hex = (n: number) => n.toString(16).toUpperCase();
+  const parts: string[] = [];
+  for (let i = 0; i < cps.length; ) {
+    let j = i;
+    while (j + 1 < cps.length && cps[j + 1] === cps[j] + 1) j++;
+    parts.push(i === j ? `U+${hex(cps[i])}` : `U+${hex(cps[i])}-${hex(cps[j])}`);
+    i = j + 1;
+  }
+  return parts.join(",");
+}
+
+/** Cuts the core layer described at the top of this file and generates its localFont(). */
+async function cutJuliaCore(coreText: string, fullText: string): Promise<void> {
+  const familyDir = join(FONTS_DIR, "JuliaMono");
+  const outDir = join(familyDir, "subset", "core");
+  mkdirSync(outDir, { recursive: true });
+
+  const perFace = await Promise.all(
+    JULIA_CORE_FACES.map(async ({ file }) => {
+      const input = readFileSync(join(familyDir, file));
+      const output = await subsetFont(input, coreText, { targetFormat: "woff2" });
+      assertNoEmptyTables(output, `JuliaMono/subset/core/${file}`);
+      writeFileSync(join(outDir, file), output);
+
+      console.log(`  JuliaMono/subset/core/${file}: ${(output.length / 1024).toFixed(0)} KB`);
+      return {
+        core: cmapCodepoints(await subsetFont(input, coreText, { targetFormat: "sfnt" })),
+        full: cmapCodepoints(await subsetFont(input, fullText, { targetFormat: "sfnt" })),
+      };
+    }),
+  );
+  if (!perFace.length) throw new Error("no core faces cut");
+
+  // Intersected across the eight faces: a codepoint one weight can draw and another
+  // cannot would otherwise send just that weight through to the full layer.
+  const intersect = (sets: Set<number>[]) =>
+    sets.reduce((a, b) => new Set([...a].filter((cp) => b.has(cp))));
+  const covered = intersect(perFace.map((f) => f.core));
+  const coveredFull = intersect(perFace.map((f) => f.full));
+
+  const asked = new Set([...coreText].map((c) => c.codePointAt(0)!));
+  const undrawable = [...asked].filter((cp) => !covered.has(cp));
+  console.log(
+    `  core coverage: ${covered.size}/${asked.size} codepoints drawable` +
+      `${undrawable.length ? ` (${undrawable.length} the typeface lacks, left to the OS)` : ""}`,
+  );
+
+  // What check-core-coverage.ts needs to tell a real regression from a non-event: a
+  // character neither layer can draw has always come straight from the OS font and costs
+  // nothing, while one the full layer *can* draw but the core cannot is a 75 KB fetch and
+  // a visible flash the moment it appears on a prerendered page.
+  const gap = [...coveredFull].filter((cp) => !covered.has(cp));
+  writeFileSync(
+    COVERAGE_FILE,
+    JSON.stringify({ core: unicodeRangeOf(covered), fullOnly: unicodeRangeOf(gap) }, null, 2) + "\n",
+  );
+
+  const src = JULIA_CORE_FACES.map(
+    ({ file, weight, style }) =>
+      `    { path: './JuliaMono/subset/core/${file}', weight: '${weight}', style: '${style}' },`,
+  ).join("\n");
+  const srcFull = JULIA_CORE_FACES.map(
+    ({ file, weight, style }) =>
+      `    { path: './JuliaMono/subset/${file}', weight: '${weight}', style: '${style}' },`,
+  ).join("\n");
+
+  writeFileSync(
+    CORE_MODULE_FILE,
+    `// GENERATED by scripts/subset-fonts.ts — do not edit; re-run \`pnpm subset-fonts\`.
+//
+// The two layers of the body font. Each \`unicode-range\` lists the codepoints that
+// layer's files were measured to actually draw, so a declaration can never claim a glyph
+// the file lacks. See the block at the top of that script for why the split exists.
+//
+// Both layers are ranged, including the full one. A family with no unicode-range is
+// assumed to cover everything, so the browser downloads the matching face *before* it can
+// discover the glyph is missing — which for the characters JuliaMono simply lacks (ﷺ, ＋,
+// CJK) meant fetching 75 KB per weight to learn nothing. Ranged, those characters skip
+// both layers and go straight to the OS font, as they always ended up doing anyway.
+import localFont from 'next/font/local';
+
+export const juliaMonoCore = localFont({
+  src: [
+${src}
+  ],
+  display: 'swap',
+  adjustFontFallback: false,
+  declarations: [{ prop: 'unicode-range', value: "${unicodeRangeOf(covered)}" }],
+});
+
+export const juliaMonoFull = localFont({
+  src: [
+${srcFull}
+  ],
+  variable: '--font-julia-full',
+  display: 'swap',
+  preload: false,
+  adjustFontFallback: false,
+  declarations: [{ prop: 'unicode-range', value: "${unicodeRangeOf(coveredFull)}" }],
+});
+`,
+  );
 }
 
 // Whole-font (NOT subset) static instances for original-language excerpts on entry pages;
@@ -251,16 +489,21 @@ async function main() {
   const force = process.argv.includes("--force");
   await instanceFullFonts();
   const text = collectUsedText();
-  const hash = createHash("sha256").update(text).digest("hex");
-  const codepoints = [...new Set([...text].map((c) => c.codePointAt(0)))].length;
+  const coreText = collectUsedText(DATASET_SOURCES);
+  // Both sets feed the hash: a change confined to the dataset still moves the full
+  // subset, and a change outside it moves the core cut and its unicode-range.
+  const digest = (s: string) => createHash("sha256").update(s).digest("hex");
+  const hash = digest(digest(text) + digest(coreText));
+  const count = (s: string) => [...new Set([...s].map((c) => c.codePointAt(0)))].length;
+  const codepoints = count(text);
 
   if (!force && existsSync(HASH_FILE) && readFileSync(HASH_FILE, "utf8").trim() === hash) {
     console.log(`[subset-fonts] up to date (${codepoints} codepoints) — skipping.`);
     return;
   }
 
-  console.log(`[subset-fonts] subsetting for ${codepoints} codepoints...`);
-  const jobs: Promise<void>[] = [];
+  console.log(`[subset-fonts] subsetting for ${codepoints} codepoints (core: ${count(coreText)})...`);
+  const jobs: Promise<void>[] = [cutJuliaCore(coreText, text)];
 
   for (const family of FONT_FAMILIES) {
     const familyDir = join(FONTS_DIR, family.dir);

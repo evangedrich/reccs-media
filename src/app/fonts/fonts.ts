@@ -174,20 +174,26 @@ export const ingeoTifinagh = localFont({
 // the six dropped faces were pure preload cost. Italic is matched on style before
 // weight, so italic text at a dropped weight lands on the nearest remaining italic
 // rather than being synthesised.
-export const juliaMonoSubset = localFont({
-  src: [
-    { path: './JuliaMono/subset/JuliaMono-Light.woff2',         weight: '300', style: 'normal' },
-    { path: './JuliaMono/subset/JuliaMono-Regular.woff2',       weight: '400', style: 'normal' },
-    { path: './JuliaMono/subset/JuliaMono-RegularItalic.woff2', weight: '400', style: 'italic' },
-    { path: './JuliaMono/subset/JuliaMono-SemiBold.woff2',      weight: '600', style: 'normal' },
-    { path: './JuliaMono/subset/JuliaMono-Bold.woff2',          weight: '700', style: 'normal' },
-    { path: './JuliaMono/subset/JuliaMono-BoldItalic.woff2',    weight: '700', style: 'italic' },
-    { path: './JuliaMono/subset/JuliaMono-ExtraBold.woff2',     weight: '800', style: 'normal' },
-    { path: './JuliaMono/subset/JuliaMono-Black.woff2',         weight: '900', style: 'normal' },
-  ],
-  display: 'swap',
-  adjustFontFallback: false,
-});
+//
+// JuliaMono ships in two layers, cut by scripts/subset-fonts.ts — read the block at the
+// top of that script for the reasoning; the short version is that `preload` is
+// all-or-nothing per localFont() call, so these eight faces were 630 KB of preload hints
+// on every route (508ms of FCP on a throttled connection) when only 399 of the 1756
+// codepoints they cover can appear before an entry title does.
+//
+// CORE carries those 399 and is preloaded. FULL is the same eight faces over every
+// codepoint the site can render: it sits behind CORE in the stack, unpreloaded, and is
+// fetched only once a character outside the core range is laid out — in practice an entry
+// title, which fontWarmer.tsx pulls during idle so the switch never shows. Both layers
+// carry all eight weights on purpose: CSS resolves family per character and weight only
+// within a family, so a layer missing a weight would render synthetic bold rather than
+// falling through.
+//
+// Both live in the generated juliaMono.ts rather than here because next/font accepts only
+// explicitly written literals, so neither `unicode-range` can be imported — emitting the
+// calls from the subsetting script keeps each declaration and the glyphs inside the files
+// it describes from ever drifting.
+export { juliaMonoCore, juliaMonoFull } from './juliaMono';
 
 // Emoji icon font, applied via className. The icon set is hardcoded UI (not content),
 // so its subset can never go stale — no full fallback layer needed here.

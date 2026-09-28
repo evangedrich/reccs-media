@@ -11,10 +11,11 @@
 		"sync:images": "tsx scripts/sync-images.ts",
 		"revalidate": "tsx scripts/revalidate.ts",
 		"subset-fonts": "tsx scripts/subset-fonts.ts",
+		"check-fonts": "tsx scripts/check-core-coverage.ts",
 		"update-map": "python3 scripts/update-region-polygons.py",
-		"deploy": "pnpm sync --skip-revalidate && pnpm subset-fonts && opennextjs-cloudflare build && opennextjs-cloudflare deploy && pnpm revalidate",
+		"deploy": "pnpm sync --skip-revalidate && pnpm subset-fonts && opennextjs-cloudflare build && pnpm check-fonts && opennextjs-cloudflare deploy && pnpm revalidate",
 		"deploy:quick": "opennextjs-cloudflare build && opennextjs-cloudflare deploy",
-		"upload": "pnpm subset-fonts && opennextjs-cloudflare build && opennextjs-cloudflare upload",
+		"upload": "pnpm subset-fonts && opennextjs-cloudflare build && pnpm check-fonts && opennextjs-cloudflare upload",
 		"preview": "pnpm subset-fonts && opennextjs-cloudflare build && opennextjs-cloudflare preview",
 		"cf-typegen": "wrangler types --env-interface CloudflareEnv ./cloudflare-env.d.ts"
 	},
