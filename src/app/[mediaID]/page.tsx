@@ -9,7 +9,7 @@ import MediaContent from "../components/mediaContent";
 import { getTitle, getByline, isMongol } from "../functions/text";
 import { posterUrl } from "../lib/images";
 import { subregions } from "../lib/subregions";
-import { checkFont } from "../functions/text";
+import { checkFont, LATIN_SCRIPT_FONTS } from "../functions/text";
 
 export async function generateMetadata(
     { params }: { params: Promise<{ mediaID: string }> }
@@ -35,8 +35,9 @@ export default async function DetailPage({ params }: { params: Promise<{ mediaID
     const entry = await getReccById(mediaID);
     if (!entry) notFound();
     const title = getTitle(entry);
-    const titleFont = checkFont(title);
-    const transliteration = getTitle(entry,"transliteration");
+    const titleFont = checkFont(title, entry.group?.language);
+    // A LATIN_SCRIPT_FONTS title is stored as its romanization, so show that plainly too.
+    const transliteration = getTitle(entry,"transliteration") ?? (LATIN_SCRIPT_FONTS[entry.group.language] ? title : undefined);
     const translation = getTitle(entry,"translation");
     const byline = getByline(entry);
     const sortedGroup = entry?.group.people ? { people: entry?.group.people, ...entry?.group } : entry?.group;

@@ -68,6 +68,7 @@ body {
 .font-khmer      { font-family: var(--font-noto-khmer),     var(--font-julia-mono), monospace, sans-serif; }
 .font-balinese   { font-family: var(--font-noto-balinese),  var(--font-julia-mono), monospace, sans-serif; }
 .font-korean     { font-family: var(--font-noto-korean),    var(--font-julia-mono), monospace, sans-serif; }
+.font-avoiuli    { font-family: var(--font-avoiuli),        var(--font-julia-mono), monospace, sans-serif; }
 
 /* The unpreloaded full JuliaMono layer, named directly rather than reached through the
    body stack's unicode-range. Only fontWarmer.tsx uses it: warming by family pulls the
@@ -96,6 +97,7 @@ body {
   --font-noto-korean:     var(--font-noto-korean-full);
   --font-ingeo-tifinagh:  var(--font-ingeo-tifinagh-full);
   --font-misans-tibetan:  var(--font-misans-tibetan-full);
+  --font-avoiuli:         var(--font-avoiuli-full);
 }
 
 /* Traditional Mongolian (bichig) excerpt field, built by mongolExcerpt() in functions/text.ts.

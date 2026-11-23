@@ -23,6 +23,9 @@ const platformName = (url: string): string => {
     if (url.includes("fandango")) return "Fandango";
     if (url.includes("vudu")) return "Vudu";
     if (url.includes("roku")) return "Roku";
+    if (url.includes("pluto")) return "Pluto TV";
+    if (url.includes("paramount")) return "Paramount+";
+    if (url.includes("plex.tv")) return "Plex";
     return url;
 };
 

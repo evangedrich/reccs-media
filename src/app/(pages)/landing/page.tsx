@@ -2,6 +2,8 @@ import { syncopate } from "@/app/fonts/fonts";
 import ColorLink from "@/app/components/colorLink";
 import { preParse } from "@/app/functions/text";
 import { getReccs } from "@/app/lib/reccs";
+import { subregions } from "@/app/lib/subregions";
+import { collections } from "@/app/lib/collections";
 
 const features = [
     {
@@ -66,12 +68,12 @@ export default async function LandingPage() {
     const reccs = await getReccs();
     const refCount = reccs.reduce((s, e) => s + (e.ref?.length ?? 0), 0);
     const stats: [string, string][] = [
-        ["30",                 "subregions"],
-        ["9",                  "collections"],
-        [String(reccs.length), "entries"],
-        [String(refCount),     "citations"],
-        ["10",                 "calendar settings"],
-        ["3",                  "research modes"],
+        [String(subregions.length),  "subregions"],
+        [String(collections.length), "collections"],
+        [String(reccs.length),       "entries"],
+        [String(refCount),           "citations"],
+        ["10",                       "calendar settings"],
+        ["3",                        "research modes"],
     ];
     return (
         <div>

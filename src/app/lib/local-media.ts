@@ -58,7 +58,7 @@ export const modTradNovels = [
       `<b>SAHLE SELLASSIE BERHANE MARIAM</b> is a Gurage author who has written in the Chaha, Amharic, and English languages. His works include six novels, a memoir, and translations of five Western European classics.`
     ],
     excerpt: [
-      `In the village of Wardéna it was evening. A fire of dry olive wood burned without smoke in the open fireplace in Bala’s house, fiickering and casting shadows upon the round walls. Small calves, hungry for their mothers’ udders, bawled in the stable part of the room, for it was time for the cowherd to drive the village cattle home. In Bala’s house the lowing of the returning cattle could be heard.`,
+      `In the village of Wardéna it was evening. A fire of dry olive wood burned without smoke in the open fireplace in Bala’s house, flickering and casting shadows upon the round walls. Small calves, hungry for their mothers’ udders, bawled in the stable part of the room, for it was time for the cowherd to drive the village cattle home. In Bala’s house the lowing of the returning cattle could be heard.`,
       `While Matebet, the maid-servant, rinsed the kettle to prepare evening coffee, Bala’s wife lay on a mat near the fireplace warming herself. She did not feel well; she was far gone in pregnancy, and the birth of the child was expected tonight or tomorrow. Bala sat on the left side of the door, the lower half of which was closed, in the <i>kakat</i>, the part of the big room reserved for the head of the family and for guests. His gourd water-pipe rested on the ground in front of him and he sucked slowly on its wooden tube. As he sat there smoking in silence, he seemed to be pondering whether Kerwagé would give birth to a second daughter, or to a son. Naturally, Bala hoped for a son.`,
       `Presently, as the cattle neared the house, Bala put down the tube of his pipe. He wrapped a little tobacco in a twist of the fiber of the false-banana plant, pouched it in his right cheek, and went outside to receive his cattle. One of his cows, the white one Gwad, if she was not welcomed with a swallow of tobacco juice would wander on into the darkness as if she had had nothing to eat all day. Her ear had been cut to break her of this habit of wandering, but it had not helped. She was already moving around the house toward the field of false-banana plants when Bala called her by name: Gwad! Gwad! She came back for her tobacco juice.`,
       `Four of the cattle entered the house, where Matebet led them to their places and tied them. The male servant Atshéwa led Bala’s other cattle to his second house—for Bala was a man of wealth who owned not only two houses but also many head of cattle, only a few of which were pastured with the cattle of the village. Matebet prepared the clay tripod in the fireplace and put the iron kettle on to boil.`,
@@ -199,11 +199,11 @@ export const modTradNovels = [
     id: "AFSOMTN",
     title: { original: "Nǂisa" },
     author: "Nǂisa",
-    group: {people: "!Kung", language: "Juǀʼhoan", location: "Botswana"},
+    group: {people: "Juǀʼhoansi", language: "Juǀʼhoan", location: "Botswana"},
     info: [
       `“I’ll break open the story and tell you what is there. Then, like the others that have fallen out onto the sand, I will finish with it, and the wind will take it away.”`,
       `An engaging, vivid, insightful book, this work reveals the universality of women’s experiences and feelings despite vast differences in culture and society, through stories of childhood, marriage, motherhood, and loss. Nǂisa helps us know what it means to be !Kung, to be a woman, and finally, to be human.`,
-      `<b>NǂISA</b> is a !Kung woman from the Dobe region of Botswana, located in the Kalahari desert. <i>Nǂisa</i> is the story of her life, as told in her own words.`
+      `<b>NǂISA</b> is a Juǀʼhoansi !Kung woman from the Dobe region of Botswana, located in the Kalahari desert. <i>Nǂisa</i> is the story of her life, as told in her own words.`
     ],
     excerpt: [
       `I have told you about my lovers, but I haven’t finished telling you about all of them, because they are as many as my fingers and toes. Some have died and others are still alive. Me, I’m a bad one. I’m not like you who have no lovers. Because, when you are a woman, you don’t just sit still and do nothing—you have lovers. You don’t just sit with the man of your hut, with just one man. One man can give you very little. One man gives you only one kind of food to eat. But when you have lovers, one brings you something and another brings you something else. One comes at night with meat, another with money, another with beads. Your husband also does things and gives them to you.`,
@@ -958,7 +958,7 @@ export const modTradNovels = [
     author: "Syed Hashmi",
     group: {people: "Baloch", language: "Balochi", location: "Pakistan"},
     info: [
-      `Set in the coastal region of Makran, the novel follows its central character, Nazuk. After three consecutive husbands die while out fishing, she is labelled a “husband-killer.” When she agrees to marry again, she sets a condition: her future husband must not go to sea.`,
+      `Set in the coastal region of Makran, Balochistan, the novel follows the life of its central character, Nazuk. After three consecutive husbands die while out fishing, she is labelled a “husband-killer.” When she agrees to marry again, she sets a condition: her future husband must not go to sea.`,
       `<b>SYED ZAHOOR SHAH HASHMI</b> was a poet, scholar, writer, and philosopher who wrote in Balochi, Urdu, Persian, and Arabic. His works include poetry, novels, short stories, translations, and dictionaries.`
     ],
     excerpt: [
@@ -1060,11 +1060,11 @@ export const modTradNovels = [
   },
   {
     id: "ASCEMTN",
-    title: {original: "Arosat", translation: "The Railway"},
+    title: {original: "Аросат", transliteration: "Arosat", translation: "The Railway"},
     author: "Hamid Ismailov",
     group: {people: "Uzbek", language: "Uzbek", location: "Uzbekistan"},
     info: [
-      `Set mainly in Uzbekistan between 1900 and 1980, <i>The Railway</i> introduces to us the inhabitants of the small town of Gilas on the ancient Silk Route. Their colorful lives offer a unique and comic picture of a little-known land populated by outgoing Mullahs, incoming Bolsheviks, and a plethora of Uzbeks, Russians, Persians, Jews, Koreans, Tatars, and Romani.`,
+      `Set mainly in Uzbekistan between 1900 and 1980, <i>The Railway</i> introduces us to the inhabitants of the small town of Gilas—Mullahs, Bolsheviks, Uzbeks, Russians, Persians, Jews, Koreans, Tatars, Romani—on the ancient Silk Route. The book, the first draft of which was written in the Uzbek language and titled <i>Arosat</i>, saw partial release in Uzbek (after its original publishing in Russian) through a Tashkent literary journal in 1997.`, /*  Their colorful lives offer a unique and comic picture of a little-known land populated by outgoing Mullahs, incoming Bolsheviks, and a plethora of Uzbeks, Russians, Persians, Jews, Koreans, Tatars, and Romani. */
       `<b>HAMID ISMAILOV</b> is an Uzbek journalist, novelist, poet, and translator who was born in the Soviet Union in 1954 in what is now Kyrgyzstan. In 1992 he was forced to flee his home in the Uzbek capital Tashkent when his writing drew negative attention from government officials. Under threat of arrest he moved to London and now heads the Central Asian division of the BBC World Service.`
     ],
     excerpt: [
@@ -1083,7 +1083,8 @@ export const modTradNovels = [
     textURL: "",
     ref: [
       {id: "ismailov-2001", type: "book", title: "Arosat", contributors: [{firstName: "Hamid", lastName: "Ismailov", role: "author"}], pubDate: {year: 2001}, publisher: "Rossiyskiy Pisatel", location: "Moscow", meta: {sortKey: "text"}},
-      { id: "birdsbooks-2007-ismailov-railway", type: "blog_post", title: "Translation from Uzbekistan–The Railway", contributors: [ { firstName: "", lastName: "Birds' Books", role: "author/reviewer" }, { firstName: "Hamid", lastName: "Ismailov", role: "original author" }, { firstName: "Robert", lastName: "Chandler", role: "translator" } ], pubDate: { year: 2007, month: 6, day: 13 }, url: "https://birdsbooks.wordpress.com/2007/06/13/translation-from-uzbekistan-the-railway/#:~:text=and%20was%20called%20%E2%80%98-,Arosat,-%E2%80%99%2C%20but%20my%20writer", publisher: "Birds' Books (WordPress)", location: "Uzbekistan / Central Asia", medium: "Digital Literary Review", meta: { notes: "A critical review of Hamid Ismailov's 'The Railway' (translated by Robert Chandler). The reviewer discusses the 'double translation' aspect of the novel: it is a story of the Uzbek ethos, written by an Uzbek author, but authored in Russian before being translated into English. It raises questions about authenticity and the magnifying effect of using an imperial language to depict a localized, multi-ethnic Silk Road town (Gilas).", grade: "C", tags: ["Uzbekistan", "Hamid Ismailov", "Russian", "Robert Chandler", "Translation Theory", "Silk Road", "Post-Soviet Literature", "The Railway"] } }
+      { id: "birdsbooks-2007-ismailov-railway", type: "blog_post", title: "Translation from Uzbekistan–The Railway", contributors: [ { firstName: "", lastName: "Birds' Books", role: "author/reviewer" }, { firstName: "Hamid", lastName: "Ismailov", role: "original author" }, { firstName: "Robert", lastName: "Chandler", role: "translator" } ], pubDate: { year: 2007, month: 6, day: 13 }, url: "https://birdsbooks.wordpress.com/2007/06/13/translation-from-uzbekistan-the-railway/#:~:text=and%20was%20called%20%E2%80%98-,Arosat,-%E2%80%99%2C%20but%20my%20writer", publisher: "Birds' Books (WordPress)", location: "Uzbekistan / Central Asia", medium: "Digital Literary Review", meta: { notes: "A critical review of Hamid Ismailov's 'The Railway' (translated by Robert Chandler). The reviewer discusses the 'double translation' aspect of the novel: it is a story of the Uzbek ethos, written by an Uzbek author, but authored in Russian before being translated into English. It raises questions about authenticity and the magnifying effect of using an imperial language to depict a localized, multi-ethnic Silk Road town (Gilas).", grade: "C", tags: ["Uzbekistan", "Hamid Ismailov", "Russian", "Robert Chandler", "Translation Theory", "Silk Road", "Post-Soviet Literature", "The Railway"] } },
+      { id: "morgan_2012_uzbekistan_banned_books", type: "webpage", title: "Uzbekistan: banned books", containerTitle: "A Year of Reading the World", contributors: [ { firstName: "Ann", lastName: "Morgan", role: "author" } ], pubDate: { year: 2012, month: 4, day: 28 }, url: "https://ayearofreadingtheworld.com/2012/04/28/uzbekistan-banned-books/", meta: { sortKey: "info", notes: "Blog post from Ann Morgan's literary project discussing Hamid Ismailov's novel The Railway and censorship in Uzbekistan." } }
     ]
   },
   {
@@ -1132,25 +1133,25 @@ export const modTradNovels = [
     ],
     excerpt: [
       `Not thinking to amuse the proud world,<br>having grown fond of friendship’s attention,<br>I wish I could present you<br>with a gage worthier of you—<br>worthier of a fine soul<br>[full of a holy] dream,<br>of poetry, vivid and clear,<br>of high thoughts and simplicity.<br>But so be it. With partial hand<br>take this collection of variegated chapters:<br>half droll, half sad, plain-folk, ideal,<br>the careless fruit of my amusements,<br>insomnias, light inspirations,<br>unripe and withered years,<br>the intellect’s cold observations,<br>and the heart’s sorrowful remarks.`,
-      `I<br>“My uncle has most honest principles:<br>when taken ill in earnest,<br>he has made one respect him<br>and nothing better could invent.<br>To others his example is a lesson;<br>but, good God, what a bore<br>to sit by a sick man both day and night,<br>without moving a step away!<br>What base perfidiousness<br>the half-alive one to amuse,<br>adjust for him the pillows,<br>sadly present the medicine,<br>sigh—and think inwardly<br>when <i>will</i> the devil take you?”`,
-      `II<br>Thus a young scapegrace thought,<br>with posters flying in the dust,<br>by the most lofty will of Zeus<br>the heir of all his relatives.<br>Friends of Lyudmila and Ruslan!<br>The hero of my novel,<br>without preambles, forthwith,<br>I’d like to have you meet:<br>Onegin, a good pal of mine,<br>was born upon the Neva’s banks,<br>where maybe you were born,<br>or used to shine, my reader!<br>There formerly I too promenaded—<br>but harmful is the North to me.`,
-      `III<br>Having served excellently, nobly,<br>his father lived by means of debts;<br>gave three balls yearly<br>and squandered everything at last.<br>Fate guarded Eugene:<br>at first, Madame looked after him;<br>later, Monsieur replaced her.<br>The child was boisterous but nice.<br>Monsieur l’Abbé, a poor wretch of a Frenchman,<br>not to wear out the infant,<br>would teach him everything in play,<br>bothered him not with stern moralization,<br>scolded him slightly for his pranks,<br>and to the Letniy Sad took him for walks.`,
-      `IV<br>Then, when tumultuous youth’s<br>season for Eugene came,<br>season of hopes and tender melancholy,<br>Monsieur was ousted from the place.<br>Now my Onegin is at large:<br>hair cut after the latest fashion,<br>dressed like a London Dandy—<br>and finally he saw the World.<br>In French impeccably<br>he could express himself and write,<br>danced the mazurka lightly,<br>and bowed unconstrainedly—<br>what would you more? The World decided<br>he was clever and very nice.`,
-      `V<br>All of us had a bit of schooling<br>in something and somehow:<br>hence education, God be praised,<br>is in our midst not hard to flaunt.<br>Onegin was, in the opinion of many<br>(judges resolute and stern),<br>a learned fellow but a pedant.<br>He had the happy talent,<br>without constraint, in conversation<br>slightly to touch on everything,<br>with an expert’s learned air<br>keep silent in a grave discussion,<br>and provoke the smile of ladies<br>with the fire of unexpected epigrams.`,
-      `VI<br>Latin has gone at present out of fashion;<br>still, to tell you the truth,<br>he had enough knowledge of Latin<br>to make out epigraphs,<br>descant on Juvenal,<br>put at the bottom of a letter <i>vale</i>,<br>and he remembered, though not without fault,<br>two lines from the <i>Aeneid</i>.<br>He had no urge to rummage<br>in the chronological dust<br>of the earth’s historiography,<br>but anecdotes of days gone by,<br>from Romulus to our days,<br>he did keep in his memory.`,
-      `VII<br>Lacking the lofty passion<br>not to spare life for the sake of sounds,<br>an iamb from a trochee he could not—<br>no matter how we strove—distinguish;<br>dispraised Homer, Theocritus,<br>but read, in compensation, Adam Smith,<br>and was a deep economist:<br>that is, he could assess the way<br>a state grows rich,<br>and what it lives upon,<br>and why it needs not gold<br>when it has got the simple product.<br>His father could not understand him,<br>and mortgaged his lands.`,
-      `VIII<br>All Eugene knew besides<br>I have no leisure to recount;<br>but where he was a veritable genius,<br>what he more firmly knew than all the arts,<br>what since his prime had been to him<br>toil, anguish, joy,<br>what occupied the livelong day<br>his fretting indolence—<br>was the art of soft passion<br>which Naso sang,<br>wherefore a sufferer he ended<br>his brilliant and tumultuous span<br>in Moldavia, in the wild depth of steppes,<br>far from his Italy.`
+      `<i>I</i>.<br>“My uncle has most honest principles:<br>when taken ill in earnest,<br>he has made one respect him<br>and nothing better could invent.<br>To others his example is a lesson;<br>but, good God, what a bore<br>to sit by a sick man both day and night,<br>without moving a step away!<br>What base perfidiousness<br>the half-alive one to amuse,<br>adjust for him the pillows,<br>sadly present the medicine,<br>sigh—and think inwardly<br>when <i>will</i> the devil take you?”`,
+      `<i>II</i>.<br>Thus a young scapegrace thought,<br>with posters flying in the dust,<br>by the most lofty will of Zeus<br>the heir of all his relatives.<br>Friends of Lyudmila and Ruslan!<br>The hero of my novel,<br>without preambles, forthwith,<br>I’d like to have you meet:<br>Onegin, a good pal of mine,<br>was born upon the Neva’s banks,<br>where maybe you were born,<br>or used to shine, my reader!<br>There formerly I too promenaded—<br>but harmful is the North to me.`,
+      `<i>III</i>.<br>Having served excellently, nobly,<br>his father lived by means of debts;<br>gave three balls yearly<br>and squandered everything at last.<br>Fate guarded Eugene:<br>at first, Madame looked after him;<br>later, Monsieur replaced her.<br>The child was boisterous but nice.<br>Monsieur l’Abbé, a poor wretch of a Frenchman,<br>not to wear out the infant,<br>would teach him everything in play,<br>bothered him not with stern moralization,<br>scolded him slightly for his pranks,<br>and to the Letniy Sad took him for walks.`,
+      `<i>IV</i>.<br>Then, when tumultuous youth’s<br>season for Eugene came,<br>season of hopes and tender melancholy,<br>Monsieur was ousted from the place.<br>Now my Onegin is at large:<br>hair cut after the latest fashion,<br>dressed like a London Dandy—<br>and finally he saw the World.<br>In French impeccably<br>he could express himself and write,<br>danced the mazurka lightly,<br>and bowed unconstrainedly—<br>what would you more? The World decided<br>he was clever and very nice.`,
+      `<i>V</i>.<br>All of us had a bit of schooling<br>in something and somehow:<br>hence education, God be praised,<br>is in our midst not hard to flaunt.<br>Onegin was, in the opinion of many<br>(judges resolute and stern),<br>a learned fellow but a pedant.<br>He had the happy talent,<br>without constraint, in conversation<br>slightly to touch on everything,<br>with an expert’s learned air<br>keep silent in a grave discussion,<br>and provoke the smile of ladies<br>with the fire of unexpected epigrams.`,
+      `<i>VI</i>.<br>Latin has gone at present out of fashion;<br>still, to tell you the truth,<br>he had enough knowledge of Latin<br>to make out epigraphs,<br>descant on Juvenal,<br>put at the bottom of a letter <i>vale</i>,<br>and he remembered, though not without fault,<br>two lines from the <i>Aeneid</i>.<br>He had no urge to rummage<br>in the chronological dust<br>of the earth’s historiography,<br>but anecdotes of days gone by,<br>from Romulus to our days,<br>he did keep in his memory.`,
+      `<i>VII</i>.<br>Lacking the lofty passion<br>not to spare life for the sake of sounds,<br>an iamb from a trochee he could not—<br>no matter how we strove—distinguish;<br>dispraised Homer, Theocritus,<br>but read, in compensation, Adam Smith,<br>and was a deep economist:<br>that is, he could assess the way<br>a state grows rich,<br>and what it lives upon,<br>and why it needs not gold<br>when it has got the simple product.<br>His father could not understand him,<br>and mortgaged his lands.`,
+      `<i>VIII</i>.<br>All Eugene knew besides<br>I have no leisure to recount;<br>but where he was a veritable genius,<br>what he more firmly knew than all the arts,<br>what since his prime had been to him<br>toil, anguish, joy,<br>what occupied the livelong day<br>his fretting indolence—<br>was the art of soft passion<br>which Naso sang,<br>wherefore a sufferer he ended<br>his brilliant and tumultuous span<br>in Moldavia, in the wild depth of steppes,<br>far from his Italy.`
     ],
     excerptOrig: [
       `Не мысля гордый свет забавить,<br>Вниманье дружбы возлюбя,<br>Хотел бы я тебе представить<br>Залог достойнее тебя,<br>Достойнее души прекрасной,<br>Святой исполненной мечты,<br>Поэзии живой и ясной,<br>Высоких дум и простоты;<br>Но так и быть—рукой пристрастной<br>Прими собранье пестрых глав,<br>Полусмешных, полупечальных,<br>Простонародных, идеальных,<br>Небрежный плод моих забав,<br>Бессонниц, легких вдохновений,<br>Незрелых и увядших лет,<br>Ума холодных наблюдений<br>И сердца горестных замет.`,
-      `I<br>«Мой дядя самых честных правил,<br>Когда не в шутку занемог,<br>Он уважать себя заставил<br>И лучше выдумать не мог.<br>Его пример другим наука;<br>Но, боже мой, какая скука<br>С больным сидеть и день и ночь,<br>Не отходя ни шагу прочь!<br>Какое низкое коварство<br>Полуживого забавлять,<br>Ему подушки поправлять,<br>Печально подносить лекарство,<br>Вздыхать и думать про себя:<br>Когда же черт возьмет тебя!»`,
-      `II<br>Так думал молодой повеса,<br>Летя в пыли на почтовых,<br>Всевышней волею Зевеса<br>Наследник всех своих родных.<br>Друзья Людмилы и Руслана!<br>С героем моего романа<br>Без предисловий, сей же час<br>Позвольте познакомить вас:<br>Онегин, добрый мой приятель,<br>Родился на брегах Невы,<br>Где, может быть, родились вы<br>Или блистали, мой читатель;<br>Там некогда гулял и я:<br>Но вреден север для меня.`,
-      `III<br>Служив отлично благородно,<br>Долгами жил его отец,<br>Давал три бала ежегодно<br>И промотался наконец.<br>Судьба Евгения хранила:<br>Сперва <i>Madame</i> за ним ходила,<br>Потом <i>Monsieur</i> ее сменил.<br>Ребенок был резов, но мил.<br><i>Monsieur l'Abbé</i>, француз убогой,<br>Чтоб не измучилось дитя,<br>Учил его всему шутя,<br>Не докучал моралью строгой,<br>Слегка за шалости бранил<br>И в Летний сад гулять водил.`,
-      `IV<br>Когда же юности мятежной<br>Пришла Евгению пора,<br>Пора надежд и грусти нежной,<br>Monsieur прогнали со двора.<br>Вот мой Онегин на свободе;<br>Острижен по последней моде,<br>Как <i>dandy</i> лондонский одет—<br>И наконец увидел свет.<br>Он по-французски совершенно<br>Мог изъясняться и писал;<br>Легко мазурку танцевал<br>И кланялся непринужденно;<br>Чего ж вам больше? Свет решил,<br>Что он умен и очень мил.`,
-      `V<br>Мы все учились понемногу<br>Чему-нибудь и как-нибудь,<br>Так воспитаньем, слава богу,<br>У нас немудрено блеснуть.<br>Онегин был по мненью многих<br>(Судей решительных и строгих)<br>Ученый малый, но педант:<br>Имел он счастливый талант<br>Без принужденья в разговоре<br>Коснуться до всего слегка,<br>С ученым видом знатока<br>Хранить молчанье в важном споре<br>И возбуждать улыбку дам<br>Огнем нежданных эпиграмм.`,
-      `VI<br>Латынь из моды вышла ныне:<br>Так, если правду вам сказать,<br>Он знал довольно по-латыне,<br>Чтоб эпиграфы разбирать,<br>Потолковать об Ювенале,<br>В конце письма поставить <i>vale</i>,<br>Да помнил, хоть не без греха,<br>Из Энеиды два стиха.<br>Он рыться не имел охоты<br>В хронологической пыли<br>Бытописания земли:<br>Но дней минувших анекдоты<br>От Ромула до наших дней<br>Хранил он в памяти своей.`,
-      `VII<br>Высокой страсти не имея<br>Для звуков жизни не щадить,<br>Не мог он ямба от хорея,<br>Как мы ни бились, отличить.<br>Бранил Гомера, Феокрита;<br>Зато читал Адама Смита<br>И был глубокой эконом,<br>То есть умел судить о том,<br>Как государство богатеет,<br>И чем живет, и почему<br>Не нужно золота ему,<br>Когда <i>простой продукт</i> имеет.<br>Отец понять его не мог<br>И земли отдавал в залог.`,
-      `VIII<br>Всего, что знал еще Евгений,<br>Пересказать мне недосуг;<br>Но в чем он истинный был гений,<br>Что знал он тверже всех наук,<br>Что было для него измлада<br>И труд, и мука, и отрада,<br>Что занимало целый день<br>Его тоскующую лень,—<br>Была наука страсти нежной,<br>Которую воспел Назон,<br>За что страдальцем кончил он<br>Свой век блестящий и мятежный<br>В Молдавии, в глуши степей,<br>Вдали Италии своей.`
+      `<i>I</i>.<br>«Мой дядя самых честных правил,<br>Когда не в шутку занемог,<br>Он уважать себя заставил<br>И лучше выдумать не мог.<br>Его пример другим наука;<br>Но, боже мой, какая скука<br>С больным сидеть и день и ночь,<br>Не отходя ни шагу прочь!<br>Какое низкое коварство<br>Полуживого забавлять,<br>Ему подушки поправлять,<br>Печально подносить лекарство,<br>Вздыхать и думать про себя:<br>Когда же черт возьмет тебя!»`,
+      `<i>II</i>.<br>Так думал молодой повеса,<br>Летя в пыли на почтовых,<br>Всевышней волею Зевеса<br>Наследник всех своих родных.<br>Друзья Людмилы и Руслана!<br>С героем моего романа<br>Без предисловий, сей же час<br>Позвольте познакомить вас:<br>Онегин, добрый мой приятель,<br>Родился на брегах Невы,<br>Где, может быть, родились вы<br>Или блистали, мой читатель;<br>Там некогда гулял и я:<br>Но вреден север для меня.`,
+      `<i>III</i>.<br>Служив отлично благородно,<br>Долгами жил его отец,<br>Давал три бала ежегодно<br>И промотался наконец.<br>Судьба Евгения хранила:<br>Сперва <i>Madame</i> за ним ходила,<br>Потом <i>Monsieur</i> ее сменил.<br>Ребенок был резов, но мил.<br><i>Monsieur l'Abbé</i>, француз убогой,<br>Чтоб не измучилось дитя,<br>Учил его всему шутя,<br>Не докучал моралью строгой,<br>Слегка за шалости бранил<br>И в Летний сад гулять водил.`,
+      `<i>IV</i>.<br>Когда же юности мятежной<br>Пришла Евгению пора,<br>Пора надежд и грусти нежной,<br>Monsieur прогнали со двора.<br>Вот мой Онегин на свободе;<br>Острижен по последней моде,<br>Как <i>dandy</i> лондонский одет—<br>И наконец увидел свет.<br>Он по-французски совершенно<br>Мог изъясняться и писал;<br>Легко мазурку танцевал<br>И кланялся непринужденно;<br>Чего ж вам больше? Свет решил,<br>Что он умен и очень мил.`,
+      `<i>V</i>.<br>Мы все учились понемногу<br>Чему-нибудь и как-нибудь,<br>Так воспитаньем, слава богу,<br>У нас немудрено блеснуть.<br>Онегин был по мненью многих<br>(Судей решительных и строгих)<br>Ученый малый, но педант:<br>Имел он счастливый талант<br>Без принужденья в разговоре<br>Коснуться до всего слегка,<br>С ученым видом знатока<br>Хранить молчанье в важном споре<br>И возбуждать улыбку дам<br>Огнем нежданных эпиграмм.`,
+      `<i>VI</i>.<br>Латынь из моды вышла ныне:<br>Так, если правду вам сказать,<br>Он знал довольно по-латыне,<br>Чтоб эпиграфы разбирать,<br>Потолковать об Ювенале,<br>В конце письма поставить <i>vale</i>,<br>Да помнил, хоть не без греха,<br>Из Энеиды два стиха.<br>Он рыться не имел охоты<br>В хронологической пыли<br>Бытописания земли:<br>Но дней минувших анекдоты<br>От Ромула до наших дней<br>Хранил он в памяти своей.`,
+      `<i>VII</i>.<br>Высокой страсти не имея<br>Для звуков жизни не щадить,<br>Не мог он ямба от хорея,<br>Как мы ни бились, отличить.<br>Бранил Гомера, Феокрита;<br>Зато читал Адама Смита<br>И был глубокой эконом,<br>То есть умел судить о том,<br>Как государство богатеет,<br>И чем живет, и почему<br>Не нужно золота ему,<br>Когда <i>простой продукт</i> имеет.<br>Отец понять его не мог<br>И земли отдавал в залог.`,
+      `<i>VIII</i>.<br>Всего, что знал еще Евгений,<br>Пересказать мне недосуг;<br>Но в чем он истинный был гений,<br>Что знал он тверже всех наук,<br>Что было для него измлада<br>И труд, и мука, и отрада,<br>Что занимало целый день<br>Его тоскующую лень,—<br>Была наука страсти нежной,<br>Которую воспел Назон,<br>За что страдальцем кончил он<br>Свой век блестящий и мятежный<br>В Молдавии, в глуши степей,<br>Вдали Италии своей.`
     ],
     bioURL: "https://en.wikipedia.org/wiki/Alexander_Pushkin",
     infoURL: "https://en.wikipedia.org/wiki/Eugene_Onegin",
@@ -1179,12 +1180,24 @@ export const modTradNovels = [
       `One day Cunegonde, while walking near the castle, in a little wood which they called a park, saw between the bushes, Dr. Pangloss giving a lesson in experimental natural philosophy to her mother’s chamber-maid, a little brown wench, very pretty and very docile. As Miss Cunegonde had a great disposition for the sciences, she breathlessly observed the repeated experiments of which she was a witness; she clearly perceived the force of the Doctor’s reasons, the effects, and the causes; she turned back greatly furried, quite pensive, and filled with the desire to be learned; dreaming that she might well be a sufficient reason for young Candide, and he for her.`,
       `She met Candide on reaching the castle and blushed; Candide blushed also; she wished him good morrow in a faltering tone, and Candide spoke to her without knowing what he said. The next day after dinner, as they went from table, Cunegonde and Candide found themselves behind a screen; Cunegonde let fall her handkerchief, Candide picked it up, she took him innocently by the hand, the youth as innocently kissed the young lady’s hand with particular vivacity, sensibility, and grace; their lips met, their eyes sparkled, their knees trembled, their hands strayed. Baron Thunder-ten-Tronckh passed near the screen and beholding this cause and effect chased Candide from the castle with great kicks on the backside; Cunegonde fainted away; she was boxed on the ears by the Baroness, as soon as she came to herself; and all was consternation in this most magnificent and most agreeable of all possible castles.`
     ],
+    excerptOrig: [
+      `Il y avait en Vestphalie, dans le château de M. le baron de Thunder-ten-tronckh, un jeune garçon à qui la nature avait donné les mœurs les plus douces. Sa physionomie annonçait son âme. Il avait le jugement assez droit, avec l’esprit le plus simple; c’est, je crois, pour cette raison qu’on le nommait Candide. Les anciens domestiques de la maison soupçonnaient qu’il était fils de la sœur de monsieur le baron et d’un bon et honnête gentilhomme du voisinage, que cette demoiselle ne voulut jamais épouser parce qu’il n’avait pu prouver que soixante et <+>onze quartiers[Quartier signifie chaque degré d’ordre et de succession des descendants. En France, un homme était réputé de bonne noblesse quand il prouvait quatre quartiers du côté du père et autant du côté de la mère. En Allemagne, il fallait faire preuve de seize quartiers, tant du côté paternel que du côté maternel, c’est-à-dire avoir cinq cents ans de noblesse environ. Aussi les nobles allemands prenaient-ils bien garde de se mésallier.]</+>, et que le reste de son arbre généalogique avait été perdu par l’injure du temps.`,
+      `Monsieur le baron était un des plus puissants seigneurs de la Vestphalie, car son château avait une porte et des fenêtres. Sa grande salle même était ornée d’une tapisserie. Tous les chiens de ses basses-cours composaient une meute dans le besoin; ses palefreniers étaient ses piqueurs; le vicaire du village était son grand aumônier. Ils l’appelaient tous Monseigneur, et ils riaient quand il faisait des contes.`,
+      `Madame la baronne, qui pesait environ trois cent cinquante livres, s’attirait par là une très-grande considération, et faisait les honneurs de la maison avec une dignité qui la rendait encore plus respectable. Sa fille Cunégonde, âgée de dix-sept ans, était haute en couleur, fraîche, grasse, appétissante. Le fils du baron paraissait en tout digne de son père. Le précepteur <+>Pangloss[De “pan”, tout, et “glossa”, langue.]</+> était l’oracle de la maison, et le petit Candide écoutait ses leçons avec toute la bonne foi de son âge et de son caractère.`,
+      `Pangloss enseignait la métaphysico-théologo-cosmolo-nigologie. Il prouvait admirablement qu’il n’y a point d’effet sans cause, et que, dans ce meilleur des mondes possibles, le château de monseigneur le baron était le plus beau des châteaux, et madame la meilleure des baronnes possibles.`,
+      `«Il est démontré, disait-il, que les choses ne peuvent être autrement: car tout étant fait pour une fin, tout est nécessairement pour la meilleure fin. Remarquez bien que les nez ont été faits pour porter des lunettes; aussi avons-nous des <+>lunettes[Voyez tome XVIII, page 103; dans les Mélanges, année 1738, le chapitre xi de la troisième partie des Éléments de la philosophie de Newton; et année 1768, le chapitre x des Singularités de la nature.]</+>. Les jambes sont visiblement instituées pour être chaussées, et nous avons des chausses. Les pierres ont été formées pour être taillées et pour en faire des châteaux; aussi monseigneur a un très-beau château : le plus grand baron de la province doit être le mieux logé; et les cochons étant faits pour être mangés, nous mangeons du porc toute l’année. Par conséquent, ceux qui ont avancé que tout est bien ont dit une sottise: il fallait dire que tout est au mieux.»`,
+      `Candide écoutait attentivement, et croyait innocemment: car il trouvait Mlle Cunégonde extrêmement belle, quoiqu’il ne prît jamais la hardiesse de le lui dire. Il concluait qu’après le bonheur d’être né baron de Thunder-ten-tronckh, le second degré de bonheur était d’être Mlle Cunégonde; le troisième, de la voir tous les jours; et le quatrième, d’entendre maître Pangloss, le plus grand philosophe de la province, et par conséquent de toute la terre.`,
+      `Un jour, Cunégonde, en se promenant auprès du château, dans le petit bois qu’on appelait parc, vit entre des broussailles le docteur Pangloss qui donnait une leçon de physique expérimentale à la femme de chambre de sa mère, petite brune très-jolie et très-docile. Comme Mlle Cunégonde avait beaucoup de disposition pour les sciences, elle observa, sans souffler, les expériences réitérées dont elle fut témoin; elle vit clairement la <+>raison suffisante[Principe leibnitzien, duquel dépendent toutes les vérités contingentes. Il n’y a personne qui ne se détermine à une chose sans une raison suffisante qui lui fasse voir que cette chose est préférable à l’autre.]</+> du docteur, les effets et les causes, et s’en retourna tout agitée, toute pensive, toute remplie du désir d’être savante, songeant qu’elle pourrait bien être la raison suffisante du jeune Candide, qui pouvait aussi être la sienne.`,
+      `Elle rencontra Candide en revenant au château, et rougit; Candide rougit aussi. Elle lui dit bonjour d’une voix entrecoupée; et Candide lui parla sans savoir ce qu’il disait. Le lendemain, après le dîner, comme on sortait de table, Cunégonde et Candide se trouvèrent derrière un paravent; Cunégonde laissa tomber son mouchoir, Candide le ramassa; elle lui prit innocemment la main; le jeune homme baisa innocemment la main de la jeune demoiselle avec une vivacité, une sensibilité, une grâce toute particulière; leurs bouches se rencontrèrent, leurs yeux s’enflammèrent, leurs genoux tremblèrent, leurs mains s’égarèrent. M. le baron de Thunder-ten-tronckh passa auprès du paravent, et, voyant cette cause et cet effet, chassa Candide du château à grands coups de pied dans le derrière. Cunégonde s’évanouit: elle fut souffletée par madame la baronne dès qu’elle fut revenue à elle-même; et tout fut consterné dans le plus beau et le plus agréable des châteaux possibles.`
+    ],
     bioURL: "https://en.wikipedia.org/wiki/Voltaire",
     infoURL: "https://en.wikipedia.org/wiki/Candide",
     textURL: "",
     playlistURL: "https://open.spotify.com/playlist/4OFcQ76jTyggZqEJdT7S3Z",
     ref: [
-      {id: "voltaire-1759", type: "book", title: "Candide", contributors: [{lastName: "Voltaire", role: "author"}], url: "https://www.gutenberg.org/files/19942/19942-h/19942-h.htm", pubDate: {year: 1759}, publisher: "Cramer", location: "Geneva", meta: {sortKey: "text"}}
+      {id: "voltaire-1759", type: "book", title: "Candide, ou l’Optimisme", contributors: [{lastName: "Voltaire", role: "author"}], pubDate: {year: 1759}, publisher: "Cramer", location: "Geneva", meta: {sortKey: "text"}},
+      { id: "voltaire_1877_candide_garnier", type: "book", title: "Candide, ou l’Optimisme", containerTitle: "Wikisource", contributors: [ { firstName: "", lastName: "Voltaire", role: "author" } ], pubDate: { year: 1877 }, publisher: "Garnier", location: "Paris", url: "https://fr.wikisource.org/wiki/Candide,_ou_l%E2%80%99Optimisme/Garnier_1877", meta: { sortKey: "text", notes: "Digital transcription of the 1877 Garnier edition hosted on French Wikisource." } },
+      { id: "voltaire_1918_candide_gutenberg", type: "book", title: "Candide", containerTitle: "Project Gutenberg", contributors: [ { firstName: "", lastName: "Voltaire", role: "author" }, { firstName: "Philip", lastName: "Littell", role: "editor" } ], pubDate: { year: 1918 }, publisher: "Boni and Liveright", location: "New York", url: "https://www.gutenberg.org/files/19942/19942-h/19942-h.htm", meta: { sortKey: "text", notes: "Project Gutenberg eBook #19942, digitized from the 1918 Boni and Liveright edition featuring an introduction by Philip Littell." } }
     ]
   },
   {
@@ -1744,7 +1757,7 @@ export const stirrPoetry = [
     intermediary: "Sakayengwaraton",
     group: {people: "Iroquois", language: "Mohawk", religion: "Gaihwi:io", location: "New York, US"},
     info: [
-      `The Ancient Rites of the Condolence Council are the series of civic and spiritual recitals conducted in the course of installing a successor and restoring community balance after the death of a prominent Haudenosaunee political leader. The text is a stunningly innovative cultural achievement, combining aspects of poetry, oratory, drama, and politics into a single ceremonial format. The excerpt provided here, <i>At the Wood’s Edge</i>, is an elegant and sensitive address that precedes the ceremony proper, welcoming in the participating delegates from their travels. It comes to us from a book kept by Sakayengwaraton (whose name means “Disappearing Mist”, referring to the haze which rises from the ground on an autumn morning and vanishes as the day advances) that was used to preside over sessions of the Condolence Council. The text, originally composed around 1142, was first written down in the latin script, by a Mohawk leader called Chief David, in the 1750s.`
+      `The Ancient Rites of the Condolence Council are the series of civic and spiritual recitals conducted in the course of installing a successor and restoring community balance after the death of a prominent Haudenosaunee political leader. The text is a stunningly innovative cultural achievement, combining aspects of poetry, oratory, drama, and politics into a single ceremonial format. The excerpt provided here, <i>At the Wood’s Edge</i>, is an elegant and sensitive address that precedes the ceremony proper, welcoming in the participating delegates from their travels. It comes to us from a book kept by Sakayengwaraton (whose name means “Disappearing Mist”, referring to the haze which rises from the ground on an autumn morning and vanishes as the day advances) that was used to preside over sessions of the Condolence Council. The text, originally composed around 1142, was first written down in the latin script in the 1750s by a Mohawk leader called Chief David.`
     ],
     excerpt: [
       `Now today I have been greatly startled by your voice coming through the forest to this opening. You have come with troubled mind through all obstacles. You kept seeing the places where they met on whom we depended, my offspring. How then can your mind be at ease? You kept seeing the footmarks of our forefathers; and all but perceptible is the smoke where they used to smoke the pipe together. Can then your mind be at ease when you are weeping on your way?`,
@@ -1822,19 +1835,18 @@ export const stirrPoetry = [
     intermediary: "Bella Coola Archives",
     group: {people: "Nuxalk", language: "Nuxalk", location: "British Columbia, CA"},
     info: [
-      `Ancestrally, <i>Nuxalkmc</i> (Nuxalk people) would hire a song composer to create a new song anytime there was a special event—a birth or a death, in love or ceremony—creating music in many genres. The professional <i>Nununsyalmlh</i> (choir) used to compose almost a hundred songs a year. Singing was so vital to Nuxalk ceremony that special rites were administered to children during infancy to bring them musical success and ability.`,
+      `Ancestrally, <+>Nuxalkmc[Nuxalk people]</+> would hire a songwriter to compose a new song anytime there was a special event—a birth or death, for love or ceremony—creating music in many genres. The professional <i>Nununsyalmlh</i> (choir) used to compose almost a hundred songs a year. Singing was so vital to Nuxalk ceremony that special rites were administered to children during infancy to bring them musical success and ability.`,
       `Nuxalkmc today are practicing living <i>Stl’mstaliwa</i>, the full human experience, which enables <i>Nuyalcalhlaycilh wa mnmnta ala mnmnts’ilh ats</i>—clearing the path for the next generation to succeed.`
     ],
     excerpt: [
-      `<i>Spucwpuxlits’lhim its’ika</i><br>They put eagle-down`,
-      `<i>Aya ti kwniklhits t’ayc.</i><br>On the (pole) I’m walking on.`,
-      `<i>Numnlhimutiklhits</i><br>Halfways I rested`,
-      `<i>Aya ta skwniklhits ay,</i><br>On the (pole) I’m walking on,`,
-      `<i>Ulh ti syanalusas</i><br>Leading to the best part`,
-      `<i>Aya ti suyuncw su t’ayc.</i><br>Of the world.`,
-      `<i>Smkw’pstayclhts iluts’ika</i><br>Fast I got better,`,
-      `<i>Alh ta skalaaqwsmlhits</i><br>When I saw`,
-      `<i>Iha slhiixwnuclhits ay.</i><br>My cherished one.`
+      `They put eagle-down<br>On the (pole) I’m walking on.`,
+      `Halfways I rested<br>On the (pole) I’m walking on,<br>Leading to the best part<br>Of the world.`,
+      `Fast I got better,<br>When I saw<br>My cherished one.`
+    ],
+    excerptOrig: [
+      `Spucwpuxlits’lhim its’ika<br>Aya ti kwniklhits t’ayc.`,
+      `Numnlhimutiklhits<br>Aya ta skwniklhits ay,<br>Ulh ti syanalusas<br>Aya ti suyuncw su t’ayc.`,
+      `Smkw’pstayclhts iluts’ika<br>Alh ta skalaaqwsmlhits<br>Iha slhiixwnuclhits ay.`
     ],
     infoURL: [""],
     mediaURL: ["https://youtu.be/dyt840-cKGs"],
@@ -2011,7 +2023,7 @@ export const stirrPoetry = [
   {
     id: "AMSOSTP",
     title: { original: "Apu", translation: "Appear" },
-    meta: { anthology: { original: "Ita ha'eñoso", translation: "Solitude Abandons Stone" }, piece: true },
+    meta: { anthology: { original: "Ita ha’eñoso", translation: "Solitude Abandons Stone" }, piece: true },
     author: "Miguelángel Meza",
     group: {people: "Mbyá", language: "Guaraní", location: "Paraguay"},
     info: [
@@ -2045,7 +2057,7 @@ export const stirrPoetry = [
     intermediary: "Chiri Yukie",
     group: {people: "Horobetsu Ainu", language: "Ainu", religion: "Ainu religion", location: "Hokkaido, JP"},
     info: [
-      `The first record of Ainu oral literature written down by an Ainu, the thirteen beautiful <i>yukar</i> chants of <i>Ainu Shin’yōshū</i> capture the imagination and stand as a milestone in the translation of oral literature and ancient Kamuy religious concepts. The <i>yukar</i> were collected from the author’s aunt and grandmother at a time when traditional storytellers were actively being assimilated by the Japanese. The Ainu have long maintained their distinctive North Asian culture, while many other North Asian groups assimilated into neighboring Turkic, Mongolic, and Uralic cultures, due in part to their protected island location and long relationship with the Japanese to the south.`,
+      `The first record of Ainu oral literature written down by an Ainu, the thirteen beautiful <i>yukar</i> chants of <i>Ainu Shin’yōshū</i> capture the imagination and stand as a milestone in the translation of regional traditional literature and ancient Kamuy religious concepts. The <i>yukar</i> were collected from the author’s aunt and grandmother at a time when traditional storytellers were actively being assimilated by the Japanese. The Ainu have long maintained their distinctive North Asian culture, while many other North Asian groups assimilated into neighboring Turkic, Mongolic, and Uralic cultures, due in part to their protected island location and long relationship with the Japanese to the south.`,
       `<b>CHIRI YUKIE</b> was born in 1903 and spent her childhood in Noboribetsu, Hokkaido. Her father Takakichi and mother Nami were Ainu from Chiri and Kanenari. At the age of 7 she moved to Asahikawa, where she lived until the age of 19 with her mother Nami’s elder sister Matsu Kannari and her grandmother Monasinouk.`
     ],
     excerpt: [
@@ -2058,8 +2070,7 @@ export const stirrPoetry = [
       `So saying, they kicked the poor urchin<br>And beat him. However, the boy<br>Ignored them completely and took aim at me.<br>Seeing this, I was filled with pity for him.<br>“Silver drops fall all around,<br>Golden drops fall all around,”<br>I sang as in the sky<br>I flew in slow circles. The boy,<br>Taking up an archer’s stance,<br>Biting his lower lip, took aim,<br>And loosed the arrow. The little arrow flew well,<br>It reached me, and with my hand<br>I reached out and received that little arrow.<br>I spiralled downward, the air rushing past me;<br>I plummeted to the ground.<br>Then the boys came running<br>Raising a blizzard of dust they raced each other.<br>As I touched the ground, the poor boy<br>Reached me first and gathered me up,<br>And those who had been poor but were now rich<br>Came running after him,<br>Heaping on him innumerable insults<br>Pushing him and hitting him:`,
       `“You nasty brat, you little jerk<br>We were about to do that ourselves<br>And you cut in front of us!”`,
       `They said as the poor boy covered me<br>Under his clothes and fastened me against his body.<br>After a bitter struggle he found a gap in the crowd,<br>Jumped through it and made his escape.`,
-      `Those who had been poor but were now rich<br>Threw stones and bits of wood, but<br>The boy ignored them, and<br>Raising a blizzard of dust he ran until<br>He arrived outside a little house.`,
-      `He arrived outside a little house.<br>He put me in at the <+>east window[sacred part of an Ainu house, not used merely for looking through; thus a suitable entry point for the dead owl]</+>, and then<br>With well-chosen words, fluently told his tale.<br>From inside the house, an old couple<br>Came along, raising their <+>hands up over their eyes[a gesture of humble greeting]</+>.<br>To look at them they were obviously terribly poor<br>Yet they had a gentlemanly and a ladylike quality.<br>They were startled to see me and bowed deeply;<br>Respectfully adjusting their sashes<br>They petitioned me thus:`,
+      `Those who had been poor but were now rich<br>Threw stones and bits of wood, but<br>The boy ignored them, and<br>Raising a blizzard of dust he ran until<br>He arrived outside a little house.<br>He put me in at the <+>east window[sacred part of an Ainu house, not used merely for looking through; thus a suitable entry point for the dead owl]</+>, and then<br>With well-chosen words, fluently told his tale.<br>From inside the house, an old couple<br>Came along, raising their <+>hands up over their eyes[a gesture of humble greeting]</+>.<br>To look at them they were obviously terribly poor<br>Yet they had a gentlemanly and a ladylike quality.<br>They were startled to see me and bowed deeply;<br>Respectfully adjusting their sashes<br>They petitioned me thus:`,
       `“Great owl god,<br>You favor us by appearing at the inadequate hut<br>Of mere peasants; accept our thanks.<br>Once we were counted among the wealthy and great,<br>And although now we are reduced to these straits,<br>Mere paupers, in times past the local gods<br>Often graced our home with their presence;<br>Therefore, as today’s sun<br>Has already gone down, tonight allow us<br>To shelter you, Great God, though tomorrow<br>We can offer you nothing more than an <i>inau</i>.”`,
       `With such pleas they beseeched me time and time again.<br>Then the old couple, spreading a carpet there,<br>Placed me by the east window.<br>Then, everyone lay down, and soon<br>With resounding snores they all fell asleep.<br>I sat there between the ears of my earthly body`,
       `But before long, when midnight came,<br>I arose.<br>“Silver drops fall all around,<br>Golden drops fall all around,”<br>I sang quietly,<br>As from the left side of the house to the right,<br>With beautiful sounds, I flew.<br>As I beat my wings, around me<br>Exquisite jewels fell, the divine jewels<br>Making lovely sounds as they scattered around.<br>In a moment, that little house was filled<br>With magnificent treasures, with divine treasures.<br>“Silver drops fall all around,<br>Golden drops fall all around,”<br>I sang as, in one moment, I made that little house<br>Into a house of gold; I remade into a manor,<br>A storehouse of magnificent jewels, I quickly transformed it<br>Into a house adorned with the beauty of magnificent clothes.<br>Far more splendidly than the house of a lord<br>I decorated the interior of this mansion. When I had finished<br>I went back and sat, just as before,<br>Between the ears of the body I wore.<br>I caused the people in the house to dream<br>About the Ainu <+><i>nispa</i>[an important, wealthy, or great person; “the greatest among the people”]</+>, how their luck had failed<br>And the people who had been poor but were now rich<br>Laughed at them and tormented them, and how I,<br>I came to their human house<br>Seeing that, pitied them, and as I am no mere wicked spirit<br>And stayed and granted them my blessing – of these things<br>I informed them.<br>When that was done, the night gave way to dawn and<br>The people in the house all got up<br>And they all saw the inside of the house and rubbed their eyes<br>And fainted near-lifeless to the floor. The old woman<br>Cried loudly and the old man<br>Spilled large tears one after another<br>But before long they brought themselves before me and<br>With innumerable prostrations they spoke thus:`,
@@ -2073,6 +2084,53 @@ export const stirrPoetry = [
       `Seeing that good relations prevailed among the humans,<br>I was contented<br>And took my leave of the fire goddess,<br>The house god and the goddess of the altar.<br>When that was done, I went back to my own house.<br>By the time I got home, my house was full<br>Of lovely <i>inau</i> and the best sake.<br>Then I sent messengers to all the gods both near and far<br>I invited them to a bountiful banquet<br>And furthermore, to all the gods<br>I told the tale, of the time I visited the human village,<br>And of the situation there, and everything that happened,<br>And they heaped praise on me.<br>When they went home, I gave to each<br>Two or even three beautiful <i>inau</i>.<br>Looking at the people of that Ainu village,<br>Now all at peace, and the people<br>All living in harmony, and the <i>nispa</i><br>Once again at the head of the village,<br>I see that boy, now already grown up,<br>With a wife of his own and a child too<br>Who respects both his father and his mother,<br>And from now on, forever, when he has made sake,<br>Or at the start of the banquet, he sends me <i>inau</i> and sake.<br>I watch over the people<br>Forever<br>I protect the world of humans.`,
       `Such was the tale the Owl God told.`
     ],
+    excerptOrig: [
+      `<b>Kamuichikap kamui yaieyukar</b>`,
+      `“Shirokanipe ranran pishkan, konkanipe<br>ranran pishkan.” arian rekpo chiki kane<br>petesoro sapash aine, ainukotan enkashike<br>chikush kor shichorpokun inkarash ko<br>teeta wenkur tane nishpa ne, teeta nishpa<br>tane wenkur ne kotom shiran.<br>Atuiteksam ta ainuhekattar akshinotponku<br>akshinotponai euweshinot korokai.<br>“Shirokanipe ranran pishkan,<br>konkanipe ranran pishkan.” arian rekpo<br>chiki kane hekachiutar enkashike<br>chikush awa, unchorpoke ehoyuppa<br>ene hawokai:――`,
+      `“Pirka chikappo! kamui chikappo!<br>Keke hetak, akash wa toan chikappo<br>kamui chikappo tukan wa ankur, hoshkiukkur<br>sonno rametok shino chipapa ne ruwe tapan”`,
+      `hawokai kane, teeta wenkur tane nishpa nep<br>poutari, konkani ponku konkani ponai<br>uweunupa untukan ko, konkani ponai<br>shichorpok chikushte shienka chikushte,<br>rapokita, hekachiutar tumukeheta<br>shine hekachi yayan ponku yayan ponai<br>ukoani iyeutanne, chinukar chiki<br>wenkur poho ne kotomno imi ka wano<br>akoeraman. Kipnekorka shiktumorke<br>chiuwante ko, nishpasani nekotomno, shinnai-<br>chikapne iyeutanne. Anihi nakka yayan ponku<br>yayan ponai uweunu wa unramante ko,<br>teeta wenkur tane nishpanep poutari euminare<br>ene hawokai:――`,
+      `“Achikara ta wenkur hekachi<br>toan chikappo kamui chikappo aokaiutar<br>akor konkaniai ka somouk ko, enepkoran<br>wenkur hekachi kor yayanai muninchikuniai<br>toan chikappo kamui chikappo shinoshino<br>uk nankor wa.”`,
+      `hawokai kane wenkur hekachi ukooterke<br>ukokikkik. Kipnekorka wenkur hekachi<br>senne ponno ekottanu uneyoko.<br>Shirki chiki ihomakeutum chiyaikore.<br>“Shirokanipe ranran pishkan,<br>konkanipe ranran pishkan.” arian rekpo<br>chiki kane moiretara kamuinish kashi<br>chikoshikarinpa, wenkur hekachi<br>oatchikiri otuimaashi oatchikiri ohanke ashi,<br>poknapapushi shikoruki yoko wa anaine<br>unkotushura, tapan ponai ekshirkonna<br>tonnatara, shirki chiki chisantekehe<br>chiturpa wa nean ponai chieshikari<br>shikachikachiash rapash humi<br>chiekisarshut maukururu.<br>Ikichiash awa, nerok hekattar uhoyuppare<br>wenotaupun shiokotpakor unuwetushmak.<br>Toitoi kata hachirash koiramno hoshkinopo<br>wenkur hekachi unkoshirepa uneshikari.<br>Shirki chiki, teeta wenkur tane nishpa nep<br>poutari iyoshino hoyuppa wa arki,<br>tuwan wenitak rewan wenitak shuipa kane<br>wenkur hekachi ukooputuipa ukokikkik.`,
+      `“Shirun hekachi wenkur hekachi<br>hoshki tashi aki kushnep eiyetushmak.”`,
+      `hawokai ko, wenkur hekachi unkashike<br>kamu kamu unhonkokishma.<br>Hushkotoi wano iki aine ainuutur wa<br>soikosanu orowano hoyupu humi taknatara.`,
+      `Teeta wenkur tane nishpa nep poutari<br>shuma ari nihum ari yapkir korka<br>wenkur hekachi senne pono ekottanu<br>wenotaupun shiokote hoyupu aine shine ponchise<br>chisesoikehe akoshirepa. Pon hekachi<br>rorunpurai kari unahunke kurkashike<br>itakomare, tapne tapne nekatuhu eisoitak.<br>Chiseupshor wa onneumurek<br>tekkakipo rikunruke raunruke arki wa<br>inkarash ko, shino wenkur ikikorkaiki<br>nishpa ipor katkemat ipor ukoturpa,<br>unnukar awa, ikkeu noshki komkosampa.<br>Poroshikupkur yaikokutkor yupu kane<br>unkoonkami.`,
+      `“Kamuichikap kamui pase kamui<br>wenash shiri chiwenchisehe<br>koshirepa shiri iyairaikere.<br>Teeta anak nishpa otta yayukopishkip<br>chine akorka tane anakne tan korachi<br>shirun wenkur ne okayash wa, kotankor kamui<br>pase kamui chireushire ka<br>aeoripak kiwaneyakka tanto anak<br>tane shirkunne kushu tanukuran pase kamui<br>areushire wa nisatta anak ouse inau aripoka<br>pase kamui aomante kushne.” ari okaipe`,
+      `ye kor tuwan onkami rewan onkami ukakushte.<br>Poroshikupmat rorunpurai chorpoketa<br>okitarunpe soho kar wa otta unante.<br>Taporowa opittano hotkei nani etoro hawe<br>meshrototke.<br>Chinetopake ashurpe ututta rokash kane`,
+      `okayash aine shiannoshki turpaketa<br>chirikipuniash.<br>“Shirokanipe ranran pishkan,<br>konkanipe ranran pishkan.”<br>arian rekpo haukenopo chiki kane,<br>tapan ponchise eharkiso un eshiso un<br>terkeash humi tununitara.<br>Shirappaash ko unpishkan ta<br>pirkaikor kamuiikor tuihumkonna<br>tununitara.<br>Irukai neko tan ponchise pirkaikor<br>kamuiikor chieshikte.<br>“Shirokanipe ranran pishkan,<br>konkanipe ranran pishkan.”<br>arian rekpo chiki kane tapan ponchise<br>irukai neko kani chise poro chise ne<br>chikar okere, chiseupshoro kamuiimoma<br>chiekarkar, kamuikosonte pirkaike<br>chitunashkarkar chiseupshoro chietomte.<br>Nishpa horari ruwe okkashita tan porochise<br>upshoroho chitomtekarkar, chiokere ko<br>hushko anpe chishikopayar chihayokpehe<br>ashurpeututa rokash kane okayash.<br>chisekorutar chiwentarapka.<br>Ainunishpa maukowen wa wenkur ne wa,<br>teeta wenkur tane nishpa nep utarorke wa<br>apiye hawe akorewen shiri chinukar wa,<br>chierampoken kushu, pashtakamui<br>chine ruwe ka shomone korka, ainuchise<br>chiko reushi chipirkare ruwe ne katuhu<br>chieramante.<br>Taporowa ponno okayash shirpeker awa<br>chisekor utar shine ikinne uhopunpare.<br>Shik noyanoya inkanrokpe opittano<br>amso kata oahuntaipa. Poroshikupmat<br>tuchish wenpe yayekote, poroshikupkur<br>tu pekernupe re pekernupe yaikorapte,<br>okai rokine, poroshikupkur chirikipuni<br>unotta arki tuwan onkami rewan onkami<br>ukakushte kurkashike itakomare:`,
+      `“Tarap hetapne mokor hetapne chiki kuni<br>chiramu awa iyosserkere ikaran ruwe,<br>wenash shiri otuiash shiri chiwenchisehe<br>koshirepa patek neyakka chieyairaikep,<br>Kotankor Kamui pase kamui maukowenash ruwe<br>chierampoken unekarkar,<br>chikashnukar nakka shipase ike aunekarkar<br>kiruweokai.” ari okaipe chishturano<br>eonkami.`,
+      `Taporowa poroshikupkur inauni tuye<br>pirka inau tomtekar wa unetomte.<br>Poroshikupmat yaikokutkor yupu kane<br>pon hekachi shikashuire usa nina<br>usa wakkata sakeshuye etokooiki, irukai neko<br>iwan shintoko rororaipa.<br>Orowano apehuchi kamuihuchi tura<br>usaokai kamuiorushpe chieuweneusar.<br>Tutko pakno shiran ko, kamuierushuipe<br>nepnekushu chiseupshoro sakehura<br>epararse.`,
+      `Tata otta nea hekachi okamkino<br>hushko amip amire wa kotanepitta okai<br>teeta wenkur tane nishpa nep utarorkehe<br>ashke aukte kushu asange wakushu<br>oshiinkarash ko ponhekachi chisepishno<br>ahun wa sonkoye ko,<br>teeta wenkur tane nishpa nep utarorkehe<br>euminare:`,
+      `“Usainetapshui wenkurutar koohanepo<br>nekonaan sake kar wa nekonaan<br>marapto an wa eunahunke hawe ta an,<br>payean wa nekona shirki ya inkarash wa<br>aemina ro.” ari`,
+      `hawokai kane inne topa ne uweutanne<br>arki aine toop tuimano ouse chise nukar wa<br>ehomatpa yashtoma wa nani hoshippap ka okai,<br>chisesoi pakno arki wa oahuntaipap ka okai.<br>Shirki chiki chisekor katkemat soine wa<br>ainuopitta ashkehe uk wa ahupte ko,<br>opitta no shinu kane reye kane ahup wa<br>hepunpa ruwe oararisham.<br>Shiranchiki chisekon nishpa chirikipuni<br>ki charanke kakkokhau ne ouseturse<br>ene ene ne katuhu eisoitak:`,
+      `“Tapne tapne wenkur ane wa raukisamno<br>ukopayekai ka aeaikap ruwe ne a korka<br>pase kamui unerampokiwen, nep wenpuri<br>chikon ruwe ka somone a kushu tankorachi<br>aunkashnukar ki ruwene kushu,<br>tan tewano kotanepitta shine utar<br>ane ruwene kushu uwekatairotkean<br>ukopayekaian ki kunine nishpa utar<br>akoramkor shiri tapan.” ari okaipe`,
+      `echaranke awa nishpa utar<br>otusanashke oresanashke ukaenoipa<br>chisekor nishpa koyayapapu, tewano anak<br>uwekatairotke kuni eukoitak.<br>Chiokai nakka aunkoonkami.<br>Taporowa ainuopitta ramuriten wa<br>shisak tonoto ukoante.<br>Chiokai anak Kamui Huchi Chisekor Kamui<br>Nusakor Huchi tura uweneusarash kor<br>ainupitoutar tapkar shiri rimse shiri<br>chinukar wa chieyaikiror ante kane,<br>tutko rerko shiran ko ikuoka an,<br>ainupitoutar uwekatairotke shiri<br>chinukar wa chieramushinne,<br>Kamui Huchi Chisekor Kamui<br>Nusakor Huchi chietutkopak.<br>Taporowa chiunchisehe chikohekomo.`,
+      `Unetokta chiunchisehe pirka inau<br>pirka sake chieshikte.<br>Shiran chiki hanke kamui tuima kamui<br>chikosonkoanpa chitak wa shisak tonoto<br>chiukoante, ikutuikata kamuiutar<br>chikoisoitaka, ainukotan chihotanukar<br>eneshirani eneshirkii chiomommomo ko,<br>kamuiutar unkopuntek.<br>Kamuiutar hekompaita pirka inau<br>tup chikore rep chikore.<br>Nea ainukotan orun inkarash ko<br>tane anakne ratchitara ainupitoutar<br>opittano uwekatairotke nea nishpa<br>kotan esapane wa okai,<br>nea hekachi tane anakne okkai pakno<br>shikup wa, mat ka kor po ka kor,<br>onaha ka, unuhu ka, nunuke kor okai,<br>rammaramma sakekarichi ko<br>ikiratpa ta usa inau usa sake unenomi,<br>chiokai nakka ainuutar sermakaha<br>hempara nakka chiehorari,<br>ainumoshir chiepunkine wa okayash.<br>ari kamuichikap kamui isoitak.`
+    ],
+    /* excerptOrig: [
+      `<b>梟の神の自ら歌った謡</b>`,
+      `「銀の滴降る降るまわりに，金の滴<br>降る降るまわりに．」という歌を私は歌いながら<br>流に沿って下り，人間の村の上を<br>通りながら下を眺めると<br>昔の貧乏人が今お金持になっていて，昔のお金持が<br>今の貧乏人になっている様です．<br>海辺に人間の子供たちがおもちゃの小弓に<br>おもちゃの小矢をもってあそんで居ります．<br>「銀の滴降る降るまわりに<br>金の滴降る降るまわりに．」という歌を<br>歌いながら子供等の上を<br>通りますと，（子供等は）私の下を走りながら<br>云うことには，`,
+      `「美しい鳥！　神様の鳥！<br>さあ，矢を射てあの鳥<br>神様の鳥を射当てたものは，一ばんさきに取った者は<br>ほんとうの勇者，ほんとうの強者だぞ．」`,
+      `云いながら，昔貧乏人で今お金持になってる者の<br>子供等は，金の小弓に金の小矢を<br>番つがえて私を射ますと，金の小矢を<br>私は下を通したり上を通したりしました．`,
+      `その中に，子供等の中に<br>一人の子供がただの（木製の）小弓にただの小矢<br>を持って仲間にはいっています．私はそれを見ると<br>貧乏人の子らしく，着物でも<br>それがわかります．けれどもその眼色を<br>よく見ると，えらい人の子孫らしく，一人変り<br>者になって仲間入りをしています．自分もただの小弓に<br>ただの小矢を番えて私をねらいますと，<br>昔貧乏人で今お金持の子供等は大笑いをして<br>云うには，`,
+      `「あらおかしや貧乏の子<br>あの鳥，神様の鳥は私たちの<br>金の小矢でもお取りにならないものを，お前の様な<br>貧乏な子のただの矢腐れ木の矢を<br>あの鳥，神様の鳥がよくよく<br>取るだろうよ．」`,
+      `と云って，貧しい子を足蹴にしたり<br>たたいたりします．けれども貧乏な子は<br>ちっとも構わず私をねらっています．<br>私はそのさまを見ると，大層不憫に思いました．<br>「銀の滴降る降るまわりに，<br>金の滴降る降るまわりに．」という歌を<br>歌いながらゆっくりと大空に<br>私は輪をえがいていました．貧乏な子は<br>片足を遠く立て片足を近くたてて，<br>下唇をグッと噛みしめて，ねらっていて<br>ひょうと射放しました．小さい矢は美しく飛んで<br>私の方へ来ました，それで私は手を<br>差しのべてその小さい矢を取りました．<br>クルクルまわりながら私は<br>風をきって舞い下りました．<br>すると，彼かの子供たちは走って<br>砂吹雪をたてながら競争しました．<br>土の上に私が落ちると一しょに，一等先に<br>貧乏な子がかけついて私を取りました．<br>すると，昔貧乏人で今は金持になってる者の<br>子供たちは後から走って来て<br>二十も三十も悪口をついて<br>貧乏な子を押したりたたいたり`,
+      `「にくらしい子，貧乏人の子<br>私たちが先にしようとする事を先がけしやがって．」`,
+      `と云うと，貧乏な子は，私の上に<br>おおいかぶさって，自分の腹にしっかりと私を押えていました．<br>もがいてもがいてやっとの事，人の隙から<br>飛び出しますと，それから，どんどんかけ出しました．`,
+      `昔は貧乏人で今は金持の子供等が<br>石や木片を投げつけるけれど<br>貧乏な子はちっとも構わず<br>砂吹雪をたてながらかけて来て一軒の小屋の<br>表へ着きました．子供は`,
+      `第一の※(「窗／心」、第3水準1-89-54)から私を入れて，それに<br>言葉を添え，斯々かくかくのありさまを物語りました．<br>家の中から老夫婦が<br>眼の上に手をかざしながらやって来て<br>見ると，大へんな貧乏人ではあるけれども<br>紳士らしい淑女らしい品をそなえています，<br>私を見ると，腰の央なかをギックリ屈めて，ビックリしました．<br>老人はキチンと帯をしめ直して，<br>私を拝し`,
+      `「ふくろうの神様，大神様，<br>貧しい私たちの粗末な家へ<br>お出で下さいました事，有難う御座います．<br>昔は，お金持に自分を数え入れるほどの者で<br>御座いましたが今はもうこの様に<br>つまらない貧乏人になりまして，国の神様<br>大神様をお泊め申すも<br>畏れ多い事ながら今日はもう<br>日も暮れましたから，今宵は大神様を<br>お泊め申し上げ，明日は，ただイナウだけでも<br>大神様をお送り申し上げましょう．」という事を`,
+      `申しながら何遍も何遍も礼拝を重ねました．<br>老婦人は，東の※(「窗／心」、第3水準1-89-54)の下に<br>敷物をしいて私をそこへ置きました．<br>それからみんな寝ると直ぐに高いびきで<br>寝入ってしまいました．<br>私は私の体の耳と耳の間に坐って `,
+      `いましたがやがて，ちょうど，真夜中時分に<br>起き上りました．<br>「銀の滴降る降るまわりに，<br>金の滴降る降るまわりに．」<br>という歌を静かにうたいながら<br>この家の左の座へ右の座へ<br>美しい音をたてて飛びました．<br>私が羽ばたきをすると，私のまわりに<br>美しい宝物，神の宝物が美しい音をたてて<br>落ち散りました．<br>一寸のうちに，この小さい家を，りっぱな宝物<br>神の宝物で一ぱいにしました．<br>「銀の滴降る降るまわりに，<br>金の滴降る降るまわりに．」<br>という歌をうたいながらこの小さい家を<br>一寸の間にかねの家，大きな家に<br>作りかえてしまいました，家の中は，りっぱな宝物の積場<br>を作り，りっぱな着物の美しいのを<br>早つくりして家の中を飾りつけました．<br>富豪の家よりももっとりっぱにこの大きな家の<br>中を飾りつけました．私はそれを終ると<br>もとのままに私の冑の<br>耳と耳の間に坐っていました．<br>家の人たちに夢を見せて<br>アイヌのニシパが運が悪くて貧乏人になって<br>昔貧乏人で今お金持になっている者たちに<br>ばかにされたりいじめられたりしてるさまを私が見て<br>不憫に思ったので，私は身分の卑しいただの神では<br>ないのだが，人間の家<br>に泊って，恵んでやったのだという事を<br>知らせました．<br>それが済んで少したって夜が明けますと<br>家の人々が一しょに起きて<br>目をこすりこすり家の中を見るとみんな<br>床の上に腰を抜かしてしまいました．老婦人は<br>声を上げて泣き，老人は<br>大粒の涙をポロポロこぼして<br>いましたが，やがて，老人は起き上り<br>私の処へ来て，二十も三十も礼拝<br>を重ねて，そして云う事には，`,
+      `「ただの夢ただの眠りをしたのだと<br>思ったのに，ほんとうに，こうしていただいた事．<br>つまらないつまらない，私共の粗末な家に<br>お出で下さるだけでも有難く存じますものを<br>国の神様，大神様，私たちの不運な<br>事を哀れんで下さいまして<br>お恵みのうちにも最も大きいお恵みをいただき<br>ました事．」と云う事を泣きながら<br>申しました．`,
+      `それから，老人はイナウの木をきり<br>りっぱなイナウを美しく作って私を飾りました．<br>老婦人は身仕度をして<br>小さい子を手伝わせ，薪をとったり<br>水を汲んだりして，酒を造る仕度をして，一寸の間に<br>六つの酒樽を上座にならべました．`,
+      `それから私は火の老女，老女神と<br>種々な神の話を語り合いました．<br>二日程たつと，神様の好物ですから<br>はや，家の中に酒の香が<br>漂いました．<br>そこで，あの小さい子に態わざと<br>古い衣物を着せて，村中の<br>昔貧乏人で今お金持になっている人々を<br>招待するため使いに出してやりました．ので<br>後見送ると，子供は家毎に<br>入って使いの口上を述べますと<br>昔貧乏人で今お金持になっている人々は<br>大笑いをして`,
+      `「これはふしぎ，貧乏人どもが<br>どんな酒を造ってどんな<br>御馳走があってそのため人を招待するのだろう，<br>行ってどんな事があるか見物して<br>笑ってやりましょう．」と`,
+      `言い合いながら大勢打ち連れて<br>やって来て，ずーっと遠くから，ただ家を見ただけで<br>驚いてはずかしがり，そのまま帰る者もあります，<br>家の前まで来て腰を抜かしているのもあります．<br>すると，家の夫人が外へ出て<br>人皆の手を取って家へ入れますと，<br>みんないざり這いよって<br>顔を上げる者もありません．<br>すると，家の主人は起き上って<br>カッコウ鳥の様な美しい声で物を言いました．<br>斯々かくかくの訳を物語り`,
+      `「この様に，貧乏人でへだてなく<br>互に往来も出来なかったのだが<br>大神様があわれんで下され，何の悪い考えも<br>私どもは持っていませんのでしたのでこの様に<br>お恵みをいただきましたのですから<br>今から村中，私共は一族の者<br>なんですから，仲善くして<br>互に往来をしたいという事を皆様に<br>望む次第であります．」という事を`,
+      `申し述べると，人々は<br>何度も何度も手をすりあわせて<br>家の主人に罪を謝し，これからは<br>仲よくする事を話し合いました．<br>私もみんなに拝されました．<br>それが済むと，人はみな，心が柔らいで<br>盛んな酒宴を開きました．<br>私は，火の神様や家の神様や<br>御幣ごへい棚の神様と話し合いながら<br>人間たちの舞を舞ったり躍りをしたりするさまを<br>眺めて深く興がりました．そして<br>二日三日たつと酒宴は終りました．`,
+      `人間たちが仲の善いありさまを<br>見て，私は安心をして<br>火の神，家の神<br>御幣棚の神に別れを告げました．<br>それが済むと私は自分の家へ帰りました．<br>私の来る前に，私の家は美しい御幣<br>美酒が一ぱいになっていました．<br>それで近い神，遠い神に<br>使者をたてて招待し，盛んな酒宴を<br>張りました，席上，神様たちへ<br>私は物語り，人間の村を訪問した時の<br>その村の状況，その出来事を詳しく話しますと<br>神様たちは大そう私をほめたてました．<br>神様たちが帰る時に美しい御幣を<br>二つやり三つやりしました．<br>彼かのアイヌ村の方を見ると，<br>今はもう平穏で，人間たちは<br>みんな仲よく，彼のニシパが<br>村に頭になっています，<br>彼の子供は，今はもう，成人<br>して，妻ももち子も持って<br>父や母に孝行をしています，<br>何時でも何時でも，酒を造った時は<br>酒宴のはじめに，御幣やお酒を私に送ってよこします．<br>私も人間たちの後に坐して<br>何時でも<br>人間の国を守護まもっています．`,
+      `　　と，ふくろうの神様が物語りました．`
+    ],*/
     infoURL: "https://en.wikipedia.org/wiki/Yukie_Chiri",
     mediaURL: ["https://youtu.be/L-feG_5k4fc?start=320"],
     textURL: "",
@@ -2172,7 +2230,7 @@ export const stirrPoetry = [
     id: "ASSOSTP",
     title: {original: "कबीर के गीत", transliteration: "Kabīr ke gīt", translation: "Songs of Kabir"},
     author: "Kabīr",
-    group: {language: "Sadhukkari", location: "Varanasi, IN"},
+    group: {people: "Bhojpuri", language: "Sadhukkari", location: "Bhojpur, IN"},
     info: [
       `Transcending divisions of creed, challenging social distinctions of all sorts, and celebrating individual unity with the divine, the poetry of Kabir is one of passion and paradox, of mind-bending riddles and exultant riffs.`,
       `<b>KABIR</b>, the North Indian devotional or bhakti poet, was born in Benares (now Varanasi) in 1398 and lived in the fifteenth century. Next to nothing is known of his life, though many legends surround him. He is said to have been a weaver, and in his resolutely undogmatic and often riddling work he debunks both Hinduism and Islam. The songs of this extraordinary poet, philosopher, and satirist, who believed in a personal god, have been sung and recited by millions throughout North India for half a millennium.`
@@ -2363,7 +2421,7 @@ export const stirrPoetry = [
     id: "EUEASTP",
     title: {original: "Ύμνοι Θείας Αγάπης", transliteration: "Ímnōi Theíās Agápis", translation: "Hymns of Divine Love"},
     author: "Symeon the New Theologian",
-    group: {people: "Greek", language: "Greek", religion: "Eastern Orthodoxy", location: "Ankara, TR"},
+    group: {people: "Greek", language: "Greek", religion: "Eastern Orthodoxy", location: "Türkiye"},
     info: [
       `Saint Symeon’s <i>Hymns of Divine Love</i>, considered unparalleled in their depth of spiritual revelation, describe the author’s personal experience of the divine. The hymns emphasize the transformative power of grace and the possibility of experiencing God’s presence directly.`,
       `<b>SYMEON THE NEW THEOLOGIAN</b> was a 10th-century Greek Rhomaioi monk and ascetic writer in the Eastern Orthodox hesychast tradition. He emphasized the possibility and importance of direct, personal encounter with God through contemplation and spiritual practices. His teachings, while influential, also led to conflict with church authorities, resulting in his exile.`
@@ -2404,7 +2462,7 @@ export const stirrPoetry = [
     id: "EUWESTP",
     title: {original: "Il Canzoniere", translation: "Song Book"},
     author: "Petrarch",
-    group: {people: "Italian", language: "Italian", location: "Arezzo, IT"},
+    group: {people: "Italian", language: "Italian", location: "Tuscany, IT"},
     info: [
       `The influential <i>Canzoniere</i> is a collection of 366 outstanding love poems by Petrarch. Their inspiration was the elusive lady Laura, the object of Petrarch’s unrequited passion for nearly forty years, and at times a metaphor for his other obsession, worldly glory.`,
       `<b>FRANCESCO DI PETRACCO</b>, born 1304 and better known as Petrarch, was Italy’s greatest lyric poet, a diplomat, classical scholar, and humanist of the early Italian Renaissance. Petrarch is often called the “Father of Humanism” for his emphasis on human potential and achievements, which contrasted with the medieval focus on the divine.`
@@ -2416,13 +2474,21 @@ export const stirrPoetry = [
       `So now, I think, only the plains and mountains,<br>the rivers and the forests know the kind<br>of life I lead, the one concealed from all.`,
       `And still, I never seem to find a path<br>too harsh, too wild for Love to always join<br>me and to speak to me, and I to him!`
     ],
+    excerptOrig: [
+      `<i>XXXV.</i>`,
+      `Solo et pensoso i piú deserti campi<br>vo mesurando a passi tardi et lenti,<br>et gli occhi porto per fuggire intenti<br>ove vestigio human l’arena stampi.`,
+      `Altro schermo non trovo che mi scampi<br>dal manifesto accorger de le genti,<br>perché negli atti d’alegrezza spenti<br>di fuor si legge com’io dentro avampi:`,
+      `sì ch’io mi credo omai che monti et piagge<br>et fiumi et selve sappian di che tempre<br>sia la mia vita, ch’è celata altrui.`,
+      `Ma pur sí aspre vie né sí selvagge<br>cercar non so ch’Amor non venga sempre<br>ragionando con meco, et io co’llui.`
+    ],
     infoURL: "",
     mediaURL: ["https://youtu.be/ZJlj1uy8cSA"],
     textURL: "",
     ref: [
       { id: "petrarch-1985-canzoniere-musa", type: "book", title: "Selections from the Canzoniere and other works", contributors: [ { firstName: "Francesco", lastName: "Petrarch", role: "author" }, { firstName: "Mark", lastName: "Musa", role: "translator/editor" } ], url: "https://archive.org/details/isbn_9780192817075", pubDate: { year: 1985 }, publisher: "Oxford University Press", location: "Oxford; New York", medium: "Print (World's Classics)", meta: { notes: "A curated selection of the Rerum vulgarium fragmenta (Canzoniere) alongside letters and other prose. This edition is noted for Musa's ability to translate the strict Petrarchan sonnet structure into readable English verse while maintaining the psychological complexity of the 'Laura' cycle.", grade: "A", tags: ["Humanism", "Renaissance", "Sonnet", "Italian Literature", "Petrarch", "Canzoniere", "Lyric Poetry"] } },
       { id: "cartwright-2020-petrarch-whe", type: "webpage", title: "Petrarch", contributors: [ { firstName: "Mark", lastName: "Cartwright", role: "author" } ], pubDate: { year: 2020, month: 10, day: 22 }, url: "https://www.worldhistory.org/Petrarch/", publisher: "World History Encyclopedia", location: "Godalming, UK / Digital", medium: "Digital Encyclopedia Entry", meta: { notes: "A foundational overview of Petrarch's life (1304–1374). The article highlights his search for classical manuscripts in monastery libraries and his coronation as Poet Laureate in 1341. It serves as a pedagogical link between the legalistic Middle Ages and the Humanist focus on individual virtue (virtus) and civic duty.", grade: "B", tags: ["Petrarch", "Humanism", "Renaissance", "Classical Antiquity", "Cicero", "World History Encyclopedia", "Poet Laureate"] } },
-      { id: "petrarch-sonnet-35-manifold", type: "webpage", title: "35. Solo et pensoso i piú deserti campi (Alone and thoughtful, through the most desolate fields)", containerTitle: "The Complete Canzoniere", contributors: [ { firstName: "Francesco", lastName: "Petrarch", role: "author" }, { firstName: "A.S.", lastName: "Kline", role: "translator" }, { firstName: "CUNY Manifold", lastName: "Project", role: "publisher/platform" } ], pubDate: { year: 2026 }, url: "https://cuny.manifoldapp.org/read/the-complete-canzoniere/section/67b7fe59-1bc2-4ecb-9004-6bc5b4914f02", publisher: "CUNY Manifold / City University of New York", medium: "Open-Access Digital Edition", meta: { notes: "Sonnet 35 is a foundational text of the 'melancholic' tradition. Petrarch describes his attempts to flee human society to hide his internal 'flame' of love. The poem is famous for its personification of Love as a constant companion who continues to speak with the poet even in the most wild and harsh landscapes.", grade: "A", tags: ["Petrarch", "Sonnet 35", "Canzoniere", "Melancholy", "Solitude", "Renaissance Poetry", "Humanism"] } }
+      { id: "petrarch-sonnet-35-manifold", type: "webpage", title: "35. Solo et pensoso i piú deserti campi (Alone and thoughtful, through the most desolate fields)", containerTitle: "The Complete Canzoniere", contributors: [ { firstName: "Francesco", lastName: "Petrarch", role: "author" }, { firstName: "A.S.", lastName: "Kline", role: "translator" }, { firstName: "CUNY Manifold", lastName: "Project", role: "publisher/platform" } ], pubDate: { year: 2026 }, url: "https://cuny.manifoldapp.org/read/the-complete-canzoniere/section/67b7fe59-1bc2-4ecb-9004-6bc5b4914f02", publisher: "CUNY Manifold / City University of New York", medium: "Open-Access Digital Edition", meta: { notes: "Sonnet 35 is a foundational text of the 'melancholic' tradition. Petrarch describes his attempts to flee human society to hide his internal 'flame' of love. The poem is famous for its personification of Love as a constant companion who continues to speak with the poet even in the most wild and harsh landscapes.", grade: "A", tags: ["Petrarch", "Sonnet 35", "Canzoniere", "Melancholy", "Solitude", "Renaissance Poetry", "Humanism"] } },
+      { id: "petrarca_1964_solo_et_pensoso", type: "chapter", title: "Solo et pensoso i più deserti campi", containerTitle: "Canzoniere (Rerum vulgarium fragmenta)", contributors: [ { firstName: "Francesco", lastName: "Petrarca", role: "author" }, { firstName: "Gianfranco", lastName: "Contini", role: "editor" }, { firstName: "Daniele", lastName: "Ponchiroli", role: "editor" } ], pubDate: { year: 1964 }, publisher: "Giulio Einaudi editore", location: "Torino", url: "https://it.wikisource.org/wiki/Canzoniere_(Rerum_vulgarium_fragmenta)/Solo_et_pensoso_i_pi%C3%BA_deserti_campi", meta: { sortKey: "text", notes: "Series: «Nuova Universale Einaudi», 41. Testo critico e introduzione di Gianfranco Contini, annotazioni di Daniele Ponchiroli." } }
     ]
   },
   {
@@ -2432,17 +2498,22 @@ export const stirrPoetry = [
     group: {people: "Nyigina", language: "Nyigina", location: "Kimberley, AU"},
     info: [
       `<i>The Bulu Line</i> is a collection of 17 <i>nurlu</i> songs, and 3 dances, from the West Kimberley. Nurlu songpoetry is one of three key genres of song in the West Kimberley region.`,
-      `The foremost consists of the poetry that forms part of ritual and contains vital knowledge about history, philosophy, and social and ecological relationships. A second major, and rapidly growing, genre consists of music like hip-hop and country & western. Like this second genre, nurlu are relatively ‘young’ songs. But they are distinguished from Western styles because they arrive in people’s dreams (i.e. they’re not ‘composed’ in the conventional sense of the term). Unlike the first genre, however, they don’t come from ancient times. Instead, their composition is attributed to various spirits, either <i>balangan</i> (spirits of the dead) or <i>rai</i> (child-like forms that cause pregnancy).`,
+      `The foremost consists of the poetry that forms part of ritual and contains vital knowledge about history, philosophy, and social and ecological relationships. A second major, and rapidly growing, genre consists of music like hip-hop and country & western. Like this second genre, nurlu are relatively “young” songs. But they are distinguished from Western styles because they arrive in people’s dreams (i.e. they’re not “composed” in the conventional sense of the term). Unlike the first genre, however, they don’t come from ancient times. Instead, their composition is attributed to various spirits, either <i>balangan</i> (spirits of the dead) or <i>rai</i> (child-like forms that cause pregnancy).`,
       `The translation of this collection attempts to capture the dynamic phrasing in the lines of a nurlu performance that result from the same material being repeated with a shifting melodic start point, changing the way in which the words appear to be grouped and therefore the corresponding semantic meaning. So while a songpoem may feature only three lines of text, the variable groupings of those three lines in succession can result in a variety of meanings.`,
-      `<b>GEORGE DYUŊGAYAN</b>, born 1900 in Goolarabooloo, was a Nyigina lawman blessed with extraordinary gifts. As a <i>maban</i> (‘clever man’), Dyuŋgayan was not only able to produce songpoetry of incredible beauty and power, but he had the ability to see and control things that others couldn’t. <i>The Bulu Line</i> came from the spirit of his late father, Bulu, in a series of dreams across many years.`
+      `<b>GEORGE DYUŊGAYAN</b>, born 1900 in Goolarabooloo, was a Nyigina lawman blessed with extraordinary gifts. As a <+><i>maban</i>[“clever man”, a traditional doctor and spiritual authority]</+>, Dyuŋgayan was not only able to produce songpoetry of incredible beauty and power, but he had the ability to see and control things that others couldn’t. <i>The Bulu Line</i> came from the spirit of his late father, Bulu, in a series of dreams across many years.`
     ],
     excerpt: [
       `<i>5.</i>`,
-      `<i>mayarda dirbin yiŋana</i><br><i>dyidurrudurruy</i><br><i>ŋaŋal yindina</i>`,
       `beaks<br>&emsp;&emsp;(&emsp;&emsp;&emsp;&emsp;)<br>&emsp;&emsp;&emsp;&emsp;sticking out<br>from a straight line<br>&emsp;&emsp;&emsp;&emsp;of pelicans<br>we see their heads out<br>&emsp;&emsp;&emsp;&emsp;in all directions`,
       `(&emsp;&emsp;&emsp;&emsp;) of pelicans<br>&emsp;&emsp;&emsp;&emsp;flying close together<br>one hiding<br>&emsp;&emsp;behind the (&emsp;&emsp;&emsp;&emsp;)<br>their beaks stuck out<br>&emsp;&emsp;&emsp;&emsp;all mixed up`,
       `pelicans<br>&emsp;&emsp;flying close together<br>(&emsp;&emsp;&emsp;&emsp;)<br>&emsp;&emsp;behind one another<br>we see them<br>&emsp;&emsp;sticking out from the line`,
       `in all directions<br>&emsp;&emsp;&emsp;&emsp;the beaks of the pelicans...`
+    ],
+    excerptOrig: [
+      `<i>5.</i>`,
+      `mayarda dirbin yiŋana<br>dyidurrudurruy<br>ŋaŋal yindina<br>mayarda dirbin yiŋana`,
+      `dyidurrudurruy<br>ŋaŋal yindina<br>mayarda dirbin yiŋana<br>dyidurrudurruy`,
+      `ŋaŋal yindina<br>mayarda dirbin yiŋana<br>dyidurrudurruy<br>ŋaŋal yindina`
     ],
     infoURL: "",
     mediaURL: ["https://youtu.be/UmdHNyZ5pns"],
@@ -2480,9 +2551,9 @@ export const stirrPoetry = [
     id: "OCMRSTP",
     title: {original: "Ɛr cu:o:", translation: "Clean the place for dancing"},
     intermediary: "Boa Senior",
-    group: {people: "Bo", language: "Aka-Bo", location: "Andaman Islands, IN"},
+    group: {people: "Bo", language: "Akabo", location: "Andaman Islands, IN"},
     info: [
-      `The translations of Andamanese poetic works provided are from Aka-Bo-language speaker Boa Senior taken in 2005 and Aka‑Bea leader Jambu in 1865. Video clips of performers singing in the Järawa and Öñge poetic traditions are given as well.`,
+      `The translations of Andamanese poetic works provided are from Akabo-language speaker Boa Senior taken in 2005 and Akabea-speaking leader Jambu in 1865. Video clips of performers singing in the Järawa and Öñge poetic traditions are given as well.`,
       `The major stylistic feature of Andamanese poetry is its prosody, and word prefixes and suffixes can be dropped as needed to accommodate the rhythm of its meter. As such, cultivation in the distinctive features of refined language and culture are needed to supply the missing context and interpret the depth of the sentiment being expressed.`
     ],
     excerpt: [
@@ -2490,7 +2561,8 @@ export const stirrPoetry = [
       // `<i>5.</i>`,
       `His face has become thin.`,
       // `<sp><i>32.</i>`,
-      `Bringing things, he goes all alone.<br>He is helped by his wife as he has to cross a canal.<sp><br>Rain-water is flowing heavily down into the canals.`,
+      `Bringing things, he goes all alone.<br>He is helped by his wife as he has to cross a canal.`,
+      `Rain-water is flowing heavily down into the canals.<br>Waves are breaking high up with sound.`,
       // `<sp><i>6.</i>`,
       //`Rain-water is flowing heavily down into the canals.`,
       // `<sp><i>7.</i>`,
@@ -2505,9 +2577,18 @@ export const stirrPoetry = [
       // `Hands are not reaching the fruits on the tree.`,
       // `<sp><i>30.</i>`,
       `Hands are not reaching the fruits on the tree.<sp><br>Dark clouds are pouring down irrespective of places.`,
-      `<...>`,
-      `<b>Jambu’s song</b>`,
-      `You are sad at heart,<br>gazing there at the sky’s surface<br>gazing at the ripple on the sky’s surface,<br>leaning on the bamboo spear.`
+      `<sp><b>Jambu’s song</b>`,
+      `You are sad at heart,<br>gazing there at the sky’s surface<br>gazing at the ripple on the sky’s surface,<br>&emsp;&emsp;leaning on the bamboo spear.`
+    ],
+    excerptOrig: [
+      `<b>Boa ɟo</b>`,
+      `Ɛr cokʰ loe coŋ ciri<br>oŋo: buliu: lo ob o o:eremlɑ:yerɑ<br>lo ob o o:eremlɑ:yerɑ`,
+      `ɑ:/ e:<br>&emsp;&emsp;pebeŋ ɑrɑ je: perɑ tʰu tʰu tʰuɑ<br>&emsp;&emsp;je: perɑ tʰu tʰu tʰuɑ<br>ɑ: yɑ lɑ prɑ burkʰot pʰɑlɑ`,
+      `ɑ:ŋer coŋer tɑŋ kʰo o ɡilɑ ɡilɑ:<br>cer tɑŋ kʰo o ɡilɑ ɡilɑ:<br>o: bɑ:tʰ…… cɑ:lo bɑtʰ ŋo ʰɑ coyɑ:<br>&emsp;&emsp;cɑ:lo bɑtʰ ŋo ʰɑ coyɑ:`,
+      `ɛr cu:o tɑt ŋ t tuŋ tɑt ŋ t tuŋ<br>mɑl be o: to i:ɑ yɑ kʰi oŋ kor<br>cɛr i:ɑ yɑ kʰi oŋ<br>jɛtʰebɑ: eri: loŋ ʰe<br>&emsp;&emsp;bɑl :o:ko-utli bɑ:ŋo`,
+      `ilt kɑ:lɑ bɑ:d le: rin bo ʰo`,
+      `<sp><b>Jambu jó</b>`,
+      `ngô:do kûk l’àrtâ:lagî:ka,<br>mō:ro el:ma kâ igbâ:dàla<br>mō:ro el:mo lê aden:yarà<br>&emsp;&emsp;pō:-tōt läh.`
     ],
     infoURL: "",
     mediaURL: ["https://youtu.be/6LukHkYnOi4","https://youtu.be/zU8NH25MGjQ","https://youtu.be/7mmbGtY79Mc"],
@@ -2559,7 +2640,7 @@ export const stirrPoetry = [
     info: [
       `Luk-of-Heaven was a Uone man. Reportedly he was a master speaker who knew all the stories of olden times. When he became an old man he got sick, worsened, and died. Now when he had closed his eyes in death, those beside him did not decide to bury his body quickly.`,
       `When he had died and was lying on his mat, his body was lying there but his spirit was going about everywhere, reportedly walking on the seas and under the seas and going to the lands abroad and the lands nearby, until finally his spiritual voyage was finished, and his spirit returned again into his body, and he came to life again.`,
-      `He then composed a song, supposedly a song about his spiritual travels around ths earth. And there were many who were astounded at this man’s travels, and also at how he could compose this song after having died and come to life, and was again clever and could fit the words of the song together so that they would go along well. And those who were with him learned the song.`,
+      `He then composed a song about his spiritual travels around the earth. And there were many who were astounded at this man’s travels, and also at how he could compose this song after having died and come to life, and was again clever and could fit the words of the song together so that they would go along well. And those who were with him learned the song.`,
       `<b>LUELEN BERNART</b>, born November 28, 1866, was a Pohnpeian nobleman of the Likitan clan (which held the title of Nahnken, prime minister) with strong ties to the ruling families of two of the five kingdoms of Pohnpei. His book, a compilation of the legends, myths, chants, songs, spells, and botanical lore of Pohnpei, was the first written in latin script by a Micronesian.`
     ],
     excerpt: [
@@ -2633,7 +2714,7 @@ export const cultFeatFilms = [
     runtime: 86,
     genre: ["Drama","Observational"],
     tags: ["bechdel test"],
-    color: "#8d796e"
+    color: "#cfbb8e"
   },
   {
     id: "AFNECFF",
@@ -2667,7 +2748,7 @@ export const cultFeatFilms = [
     ],
     infoURL: ["https://en.wikipedia.org/wiki/Supa_Modo","https://www.sinemafocus.com/a-love-letter-to-supa-modo-the-best-kenyan-film-yet/"],
     watch: ["https://www.kanopy.com/en/product/15088228","https://www.hoopladigital.com/title/18660371","https://fawesome.tv/movies/10702648/supa-modo","https://www.amazon.com/gp/video/detail/B0FYQ638HB"],
-    trailer: "https://youtu.be/G7ToKioHCoU",
+    trailer: "https://youtu.be/HzrUBCiOhSE",
     coordinates: {x: 36.6700, y: -1.1600, name: "Kabuku Village"},
     runtime: 74,
     genre: ["Drama","Family","Fantasy","Superhero"],
@@ -2812,7 +2893,7 @@ export const cultFeatFilms = [
     year: 2021,
     group: {people: "Cree", language: "Cree/English", location: "Ontario, CA"},
     info: [
-      `In a dystopian future, a military government separates children from their parents and puts them in schools, where they say the pledge of allegiance and speak one language. Niska, a Cree woman, joins an underground resistance movement to rescue her daughter.`,
+      `In a dystopian future, a military government separates children from their families and puts them in centralized schools, where they pledge allegiance to the occupying power and are made to speak in one language. This should sound familiar. Niska, a Cree woman, joins an underground resistance movement to rescue her daughter.`,
       `In this vivid allegory for the U.S.-Canadian residential school system, life under a relentlessly urbanizing, exploitative, militaristic state in the contemporary Eastern Woodlands is depicted with exceptional clarity.`,
       `Dir/Scr <b>DANIS GOULET</b> is a Cree-Métis filmmaker and screenwriter from Saskatchewan, whose father grew up in the traditional Cree community of Cumberland House.`
     ],
@@ -3248,34 +3329,35 @@ export const cultFeatFilms = [
   },
   {
     id: "EUEACFF",
-    title: {original: "Trzy kolory: Biały", translation: "Three Colours: White"},
-    year: 1994,
-    group: {people: "Polish", language: "Polish/French", location: "Poland"},
+    title: {original: "Зеркало", transliteration: "Zerkalo", translation: "Mirror"},
+    year: 1975,
+    group: {people: "Russian", language: "Russian", location: "Russia"},
     info: [
-      `<i>Biały</i>, the second in the Polish <i>Trzy kolory</i> film trilogy themed on French Revolutionary ideals, is a psychological comedy-drama depicting the humiliating circumstances in the life of Polish immigrant Karol Karol.`,
-      `Dir/Scr <b>KRZYSZTOF KIEŚLOWSKI</b> was a filmmaker and screenwriter best known internationally for his television miniseries <i>Dekalog</i> and <i>Three Colors</i> films.`
+      `In 20th-century Russia, a poet’s life unfolds before his eyes during his final rays of consciousness. His visions are filled with scenes from childhood, wartime, and marriage—mingling pivotal moments in Soviet history with the beautiful minutiae of everyday life.`,
+      `Dir/Scr <b>ANDREI TARKOVSKY</b> once said of filmmaking, “Juxtaposing a person with an environment that is boundless, collating him with a countless number of people passing by close to him and far away, relating a person to the whole world, that is the meaning of cinema.”`
     ],
-    infoURL: "https://en.wikipedia.org/wiki/Three_Colours:_White",
-    watch: ["https://www.max.com/movies/three-colors-white/69b9622e-2c90-4694-90f9-feaec2e307c3","https://www.criterionchannel.com/three-colors-white"],
-    trailer: "https://youtu.be/xECEAPfdqic",
-    coordinates: {x: 21.0122, y: 52.2297, name: "Warsaw"},
-    runtime: 92,
-    genre: ["Comedy-Drama","Mystery"],
+    infoURL: "",
+    watch: ["https://youtu.be/2ieiLy_HrHA","https://www.amazon.com/gp/video/detail/B0CBMGCRGS","https://watch.plex.tv/watch/movie/the-mirror-1975","https://tv.apple.com/us/movie/mirror/umc.cmc.4rvpellj93a2y4pe7f3fhnqq3"], /* "https://youtu.be/NrMINC5xjMs" */
+    trailer: "https://youtu.be/iuiY8guvIgo",
+    mediaURL: ["https://youtu.be/HNZlfgFYlM4"],
+    coordinates: {x: 43.10000, y: 57.31667, name: "Yuryevets"},
+    runtime: 106,
+    genre: ["Drama","Poetic","Non-Linear","Art"],
     tags: [""],
-    color: "#363033"
+    color: "#1f3131"
   },
   {
     id: "EUWECFF",
     title: {original: "Portrait de la jeune fille en feu", translation: "Portrait of a Lady on Fire"},
     year: 2019,
-    group: {people: "French", language: "French", location: "France"},
+    group: {people: "French", language: "French", location: "Brittany, FR"},
     info: [
       `France, 1770. Marianne, a painter, is commissioned to do the wedding portrait of Héloïse, a young woman who has just left the convent. Héloïse is a reluctant bride-to-be and Marianne must paint without her knowing. She observes her by day, to paint the portrait in secret.`,
       `Dir/Scr <b>CÉLINE SCIAMMA</b> is a French filmmaker and screenwriter known for <i>Portrait de la jeune fille en feu</i> and <i>Petite Maman</i>. A  common theme in Sciamma’s films is the fluidity of gender, sexual identity among girls and women, and the female gaze.`
     ],
     infoURL: "https://en.wikipedia.org/wiki/Portrait_of_a_Lady_on_Fire",
     watch: ["https://www.kanopy.com/en/product/portrait-lady-fire-1","https://www.hbomax.com/movies/a6fc9402-a8d2-4056-b309-232eaf78050e","https://tv.apple.com/us/movie/umc.cmc.6vs2ly3786rfgnwhiymmdu8h2","https://athome.fandango.com/content/browse/details/Portrait-of-a-Lady-on-Fire/1321025"],
-    trailer: "https://youtu.be/R-fQPTwma9o",
+    trailer: "https://youtu.be/R-fQPTwma9o", /* "https://youtu.be/KBlilLJs07k" */
     coordinates: {x: -2.9326, y: 48.2020, name: "France"},
     runtime: 121,
     genre: ["Period Drama","Romance","LGBTQ+"],
@@ -3322,7 +3404,7 @@ export const cultFeatFilms = [
     id: "OCMRCFF",
     title: {original: "Paglipay", translation: "Crossing"},
     year: 2016,
-    group: {people: "Aeta", language: "Sambal/Tagalog", location: "Philippines"},
+    group: {people: "Aeta", language: "Sambal/Tagalog", location: "Luzon, PH"},
     info: [
       `A teenage Aeta boy from Baytan village in Zambales makes a living from cutting down and burning trees and hunting on the foothills of Mt. Pinatubo. While working to sell food in town, he meets a university student from Manila.`,
       `Dir/Scr <b>ZIG MADAMBA DULAY</b> is an independent filmmaker from a farming family with 11 children in rural Philippines. He uses media to depict stories from underrepresented groups in his country.`
@@ -3684,7 +3766,7 @@ export const presMusDrama = [
     id: "AMNOPMD",
     title: {original: "Yuraq"},
     century: null,
-    group: {people: "Yup'ik", language: "Yup'ik", location: "Alaska, US"},
+    group: {people: "Yupʼik", language: "Yupʼik", location: "Alaska, US"},
     info: [
       `Yuraq is the Yup’ik word for a style of narrative dance and song performed in southwestern Alaska and used for storytelling, communicating traditions, and as a form of prayer. Performances typically involve singing in the Yup’ik language, drumming, and specific dance movements choreographed to the songs.`,
       `Yuraq performances often feature men in the front, kneeling, and women in the back, standing. Singers use the Yup’ik language to tell stories, and dancers follow the rhythm of the drums, incorporating specific movements.`,
@@ -3897,7 +3979,7 @@ export const presMusDrama = [
     id: "AMWEPMD",
     title: {original: "Wanka"},
     century: 15,
-    group: {people: "Quechua", language: "Quechua", location: "Peru"},
+    group: {people: "Quechua", language: "Classical Quechua", location: "Peru"},
     info: [
       `Until 1555, a series of plays were performed annually in Cuzco, the capital of the Inca Empire, as part of a strong Andean dramaturgical tradition that continued well into the colonial period. The shows were of two types: <i>wanka</i>, which were historical and memorial in character, and <i>aránway</i>, which typically depicted the everyday lives of the Quechua people.`,
       `These music dramas were composed by <i>amautas</i>, the intellectual class of poets, philosophers, scholars, and sages employed by the Inca nobility, to express imperial values and ideology. The works were recorded in <i>khipus</i>, the knotted Andean writing system, and, according to the Inca calendar, were performed in central plazas, accompanied by dancing and music.`,
@@ -4402,7 +4484,7 @@ export const presMusDrama = [
     id: "EUWEPMD",
     title: {original: "Opera"},
     century: 16,
-    group: {people: "Italian", language: "Italian", location: "Italy"},
+    group: {people: "Italian", language: "Italian", location: "Tuscany, IT"},
     info: [
       `Opera is a traditional Italian performing art, popular throughout Europe, featuring a combination of music, drama, acting, and staging. Its roots trace back to late-16th-century Florence, where a group of intellectuals, musicians, and poets called the Florentine Camerata sought to reconstruct ancient Greek theater on the premise that its works were all originally sung.`,
       `The knowledge and skills related to Italian opera singing, a technique called <i>bel canto</i>, are transmitted orally between a <i>maestro</i> and pupil through vocal exercises and the gradual introduction of different musical repertoires and styles. Performances in recitals, singing schools, and workshops also contribute to the transmission of the practice, as well as formal education in conservatories and academies. Furthermore, the beginning of an opera season often coincides with local festivities and ceremonies.`,
@@ -5360,7 +5442,7 @@ export const foundRelTexts = [
   {
     id: "AMWEFRT",
     title: {original: "Huarochirí Manuscript"},
-    group: {people: "Quechua", language: "Quechua", religion: "Wakanism", location: "Peru"},
+    group: {people: "Quechua", language: "Classical Quechua", religion: "Wakanism", location: "Peru"},
     info: [
       `The religious landscape of the Andean region is influenced by a variety of overlapping traditions, including: <i>curanderismo</i>, organized around physicians and spirits and most illustratively at the center of religious practices in the rainforests of the east; ancient Huamanism, the cult of the sacred mountains, which emerged as a distinct tradition no later than 8000 BCE out of a deep relationship with the highland terrain; and Wakanism, which originated around 3000 BCE with the advent of urbanized, hierarchical civilization.`,
       `The organized worship of <+><i>waka</i>[sacred places, abnormal beings, idols, sacred plants, the four elements; also written “huaca”]</+> coincided with the domestication of crops and animals and the emergence of monumental architecture in urban ceremonial centers like Caral-Supe and Kotosh. While its scriptures were originally recorded in <+><i>khipu</i>[knotted string writing and numeral system]</+>, 16th-century Christian evangelization efforts resulted in books like the <i>Huarochirí Manuscript</i>, a testament to Andean religion in the Latin script. Although the ongoing colonial period has led to a forcible shift in the terminology and imagery of Wakanist practices, many aspects of traditional religion nonetheless persist through syncretization.`
@@ -5379,14 +5461,14 @@ export const foundRelTexts = [
       `<...>`,
       `A long, long time ago, Cuni Raya Vira Cocha used to go around posing as a miserably poor and friendless man, with his cloak and tunic all ripped and tattered. Some people who didn’t recognize him for who he was yelled, “You poor lousy wretch!” Yet it was this man who fashioned all the villages. Just by speaking he made the fields, and finished the terraces with walls of fine masonry. As for the irrigation canals, he channeled them out from their sources just by tossing down the flower of a reed called <i>pupuna</i>. After that, he went around performing all kinds of wonders, putting some of the local <i>huacas</i> to shame with his cleverness.`,
       `Once there was a female <i>huaca</i> named Caui Llaca. Caui Llaca had always remained a virgin. Since she was very beautiful, every one of the <i>huacas</i> and <+><i>villcas</i>[humans with huaca status]</+> longed for her. “I’ve got to sleep with her!” they thought. But she never consented.`,
-      `Once this woman, who had never allowed any man to fondle her, was weaving beneath <i>lúcuma</i> tree. Cuni Raya, in his cleverness, turned himself into a bird and climbed on the <i>lúcuma</i>. He put his semen into a fruit that had ripened there and dropped it next to the woman.`,
+      `Once this woman, who had never allowed any man to fondle her, was weaving beneath a <i>lúcuma</i> tree. Cuni Raya, in his cleverness, turned himself into a bird and climbed on the <i>lúcuma</i>. He put his semen into a fruit that had ripened there and dropped it next to the woman.`,
       `The woman swallowed it down delightedly. Thus she got pregnant even though she remained untouched by man. In her ninth month, virgin though she was, she gave birth just as other women give birth. And so, too, for one year she nursed her child at her breast, wondering, “Whose child could this be?”`,
       `In the fullness of the year, when the youngster was crawling around on all fours, she summoned all the <i>huacas</i> and <i>villcas</i> to find out who was the child’s father. When the <i>huacas</i> heard the message, they were overjoyed, and they all came dressed in their best clothes, each saying to himself, “It’s me!” “It’s me she’ll love!”`,
       `This gathering took place at Anchi Coca, where the woman lived. When all the <i>huacas</i> and <i>villcas</i> had taken their seats there, that woman addressed them:`,
       `“Behold, gentleman and lords. Acknowledge this child. Which of you made me pregnant?” One by one she asked each of them: “Was it you?” “Was it you?” But nobody answered, “The child is mine.”`,
-      `The one called Cuni Raya Vira Cocha had taken his seat at the edge of the gathering. Since he looked like a friendless beggar sitting there, and since so many handsome men were present, she spurned him and didn’t question him. She though, “How could my baby possibly be the child of that beggar?” Since no one had said, “The child is mine,” she first warned the <i>huacas</i>, “If the baby is your, it’ll crawl up to you,” and then addressed the child: “Go, identify your father yourself!”`,
+      `The one called Cuni Raya Vira Cocha had taken his seat at the edge of the gathering. Since he looked like a friendless beggar sitting there, and since so many handsome men were present, she spurned him and didn’t question him. She thought, “How could my baby possibly be the child of that beggar?” Since no one had said, “The child is mine,” she first warned the <i>huacas</i>, “If the baby is your, it’ll crawl up to you,” and then addressed the child: “Go, identify your father yourself!”`,
       `The child began at one end of the group and crawled along on all fours without climbing up on anyone, until reaching the other end, where its father sat. On reaching him the baby instantly brightened up and climbed onto its father’s knee. When its mother saw this, she got all indignant: “Atatay, what a disgrace! How could I have given birth to the child of a beggar like that?” she said. And taking along only her child, she headed straight for the ocean.`,
-      `And then, while all the local <i>huacas</i> stood in awe, Cuni Raya Vira Cocha put on his golden garment. He started to chase her at once, thinking to himself, “’She’ll be overcome by sudden desire for me.”`,
+      `And then, while all the local <i>huacas</i> stood in awe, Cuni Raya Vira Cocha put on his golden garment. He started to chase her at once, thinking to himself, “She’ll be overcome by sudden desire for me.”`,
       `“Sister Caui Llaca!” he called after her. “Here, look at me! Now I’m really beautiful!” he said, and he stood there making his garment glitter.`,
       `Caui Llaca didn’t even turn her face back to him. “Because I’ve given birth to the child of such a ruffian, such a mangy beggar, I’ll just disappear into the ocean,” she said. She headed straight out into the deep sea near Pacha Camac, out there where even now two stones that clearly look like people stand. And when she arrived at what is today her dwelling, she turned to stone.`,
       `Yet Cuni Raya Vira Cocha thought, “She’ll see me anyway, she’ll come to look at me!” He followed her at a distance, shouting and calling out to her over and over. First, he met up with a condor. “Brother, where did you run into that woman?” he asked him. “Right near here. Soon you’ll find her,” replied the condor. Cuni Raya Vira Cocha spoke to him and said, “You’ll live a long life. You alone will eat any dead animal from the wild mountain slopes, both guanacos and vicuñas, of any kind and in any number. And if anybody should kill you, he’ll die himself, too.”`,
@@ -5931,7 +6013,7 @@ export const foundRelTexts = [
     title: {original: "τὰ βιβλία", transliteration: "Ta Biblia", translation: "The Bible"},
     group: {people: "Jewish", language: "Aramaic", religion: "Christianity", location: "Palestine"},
     info: [
-      `The Bible (lit. “The Books”) is divided into two main sections, the first of which, the Old Testament, is largely coterminous with the Hebrew Bible, with writings covering such diverse topics as law, history, poetry, and wisdom, and illustrating the traditional life into which Jesus—a 1st-century carpenter, preacher, and the <+>messiah[hero, savior of a group of people in Judaism]</+>—was born. The books of the New Testament, which capture the story of Jesus’ life and ministry, describe a <+>new covenant[a treaty between God and people]</+> seen as fulfilling a prophesy set forth in the Old Testament.`,
+      `The Bible (lit. “The Books”) is divided into two main sections, the first of which, the Old Testament, is largely coterminous with the Hebrew Bible, with writings covering such diverse topics as law, history, poetry, and wisdom, and illustrating the traditional life into which Jesus—a 1st-century carpenter, preacher, and <+>messiah[culture hero, savior of a group of people in Judaism]</+>—was born. The books of the New Testament, which capture the story of Jesus’ life and ministry, describe a <+>new covenant[a treaty between God and people]</+> seen as fulfilling a prophesy set forth in the Old Testament.`,
       `These later texts were first written down by <+>students[and students of students]</+> of Jesus in Koine Greek, the dominant language of trade in the Mediterranean at the time, because it provided the easiest means of disseminating the teachings of <+>Christ[title given to Jesus, Greek translation of messiah]</+>. His lectures and discourses were originally spoken in the Aramaic language, though Jesus also knew Hebrew and some Greek.`
     ],
     excerpt: [
@@ -6174,7 +6256,7 @@ export const foundRelTexts = [
       `Sky mountainous with clouds!<br>Sky crowded with trysting clouds!<br>Sky mountainous with clouds!<br>Sky, olive-brown like watermoss,<br>&emsp;&emsp;with clouds growing,<br>&emsp;&emsp;rising from their knees:<br>&emsp;&emsp;roll, roll, thunder!<br>Sharp-edged cloud-tips melting into rain!<br>Over <+>mulgas[Acacia aneura, a tree endemic to inland Australia]</+> <+>ring-waisted[in the Simpson Desert area the mulgas are confined largely to swamp flats; when these swamps are filled by rainstorms, the mulgas are likely to stand “waist deep” in water; their “bodies” would then be encircled by foam rings]</+> see them drifting,<br>&emsp;&emsp;the floating rack sprouting cloud-wisp avenues!<br><+>Wings[the rapidly advancing storm-driven clouds are likened to huge birds floating through the air on their wings]</+> floating and floating,<br>&emsp;&emsp;<+>pinions[outermost part of a bird’s wing]</+> floating and floating:<br>Wings beating and rushing,<br>&emsp;&emsp;pinions beating and sounding!<br>Thunder roll and shake!<br>Clouds unfolding advancing bosoms,<br>&emsp;&emsp;foreheads flashing sheet lightning!<br>Swelling cloud-fronts growing white with rain!<br>Stoke the <+>fires[this is a warning to the rain-clan members to stoke up their fires against the heavy downpours that are being summoned by this charm verse]</+>, stoke!<br>Foreheads flashing sheet lightning!<br>Cloud drawing cloud in endless file.—<br>Foreheads flashing sheet lightning!`,
       `>>(Uŋgwā́bera ĕ́tna amā́ria 104 TGH)`,
       `<...>`,
-      `<i>A.</i>`,
+      `<+><i>A</i>[Prose translation (from the explanatory remarks of elders): Ilbā́ḷintja at the beginning of time, when Sire Kā́rora, the original bandicoot ancestor, first awakened from his long sleep. Out of the sacred soak springs a lā́tjia yam vine. // The lā́tjia vine loves to grow close to the ibắ̗lba grass, // which it ties together into a pole by enveloping its tall stalks with its curling tips. // Around the soak purple everlastings are growing, // also clusters of milk bush. // They form a variegated painting on the ground; and the great sire is resting on it.]</+>.`,
       `Lo, the dweller in the deep pit;<br>Lo, out of the deep pit it is overflowing far and wide!`,
       `Lo, the mate of the ilbalba grass;<br>Lo, out of the deep pit it is overflowing far and wide!`,
       `Lo, it ties together a pole;<br>Lo, it coils around it ring upon ring!`,
@@ -6289,6 +6371,89 @@ export const foundRelTexts = [
       `<v>She is swaying ceaselessly from side to side before his head:</v><v>The willy wagtail keeps on pecking at him, she keeps on pecking at him.</v>`,
       `<v>The willy wagtail keeps on flitting around him, she keeps on flitting around him:</v><v>The willy wagtail keeps on pecking at him, she keeps on pecking at him.</v>`,
       `>>(Emī́aŋa II:154-7 TGH)`
+    ],
+    excerptOrig: [
+      `Alkắṛaia aļțắrțņaļțu̯ā́ralba, alkĭ́ṛapa intĭ́rintĭ́ralba,<br>&emsp;&emsp;&emsp;&emsp;alkắṛaia aļțắrțņaļțu̯ắralba!<br>Țắ̗rkambĭ́larilắrajắŋka mbắṛalatnắranĭ́tjalbắmaŋka<br>&emsp;&emsp;&emsp;&emsp;pū́jupū́jaŋka!<br>Wḗwelopā́ī́!<br>Atĭ́tja uḷṭắntimā́rajắŋka nắņatjalbŭ́majắŋka<br>&emsp;&emsp;&emsp;&emsp;erĕ́titja albắlariwḗlonta!<br>Ĭ́lbaļắrarắpatắrapắtajắŋka, ulắŋkalắrapatắrapắtajắŋka;<br>Ilbĭ́ļala twắlbatwắralắjalbŭ́maŋka, ulắŋkala twắlbatwắranĭ́tjalba.<br>Albā́twai!<br>Albắriwewĕ́lanā́ī́jaŋka atnắ̗țapa tnṓwantjā́ī́jaŋka<br>&emsp;&emsp;&emsp;&emsp;uḷắrkalparkắņitja,<br>Atḗjumbatḗjitnā́ī́jaŋka.<br>Ū́ṛapắļțapắļța!<br>&emsp;&emsp;Ū́ḷarkắlbarkắņitjā́ī́ja,<br>Alpĭ́talā́ī́a ắrugū́la-ắrugŭ́lara<br>&emsp;&emsp;Ū́ḷarkắlbarkắņitjā́i̅́ja.`,
+      `>>(Uŋgwā́bera ĕ́tna amā́ria)`,
+      `<...>`,
+      `<i>A</i>.`,
+      `Jā́ra ipĭ́ṭaŋa nắ̗n̗an̗ắ̗n̗a;<br>Jā́ra ipĭ́ṭaŋa l̗ắbunbŭ́ra.`,
+      `Jā́ra ilbắ̗lbaŋa nắ̗n̗an̗ắ̗n̗a;<br>Jā́ra ipĭ́ṭaŋa l̗ắbunbŭ́ra.`,
+      `Jā́la akā́wantjawắntja;<br>Jā́la rā́turatŭ́ra.`,
+      `Jā́la wŏ́rakaljī́aljī́a;<br>Jā́la ipĭ́ṭaŋa l̗ắbunbŭ́ra.`,
+      `Jā́la kŭ́pakŭ́pa;<br>Jā́la ljḗtjeljḗtja.`,
+      `Jā́la ṟā́ṇaia mbắtjalkắṭa;<br>Jā́la ṟā́ṇaia indī́pilắra.`,
+      `<sp><i>B</i>.`,
+      `L̗ĭ́ṛurkŋa arā́ŋkaḷa nắma,<br>L̗ĭ́l̗erĭ́tja arā́ŋkaḷa nắma.`,
+      `L̗ĭ́l̗erĭ́tja,<br>Mā́ṇṭamā́ṇṭa mā́ṇṭamā́ṇṭa.`,
+      `Utḗtjutḗtja,<br>Mā́ṇṭamā́ṇṭa mā́ṇṭamā́ṇṭa.`,
+      `Alā́t̗erka,<br>Mā́ṇṭamā́ṇṭa mā́ṇṭamā́ṇṭa.`,
+      `Alā́t̗erka ntā́ū́ra-ntā́ū́ra,<br>Mā́ṇṭamā́ṇṭa mā́ṇṭamā́ṇṭa.`,
+      `Ilbĕ́rakarĭ́tja,<br>Mā́ṇṭamā́ṇṭa mā́ṇṭamā́ṇṭa.`,
+      `Ilṓara,<br>Mā́ṇṭamā́ṇṭa mā́ṇṭamā́ṇṭa.`,
+      `<sp><i>C</i>.`,
+      `Ắntju̯a etŏ́petŏ́pala l̗ŏ́pal̗ắ̗ma,<br>Arā́barắntala, arā́barắntama.`,
+      `Antju̯ā́taka uṛĕ́reắna; Urĕ́reắna.`,
+      `Mā́ljurkŭ́rala urŭ́ruberắma,<br>L̗ŭ́ŋurắlala urŭ́ruberắma.`,
+      `Nkŭ́rkŋala iljā́nŋiljā́nŋa,<br>Mā́ljurkŭ́ra iljā́nŋiljā́nŋa.`,
+      `Nkŭ́rkŋalala iljā́nŋiljā́nŋa,<br>Mā́ljurkŭ́rala iljā́nŋiljā́nŋa.`,
+      `Ĭ́ltjaltjŭ́rkŋaltjŭ́rkŋalala kŋĕ́tjaralbŭ́ljelắma;<br>Ĭ́ltjala etŏ́pinjắla kŋĕ́tjaralbŭ́ljelắma.`,
+      `Intjḗrenắla,<br>Anku̯ā́taka intjḗrenắla.`,
+      `Iŋkŏ́pia k̗̆́rata iŋkŏ́piana;<br>Aljắljana kắ̗rata aljắljana.`,
+      `<sp><i>D</i>.`,
+      `Kŋắritjắla K̄́rorắla<br>Iṭŭ́lb’-iṭu̯ā́eṛḷanắma.`,
+      `Jā́la kŋắritja ambĭ́lbalilbắla,<br>Jā́la kŋắritja  mbḗrakḗraka.`,
+      `Jā́ra kŋắritja mbḗrakḗraka,<br>Jā́ra kŋắritja alkā́mitjakŭ́ra.`,
+      `Jā́ra kŋắritja mbḗrakḗraka,<br>Jā́ra kŋắritja inā́milantī́a.`,
+      `Jā́la kắlkŋa wŏ́rumŭ́ŋka,<br>Jā́la kắlkŋa tjĭ́rumŭ́ṇṭa.`,
+      `Jā́ra argắ̗nka wŏ́rumŭ́ŋka<br>Jā́ra ulbŭ́ṛa wŏ́rumŭ́ŋka.`,
+      `Jā́la kā́ḷuḷa tjĭ́rumŭ́ṇṭa,<br>Jā́la kā́ḷuḷa wŏ́rumŭ́ŋka.`,
+      `Jā́la kŋắritja indĭ́pilắra,<br>Jā́la uŋgŭ́ṇa tjĭ́rumŭ́ṇṭa.`,
+      `<sp><i>E</i>.`,
+      `Anắ̗t̗a rŭ́barŭ́bala;<br>Tŏ́pitjŭ́t̗aŋala, anắ̗t̗a rŭ́barŭ́bala.`,
+      `Tjŭ́kura antjĭ́rina tjŭ́kura<br>Ŋkā́lbara antjĭ́rina ŋkā́lbara.`,
+      `Ṟā́lbara wắŋkanjarā́ū́,<br>Intĭ́ŋera wắŋkanjarā́ū́!`,
+      `<sp><i>F</i>.`,
+      `Lĕ́ṇŋa lā́katī́awa<br>Lĕ́ṇŋa lĕ́ṇŋintā̆́ṇawa.`,
+      `Atnā́ŋkala intjắrejĕ́na,<br>Kĭ́ntjiḻbmā́riḻbmā́rala ĭ́ntja.`,
+      `Ĭ́ltjalḗja erā́tnaŋa itnĭ́ma,<br>Ắl̗a ŋkŭ́rkŋala-ŋkŭ́rkŋal’ erắma.`,
+      `Lĕ́ṇŋala iltjā́l’-intĭ́ṇawa,<br>Lĕ́ṇŋaba rā́raŋkắn̗awa.`,
+      `<sp><i>G</i>.`,
+      `Tnā́ṭantja lā́n̗a,<br>Irbmĭ́tirbmĭ́ta.`,
+      `Kā́ū́aua lā́n̗a,<br>Irbmĭ́tirbmĭ́ta.`,
+      `Kā́mburkŋama iltĭ́nterḗa;<br>Kā́mburkŋama t̗ā́t̗aŋkḗa!`,
+      `Wŭ́rupŭ́ŋawắla itnắ̗pitnắ̗ma,<br>Kā́ū́auwắla itnắ̗pitnắ̗ma.`,
+      `Rŭ́barŭ́bawắla itnắ̗pitnắ̗ma,<br>Kā́ū́auwā́la itnắ̗pitnắ̗ma.`,
+      `Kā́rorắla itnắpitnắma,<br>Kā́ū́auwā́la itnắ̗pitnắ̗ma.`,
+      `<sp><i>H</i>.`,
+      `Ắntju̯a etŏ́petŏ́pala l̗ŏ́pal̗ắ̗ma,<br>Arā́barắntala, arā́barắntama.`,
+      `Tjḗnterắmala tjḗnterắmala;<br>Tjḗnta wŏ́rawŏ́rala mā́ṇala.`,
+      `Ắnku̯akắla ĕ́ṛa wŭ́pawŭ́ma.<br>Irkwā́tnjela indắ̗pindắ̗ma.`,
+      `<sp><i>I</i>.`,
+      `Arắbitjabĭ́tja<br>Wŭ́ṭubŭ́ŋa.`,
+      `Tjā́ī́mbelắŋa-tjā́ī́mbela kắrinắŋa;<br>Alắtjirkŭ́laŋ’-alắtjirkŭ́la kắrinắŋa.`,
+      `<sp><i>J</i>.`,
+      `Iltjḗjiltjắlala tnā́tupatū́ma,<br>Ŭ́ltala mbŏ́bala tnắtupatŭ́ma.`,
+      `Kā́luŋkalŭ́ŋka tnā́tupatū́ma,<br>Iltjḗjiltjắlala tnā́tupatū́ma.`,
+      `Ŭ́lta lĭ́ralĭ́ra tnā́tupatū́ma,<br>Ŭ́ltala mbŏ́bala tnắtupatŭ́ma.`,
+      `>>(Sire Kā́rora A-J:1-50)`,
+      `<...>`,
+      `<i>A</i>.`,
+      `Wắŭ́riljŭ́lala kḗrulanḗa;<br>Pmŏ́buntjắlala kḗrulanḗa!`,
+      `Pmŏ́buntjắlala urā́ljapirḗa;<br>Mbắlkŋintjắkala urā́ljapirḗa.`,
+      `<sp><i>B</i>.`,
+      `Erṓlbalja iwṓḷ’ indắ̗ma;<br>Wŏ́ḷatja iwṓḷ’ indắ̗ma, iwṓḷ’ indắ̗ma.`,
+      `Wŏ́ḷatja tĕ́raltu̯ắltu̯a-tĕ́raltu̯ắltu̯a;<br>Wŏ́ḷatja iwṓḷ’ indắ̗ma, iwṓḷ’ indắ̗ma.`,
+      `Pắ̗ṛaŋĭ́nta orḗa iwṓḷ’, iwṓḷ’ indắ̗ma;<br>Iwṓḷ’ indắ̗ma, iwṓḷ’ indắ̗ma.`,
+      `Ljŭ́paṛa pmĭ́ntjalĭ́ntjalā́i̅́a<br>Ljŭ́paṛa pmŭ́ljirtjeljĕ́raia.`,
+      `Lắkalbakắl̗apal̗ắma;<br>Ljắkaratắkala.`,
+      `Wŭ́rarerĕ́rala tjŭ́ṇopeṇắma;<br>Ljắkaratắkala.`,
+      `Aṛắĭ́, ĭ́ŋu̯a ntŭ́lantŭ́lerắma;<br>Alkĭ́ṛa tṓtja mbu̯ḗa!`,
+      `Jā́la kŋắ̗ritja alkŋā́rintjala<br>Tnắ̗bambiwŭ́ḷanḗa!`,
+      `<sp><i>C</i>.`,
+      `Ŭ́ḷaŋắpa irkắḷanắtnupatnŭ́ma:<br>Dḗtjeratjĕ́rala nā́milắmala, nā́milắmala.`,
+      `Dḗtjeratjĕ́rala tṓtowŭ́ḷana, tṓtowŭ́ḷana;<br>Dḗtjeratjĕ́rala nā́milắmala, nā́milắmala.`,
+      `>>(Emī́aŋa II:A-C)`
     ],
     infoURL: ["https://www.thebookmerchantjenkins.com/product/songs-of-central-australia/",
     "https://en.wikipedia.org/wiki/Australian_Aboriginal_religion_and_mythology"],
@@ -6581,11 +6746,11 @@ export const globFeatFilms = [
     id: "AFNOGFF",
     title: {original: "ⴰⴽⵓⵏⴰⴽ ⵜⴷⴰⵍⴰⵜ ⵜⴰⵀⴰ ⵜⴰⵣⵓⴳⵀⴰⵉ", transliteration: "Akounak Tedalat Taha Tazoughai", translation: "Rain the Color of Blue with A Little Red In It"},
     year: 2015,
-    group: {people: "Tuareg", language: "Tamasheq", location: "Niger/USA"},
+    group: {people: "Tuareg", language: "Tamasheq", location: "Niger"},
     info: [
       `<i>Akounak</i> tells the story of a musician trying to make it against all odds, set against the backdrop of the Tuareg <i>tishoumaren</i> desert blues music scene. The protagonist, real life musician Mdou Moctar, must battle fierce competition from jealous musicians, overcome family conflicts, endure the trials of love, and overcome his biggest rival—himself.`,
       `An homage to Prince’s 1984 film <i>Purple Rain,</i> the story was written with and for a Tuareg audience by a Euro-American record label executive, drawing from the experiences of Mdou Moctar and his fellow musicians. Carried by stunning musical performances from Mdou, the film is equally a window into modern day Tuareg guitar in the city of Agadez, Niger as it is an experiment in new techniques of cross cultural collaboration, much like the genre of music being documented itself.`,
-      `Though the film’s significant ethnographic and outside observer components disqualify it from being a proper cultural film, its efforts toward honest depictions, its involvement of local (though non-traditional) musicians, and especially its extensive use of the Tamasheq language are sufficient to qualify it as an alternate selection.`
+      `Though the film’s significant ethnographic and outside observer components disqualify it from being a proper cultural film, its efforts toward honest depictions, its involvement of local (though non-traditional) musicians, and especially its extensive use of the Tamasheq language are sufficient to qualify it as a Globalization Feature Film.`
     ],
     infoURL: ["https://en.wikipedia.org/wiki/Akounak_Tedalat_Taha_Tazoughai","https://sahelsounds.com/films/akounak-tedalat-taha-tazoughai/"],
     watch: ["https://archive.org/details/rain_the_color_of_blue"],
@@ -6600,7 +6765,7 @@ export const globFeatFilms = [
     id: "AFSOGFF",
     title: {original: "Inxeba", translation: "The Wound"},
     year: 2017,
-    group: {language: "Xhosa", location: "South Africa"},
+    group: {people: "Xhosa", language: "Xhosa", location: "South Africa"},
     info: [
       `Xolani, a lonely factory worker, joins the men of his community in the mountains of the Eastern Cape to initiate a group of teenage boys into manhood in the Xhosa <i>Ulwaluko</i> ceremony. When a defiant initiate from the city discovers his best kept secret, Xolani’s entire existence begins to unravel.`,
       `The film is based on a novel by Thando Mgqolozana, who also co-wrote the script, and stars non-binary musician, novelist, and actor Nakhane in a critically-acclaimed performance.`
@@ -6612,7 +6777,7 @@ export const globFeatFilms = [
     runtime: 88,
     genre: ["Drama","LGBTQ+","Romance"],
     tags: ["queer","gay"],
-    color: "#8a3b36"
+    color: "#b2aa9f"
   },
   {
     id: "AMSWGFF",
@@ -6628,6 +6793,28 @@ export const globFeatFilms = [
     genre: ["Western","Action"],
     tags: [""],
     color: "#a87d4f"
+  },
+  {
+    id: "AMWEGFF",
+    title: {original: "Willaq Pirqa", translation: "The Wall of Information"},
+    year: 2022,
+    group: {people: "Quechua", language: "Quechua II-C", location: "Peru"},
+    info: [
+      `When a movie theater opens in 1970s Ollantaytambo, Peru, Sistu discovers the magic of cinema. Transfixed, his community sends him into town once a week to watch a Spanish-captioned film and return to retell the story in Quechua.`,
+      `Dir/Scr <b>CÉSAR GALINDO</b> originally trained as an architect in Cusco and Lima, but began to work toward a career in filmmaking while studying for his urban studies PhD in Paris. He would offer his self-taught audio engineering expertise to French documentarians at no cost, later moving to Sweden to work in broadcast television—always with the goal of someday making his own Quechua-language films, as he finally did with <i>Willaq Pirqa</i> in 2022 and <i>Killapa Wawan</i> in 2024.`
+    ],
+    infoURL: "",
+    watch: [""],
+    trailer: "https://youtu.be/35TM1xgFMXw",
+    coordinates: {x: -72.1575, y: -13.3411, name: "Maras Village"},
+    runtime: 89,
+    genre: ["Comedy-Drama"],
+    tags: [""],
+    color: "#903D32",
+    ref: [
+      { id: "samon-ros-2023-willaq-pirqa", type: "video", title: "'Willaq Pirqa', a film in Quechua that is the great surprise of Peruvian cinema", containerTitle: "EFE Servicios", contributors: [ { firstName: "Carla", lastName: "Samon Ros", role: "author" } ], pubDate: { year: 2023, month: 3, day: 3 }, publisher: "Agencia EFE", url: "https://efs.efeservicios.com/video/willaq-pirqa-film-quechua-great-surprise-peruvian-cinema/55010643905", meta: { sortKey: "info", grade: "A" } },
+      { id: "jornada-2024-cesar-galindo", type: "article", title: "César Galindo: La pasión cinematográfica y la reivindicación cultural del quechua", containerTitle: "Diario Jornada", contributors: [ { organization: "Diario Jornada", role: "author" } ], pubDate: { year: 2024, month: 9, day: 4 }, publisher: "Diario Jornada", url: "https://jornada.com.pe/cesar-galindo-la-pasion-cinematografica-y-la-reivindicacion-cultural-del-quechua/", meta: { sortKey: "info", grade: "A" } }
+    ]
   },
   {
     id: "AMSOGFF",
@@ -6722,7 +6909,7 @@ export const globFeatFilms = [
     id: "ASSOGFF",
     title: { original: "दिलवाले दुल्हनिया ले जाएंगे", transliteration: "Dilwale Dulhania Le Jayenge", translation: "The Brave-Hearted Will Take the Bride" },
     year: 1995,
-    group: { people: "Punjabi", language: "Hindi", location: "India" },
+    group: { people: "Punjabi", language: "Hindi", location: "Punjab, IN" },
     info: [
       `From picturesque cityscapes in Europe to fields of vibrant yellow flowers in Punjab, Raj and Simran’s soul-stirring love conquers everything—except for a disapproving patriarch’s heart.`,
       `Dir/Scr <b>ADITYA CHOPRA</b> is the son of film executive Yash Chopra and current chairman of his father’s entertainment conglomerate. The films he produced make him the highest grossing Indian film producer of all time. His first film, <i>DDLJ</i>, is widely recognized as a definitive cinematic turning point following India’s 1991 economic liberalization, fusing Bollywood with the broader forces of 1990s globalization.`
@@ -6737,6 +6924,63 @@ export const globFeatFilms = [
     ref: [
       { id: "chatterjee-2022-dilwale", type: "article", title: "Dilwale Dulhania Le Jayenge and the Consumerist Utopia", containerTitle: "History of Retailing and Consumption", contributors: [ { firstName: "Arup K.", lastName: "Chatterjee", role: "author" } ], pubDate: { year: 2022, month: 10 }, volume: "8", issue: "2", pages: { start: "130", end: "150" }, url: "https://www.researchgate.net/publication/364348247_Dilwale_Dulhania_Le_Jayenge_and_the_Consumerist_Utopia", meta: { sortKey: "text", grade: "A" } }
     ]
+  },
+  {
+    id: "ASINGFF",
+    title: {original: "ᠲᠠᠯ᠎ᠠ ᠶᠢᠨ ᠨᠠᠭᠠᠳᠤᠮ", transliteration: "Talyn Naadan", translation: "Steppe Games"},
+    year: 2014,
+    group: {people: "Buryat", language: "Buryat", location: "Buryatia, RU"},
+    info: [
+      `Three warriors. Three horses. Three songs. One steppe. The film follows Bator, a recently demobilized soldier from the Russian Army, Purbe, a veteran of the war in Chechnya, and an unnamed Merkit warrior of eight centuries prior, across the Tugnui Valley in Southern Transbaikalia. The three stories are connected by three folk songs and the steppes where they all take place.`,
+      `Dir/Scr <b>BAIR DYSHENOV</b> was born in Ulan-Ude, the capital of Buryatia, and founded the film studio at the forefront of the burgeoning Buryat film industry, BuryatKino.`
+    ],
+    infoURL: "",
+    mediaURL: ["https://youtu.be/cSnzdz92_No"],
+    watch: [""],
+    trailer: "https://youtu.be/YqLwUUjD910",
+    coordinates: {x: 107.833333, y: 51.083333, name: "Tugnui Valley"},
+    runtime: 90,
+    genre: ["Drama","Historical","Topical"],
+    tags: [""],
+    color: "#dab75e",
+    ref: [
+      { id: "tolomushova_2015_three_songs", type: "article", title: "Three Songs in the Steppe", containerTitle: "KinoKultura", contributors: [ { firstName: "Gulbara", lastName: "Tolomushova", role: "author" }, { firstName: "Nourghiz", lastName: "Chekilova", role: "translator" } ], pubDate: { year: 2015 }, location: "Bishkek", issue: "47", url: "https://www.kinokultura.com/2015/47r-stepnye-igry.shtml", meta: { sortKey: "info", notes: "Review titled 'Three Songs in the Steppe' in KinoKultura issue 47 (2015), section '47r' (reviews), examining Bair Dyshenov's film Steppe Games (Talyn Naadan, 2014). Translated by Nourghiz Chekilova." } }
+    ]
+  },
+  {
+    id: "EUEAGFF",
+    title: {original: "Trzy kolory: Biały", translation: "Three Colours: White"},
+    year: 1994,
+    group: {people: "Polish", language: "Polish/French", location: "Poland"},
+    info: [
+      `<i>Biały</i>, the second in the Polish <i>Trzy kolory</i> film trilogy themed on French Revolutionary ideals, is a psychological comedy-drama depicting the humiliating circumstances in the life of Polish immigrant Karol Karol.`,
+      `Dir/Scr <b>KRZYSZTOF KIEŚLOWSKI</b> was a filmmaker and screenwriter best known internationally for his television miniseries <i>Dekalog</i> and <i>Three Colors</i> films.`
+    ],
+    infoURL: "https://en.wikipedia.org/wiki/Three_Colours:_White",
+    watch: ["https://www.max.com/movies/three-colors-white/69b9622e-2c90-4694-90f9-feaec2e307c3","https://www.criterionchannel.com/three-colors-white"],
+    trailer: "https://youtu.be/xECEAPfdqic",
+    coordinates: {x: 21.0122, y: 52.2297, name: "Warsaw"},
+    runtime: 92,
+    genre: ["Comedy-Drama","Mystery"],
+    tags: [""],
+    color: "#363033"
+  },
+  {
+    id: "EUWEGFF",
+    title: {original: "The Godfather Part II"},
+    year: 1974,
+    group: {people: "Italian", language: "Sicilian/English", location: "Sicily, IT"},
+    info: [
+      `Both sequel and prequel to the 1972 box-office smash <i>The Godfather</i>, this film follows Michael Corleone as he diversifies the family business, and a young Vito Corleone, his father, as he founds that same enterprise 40 years earlier. The narrative charts the parallel financial decisions of two successive generations of Sicilians in North America as they cede their cultural heritage and moral credibility.`,
+      `Dir <b>FRANCIS FORD COPPOLA</b>, whose grandparents came to Brooklyn from the Italian regions of Basilicata and Naples, amassed a massive fortune through a series of commercial ventures, including wineries carved out of land in California and Oregon and resorts in the territories of Belize, Guatemala, and Argentina. He worked with Scr <b>MARIO PUZO</b>, whose parents settled in Manhattan from Campania, to co-adapt Puzo’s <i>The Godfather</i> crime novel series into the film franchise of the same name.`
+    ],
+    watch: ["https://www.amazon.com/gp/video/detail/B0B8Q9XKQP","https://pluto.tv/us/movies/6137eed962aa0500144d867d","https://www.paramountplus.com/movies/video/W2d67iU1E6BpVZY3M2R_9mflpYvLIG89","https://tv.apple.com/us/movie/umc.cmc.3jyv977h8msmkkuz4r1u29lel"],
+    trailer: "https://youtu.be/bezmDka_u1A",
+    coordinates: {x: 15.3347, y: 37.9148, name: "Sicily"},
+    runtime: 200,
+    genre: ["Drama","Gangster"],
+    tags: [""],
+    color: "#35302c"
   },
   {
     id: "OCAUGFF",
@@ -6765,7 +7009,7 @@ export const globFeatFilms = [
       `Dir <b>LUCK RAZANAJAONA</b> seeks to depict the contemporary political cycles of his country, and takes an interest in engaging Madagascar in neighboring Pan-Africanism.`
     ],
     watch: [""],
-    trailer: "https://youtu.be/EB4VECA1MdM",
+    trailer: "https://youtu.be/titvkOVVSBA",
     coordinates: {x: 49.4023, y: -18.1417, name: "Toamasina"},
     runtime: 81,
     genre: ["Drama","Political","Coming-of-Age"],
@@ -6773,10 +7017,52 @@ export const globFeatFilms = [
     color: "#725449"
   },
   {
+    id: "OCMRGFF",
+    title: {original: "Tumandok", translation: "Locals"},
+    year: 2024,
+    group: {people: "Ati", language: "Ati", location: "Visayas, PH"},
+    info: [
+      `In the highlands of the Iloilo Province of the Philippines, encroaching lumber and mining businesses threaten to expand upon their already coercively-attained land titles at the cost of the lives of the Ati community living there.`,
+      `The film was made by the Ati community of Sitio Kabarangkalan to bring awareness of their situation to the Filipino general public and to fundraise for their application to the national government for protected indigenous status and the land guarantees that come with it.`
+    ],
+    infoURL: "",
+    watch: [""],
+    trailer: "https://youtu.be/7cP_dDD7_Hs",
+    mediaURL: ["https://youtu.be/ZzBrjbulzOU"],
+    coordinates: {x: 122.8908, y: 11.0745, name: "Kabarangkalan"},
+    runtime: 88,
+    genre: ["Docufiction","Drama"],
+    tags: [""],
+    color: "#3f3f31",
+    ref: []
+  },
+  {
+    id: "OCMLGFF",
+    title: {original: "Tukana: Husat I Asua?", translation: "Tukana: Who’s to Blame?"},
+    year: 1982,
+    group: {people: "Halia", language: "Tok Pisin", location: "Bougainville, PNG"},
+    info: [
+      `<i>Tukana: Husat I Asua?</i> tells the story of Tukana, a university dropout who returns to his village in Buka Passage, Bougainville. His parents want him to marry Josephine, a schoolteacher, and settle down. Instead, Tukana takes off for Panguna, where he works as a heavy machinery driver at the copper mine.`,
+      `<i>Tukana</i> illustrates up close the ways in which extractive business practices successfully dismantle traditional social organization by rewarding frivolous self-preoccupation with unsustainable immediate gratification. Just 7 years after its release, the very same tensions of custom, capital, and land use at the center of the film led to an armed uprising that would force the closure—to this day—of Panguna mine, once the largest open-pit mine in the world.`,
+      `Dir/Scr <b>ALBERT TORO</b> stars in the film as the titular Tukana, alongside future Member and Assistant Speaker of the National Parliament of Papua New Guinea, Francesca Semoso, as Lucy.`
+    ],
+    watch: ["https://youtu.be/kfqTZN0N5Us"],
+    trailer: "https://youtu.be/4GNp_MkjB9o",
+    coordinates: {x: 154.67098, y: -5.43261, name: "Buka Island"},
+    runtime: 111,
+    genre: ["Comedy-Drama","Docufiction","Social"],
+    tags: [""],
+    color: "#486965" /*"#6e5862"*/,
+    ref: [
+      { id: "nfsa_2025_png_digitisation_tukana", type: "webpage", title: "PNG digitisation project and NFSA restores Tukana", containerTitle: "National Film and Sound Archive of Australia", contributors: [ { organization: "National Film and Sound Archive of Australia", role: "author" } ], pubDate: { year: 2025 }, publisher: "National Film and Sound Archive of Australia", location: "Canberra, Australia", url: "https://www.nfsa.gov.au/stories/articles/png-digitisation-project-and-nfsa-restores-tukana", meta: { sortKey: "info", notes: "NFSA article detailing the Papua New Guinea digitisation project and the restoration of the 1982 feature film Tukana." } },
+      { id: "filer_1990_bougainville_rebellion", type: "article", title: "The Bougainville Rebellion, The Mining Industry And The Process Of Social Disintegration In Papua New Guinea", containerTitle: "Canberra Anthropology", contributors: [ { firstName: "Colin", lastName: "Filer", role: "author" } ], pubDate: { year: 1990, month: 4, day: 1 }, publisher: "Australian National University", location: "Canberra, Australia", volume: "13", issue: "1", pages: { start: "1", end: "39" }, doi: "10.1080/03149099009508487", url: "https://www.researchgate.net/publication/259368103_The_Bougainville_Rebellion_The_Mining_Industry_And_The_Process_Of_Social_Disintegration_In_Papua_New_Guinea", meta: { sortKey: "info", notes: "Published in Canberra Anthropology (later The Asia Pacific Journal of Anthropology), Vol. 13, No. 1 (April 1990), pp. 1–39. Author affiliated with Australian National University (earlier at University of Papua New Guinea when the paper originated)." } }
+    ]
+  },
+  {
     id: "OCPLGFF",
     title: {original: "Next Goal Wins"},
     year: 2023,
-    group: {language: "English", location: "American Samoa, US"},
+    group: {people: "Samoan", language: "English", location: "American Samoa, US"},
     info: [
       `The story of the infamously terrible American Samoa soccer team, known for a brutal 2001 FIFA match they lost 31-0, and their attempt to turn around with a new coach.`,
       `Though <i>Next Goal Wins</i> doesn’t qualify as a cultural feature film—both despite and because of its lampooning and unavoidable perpetuation of the white savior trope, as well as its mostly non-Polynesian creative team—its hilariously heartwarming and culturally didactic storytelling pushed the movie above the threshold of inclusion as an alternate.`
@@ -6788,7 +7074,7 @@ export const globFeatFilms = [
     runtime: 104,
     genre: ["Comedy","Sport","Feel-Good","LGBTQ-inclusive"],
     tags: ["trans","non-binary","funny movies"],
-    color: "#376638"
+    color: "#4b653c"
   }
 ];
 
@@ -6853,7 +7139,7 @@ export const cultShortFilms = [
       `The short film was made by the Mapuche School of Filmmaking and Communication of the Aylla Rewe Budi, which focuses on <i>tukulpa kimvn</i>, bringing knowledge to the present through reflecting on traditional values.`
     ],
     watch: ["https://youtu.be/ZGI_KDOmOts"],
-    trailer: "https://youtu.be/23FowJvS9W4",
+    trailer: "https://youtu.be/OYgdGe0xxaE",
     coordinates: {x: -73.0000, y: -38.0000, name: "Lafkenmapu Territory"},
     runtime: 8,
     genre: ["Docufiction","Children's"],
@@ -6876,7 +7162,51 @@ export const cultShortFilms = [
     genre: ["Docufiction","LGBTQ+"],
     tags: ["queer"],
     color: "#9e542f"
+  },
+  {
+    id: "OCAUCSF1",
+    title: {original: "Wawi", translation: "Brother"},
+    year: 2015,
+    group: {people: "Djadjawurrung", language: "Djadjawurrung", location: "Victoria, AU"},
+    info: [
+      `Djandak, 1837. Porokil receives news from his father that his missing elder brother, Yapiyl, has been sighted. Together they set out across eucalypt forest country to find him and bring him home. On their journey they come across unfamiliar materials and animals, and hear stories of the <i>ngamakitj</i> settlers arriving in Djandak, calling it Victoria.`,
+      `The short was shot on 16mm film. Its actors come from the Djadjawurrung, Wadeye, Murrinhpatha, Marri-tjevin, Wotjobaluk, Yuin, Barkindji, and Wiradjuri communities, across Northern Territory, Victoria, and New South Wales.`
+    ],
+    watch: ["https://youtu.be/39yoOXoevyU"],
+    trailer: "https://youtu.be/qGQSmlyOtG0",
+    coordinates: {x: 144.2787, y: -36.7578, name: "Djandak"},
+    runtime: 10,
+    genre: ["Drama","Historical","Rural Life"],
+    tags: [""],
+    color: "#878a52"
   }
 ];
 
-export const reccsData = [modTradNovels,stirrPoetry,cultFeatFilms,presMusDrama,foundRelTexts,globFeatFilms,cultShortFilms].flat();
+export const origMaths = [
+  {
+    id: "AFSOOGM",
+    title: { original: "TBD" },
+    group: { people: "Juǀʼhoansi", language: "Juǀʼhoan", religion: "TBD", location: "Namibia" },
+    info: [
+      ``
+    ],
+    coordinates: { x: 20.48102, y: -19.75482, name: "Nyae Nyae" },
+    ref: [
+      { id: "blackwell_2025_computing_pluriversal_future", type: "article", title: "Computing a Pluriversal Future", containerTitle: "Computational Culture", contributors: [ { firstName: "Alan F.", lastName: "Blackwell", role: "author" }, { firstName: "Nicola J.", lastName: "Bidwell", role: "author" }, { firstName: "Charlie", lastName: "Nqeisji", role: "author" } ], pubDate: { year: 2025, month: 7 }, issue: "10", url: "https://computationalculture.net/computing-a-pluriversal-future/", meta: { sortKey: "info", grade: "B", notes: "Published in Computational Culture: a journal of software studies, Issue 10 (July 2025). Authors affiliated with University of Cambridge (UK), Charles Darwin University (Larrakia, Australia) and Rhodes University (Makhanda, South Africa), and Tsumkwe (Namibia); examines probabilistic programming languages, Bayesian models, and Ju/'hoansi knowledge practices in Nyae Nyae." } }
+    ]
+  },
+  {
+    id: "OCMLOGM",
+    title: { original: "Sandroing", translation: "Sand Drawing" },
+    group: { people: "Raga", language: "Bislama", religion: "Graph Theory", location: "Vanuatu" },
+    info: [
+      `“<i>Hemia hem i wan fis i ronwe i stap unda ston from i kat wan sak</i>,” or “it is a fish that hides under a stone to escape the shark,” said the mathematician regarding the signifigance of his <i>bwatuli</i> graph.`
+    ],
+    coordinates: { x: 168.1522, y: -15.4708, name: "Raga Island" },
+    ref: [
+      { id: "dasilva_2026_sia_raga_sand_drawing", type: "article", title: "Embodied and materialized cosmological principles: a graph-theoretic approach to cycles and layers in North Pentecost Sia Raga sand drawing", containerTitle: "Journal de la Société des Océanistes", contributors: [ { firstName: "Alban", lastName: "Da Silva", role: "author" } ], pubDate: { year: 2026 }, publisher: "Société des Océanistes", location: "Paris", issue: "162", pages: { start: "118", end: "144" }, doi: "10.4000/16uzw", url: "https://journals.openedition.org/jso/18141", meta: { sortKey: "info", grade: "B", notes: "Part of thematic dossier 'Dessins sur le sable de Vanuatu' (Issue 162, 2026), pp. 118–144. Published on OpenEdition Journals by the Société des Océanistes (Musée du quai Branly – Jacques Chirac, Paris)." } }
+    ]
+  }
+];
+
+export const reccsData = [modTradNovels,stirrPoetry,cultFeatFilms,presMusDrama,foundRelTexts,globFeatFilms,cultShortFilms,origMaths].flat();

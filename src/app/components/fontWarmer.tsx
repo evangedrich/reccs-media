@@ -40,7 +40,7 @@ export default function FontWarmer({ reccs }: { reccs: ReccLite[] }) {
         const seen: Record<string, string> = {};
         for (const itm of reccs) {
             const title = getTitle(itm);
-            const cls = checkFont(title);            // "" is the Latin/JuliaMono case
+            const cls = checkFont(title, itm.group?.language);            // "" is the Latin/JuliaMono case
             if (!(cls in seen)) seen[cls] = title;
         }
         return Object.entries(seen);

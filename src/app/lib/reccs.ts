@@ -1,6 +1,7 @@
 import { unstable_cache } from "next/cache";
 import { getCloudflareContext } from "@opennextjs/cloudflare";
 import type { Recc, ReccLite, ReccSearch } from "../types/recc";
+import { LATIN_SCRIPT_FONTS } from "../functions/text";
 
 type Row = {
   id: string;
@@ -180,6 +181,7 @@ export const toLite = (r: Recc): ReccLite => {
   const lite: ReccLite = { id: r.id, title: r.title };
   const meta = pruneTitleMeta(r.meta);
   if (meta) lite.meta = meta;
+  if (LATIN_SCRIPT_FONTS[r.group.language]) lite.group = { language: r.group.language };
   return lite;
 };
 

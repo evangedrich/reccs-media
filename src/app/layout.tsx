@@ -1,11 +1,11 @@
 import type { Metadata } from "next";
-import { juliaMonoCore, juliaMonoFull, notoMalayalam, miSansTibetan, notoCanadian, notoArabic, notoTamil, notoTelugu, notoEthiopic, notoDevanagari, ingeoTifinagh, notoBamum, notoThai, notoKhmer, notoBalinese, notoKorean } from "./fonts/fonts";
+import { juliaMonoCore, juliaMonoFull, notoMalayalam, miSansTibetan, notoCanadian, notoArabic, notoTamil, notoTelugu, notoEthiopic, notoDevanagari, ingeoTifinagh, notoBamum, notoThai, notoKhmer, notoBalinese, notoKorean, avoiuli } from "./fonts/fonts";
 import "./globals.css";
 
 // Every conditional script font's CSS variable is registered once on <html>, so its
 // @font-face + `--font-*` variable exist site-wide. checkFont() returns utility
 // classes (globals.css) that read these; the woff2 files stay lazy (preload: false).
-const scriptFontVars = [notoMalayalam, miSansTibetan, notoCanadian, notoArabic, notoTamil, notoTelugu, notoEthiopic, notoDevanagari, ingeoTifinagh, notoBamum, notoThai, notoKhmer, notoBalinese, notoKorean]
+const scriptFontVars = [notoMalayalam, miSansTibetan, notoCanadian, notoArabic, notoTamil, notoTelugu, notoEthiopic, notoDevanagari, ingeoTifinagh, notoBamum, notoThai, notoKhmer, notoBalinese, notoKorean, avoiuli]
   .map((f) => f.variable)
   .join(" ");
 

@@ -112,6 +112,12 @@ const FONT_FAMILIES: FontFamily[] = [
     dir: "Ingeo",
     instances: { "600": 110, "900": 204 },   // SemiBold, Black
   },
+  // Avoiuli (Pentecost, Vanuatu), not in Unicode: its glyphs sit at U+E800-E82F and are
+  // also mapped from A-Z/a-z/0-9, so romanized text renders in the script (see checkFont).
+  // Its strokes run light, so titles use only its Black: one 900 face, which CSS also
+  // matches for font-semibold. Avoiuli.woff2 is the source .ttf with its STAT stripped and
+  // an n+g -> ŋ ligature (ccmp/liga) added, so data can spell it "ng" (ZWNJ breaks it).
+  { dir: "Avoiuli", instances: { "900": 900 } },
   // The per-script Noto fonts, self-hosted rather than pulled through next/font/google.
   // Served whole they were the single worst thing on the site's critical path: 50-190 KB
   // apiece to draw the handful of glyphs in one card title, fetched only once the browser
@@ -447,6 +453,7 @@ const FULL_INSTANCES: { dir: string; src: string; weights: Record<string, number
   })),
   { dir: "Ingeo", src: "Ingeo.woff2", weights: { "400": 90, "700": 135 } },            // Regular, Bold
   { dir: "MiSansTibetan", src: "MiSansTibetan.woff2", weights: { "400": 330, "700": 630 } }, // Regular, Bold
+  { dir: "Avoiuli", src: "Avoiuli.woff2", weights: { "400": 600, "700": 900 } }, // SemiBold, Black
 ];
 
 // Every codepoint in Unicode planes 0-2. hb-subset keeps only what the font actually maps

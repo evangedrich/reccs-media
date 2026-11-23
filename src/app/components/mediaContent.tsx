@@ -29,6 +29,7 @@ const excerptLangLabels: Record<string, string> = {
     "Yoem Noki": "Yaqui",
     "Sadhukkari": "Hindi",
     "Northern Thai": "Thai",
+    "Akabo": "Andamanese",
 };
 
 // The small all-caps option row atop a tab (citation formats, excerpt language). Shared so
@@ -51,7 +52,7 @@ export default function MediaContent({ entry }: { entry: any }) {
     // Same script detection as the entry title; inside `excerpt-scope` the class resolves
     // to the whole (unsubset) font rather than the title subset — see fonts/fontsFull.ts.
     // "" means Latin script, which the already-loaded body font draws: nothing to warm.
-    const origFont = hasOrig ? checkFont(entry.excerptOrig.join(" ")) : "";
+    const origFont = hasOrig ? checkFont(entry.excerptOrig.join(" "), entry.group?.language) : "";
     const origBold = hasOrig && /<(b|strong)>/.test(entry.excerptOrig.join(" "));
     // Traditional Mongolian is laid out as one field of vertical columns rather than as
     // paragraphs — see mongolExcerpt() in functions/text.ts.
