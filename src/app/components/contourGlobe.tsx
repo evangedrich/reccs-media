@@ -22,6 +22,7 @@ const AUTO_ROTATE_SPEED = 0.5;
 const FOCUS_DURATION_MS = 400;
 const RESUME_DELAY_MS = 3000;
 const LINE_WIDTH = 1.5; // contour outline thickness, in screen pixels
+const HOVER_FILL_OPACITY = 0.2; // satellite view: white wash over the hovered region
 // Slow auto-rotation is kept wired up but disabled: when nothing is selected we hold
 // the globe centered on the mapID region instead. Flip to true to spin again.
 const AUTO_ROTATE_ENABLED = false;
@@ -249,13 +250,11 @@ function greatCircleOutline(outline: Float32Array, maxDeg = 3): [number, number,
 
 // Only rendered for active regions, so inactive regions are inherently
 // non-hoverable/non-selectable. Same fill geometry + pointer/click logic as
-// RegionNode; the fill is an invisible hit target unless selected.
+// RegionNode; every outline stays visible, and the fill marks hover and selection.
 function SatelliteRegionNode({
     region,
     selected,
     hovered,
-    anyHovered,
-    someSelected,
     setCurrSubrID,
     setHovered,
     currSubrID,
@@ -263,8 +262,6 @@ function SatelliteRegionNode({
     region: ContourRegionMesh;
     selected: boolean;
     hovered: boolean;
-    anyHovered: boolean;
-    someSelected: boolean;
     setCurrSubrID: Dispatch<SetStateAction<string | null>>;
     setHovered: Dispatch<SetStateAction<string | null>>;
     currSubrID: string | null;
@@ -272,9 +269,6 @@ function SatelliteRegionNode({
     const texture = useBlueMarble();
     const outlinePoints = useMemo(() => greatCircleOutline(region.outline), [region]);
     const uv = useMemo(() => fillUVs(region.positions), [region]);
-    // idle → every active region's outline; hover or a selection → only the hovered region's;
-    // the selected region itself never shows an outline (its bright fill marks it instead).
-    const showOutline = selected ? false : (someSelected || anyHovered) ? hovered : true;
     return (
         <group>
             <mesh
@@ -301,21 +295,21 @@ function SatelliteRegionNode({
                     <bufferAttribute attach="attributes-position" args={[region.positions, 3]} />
                     <bufferAttribute attach="attributes-uv" args={[uv, 2]} />
                 </bufferGeometry>
-                {/* selected → full-brightness satellite fill; otherwise an invisible hit
-                    target. depthTest off so the coarse fill can't z-fight the satellite
-                    sphere (blotches). */}
+                {/* selected → full-brightness satellite fill; hovered → light translucent
+                    wash; otherwise an invisible hit target. depthTest off while visible so
+                    the coarse fill can't z-fight the satellite sphere (blotches). Keyed
+                    because adding/removing a map needs a fresh material. */}
                 <meshBasicMaterial
-                    map={texture}
+                    key={selected ? "selected" : "plain"}
+                    map={selected ? texture : null}
                     transparent
-                    opacity={selected ? 1 : 0}
+                    opacity={selected ? 1 : hovered ? HOVER_FILL_OPACITY : 0}
                     side={THREE.FrontSide}
                     depthWrite={false}
-                    depthTest={!selected}
+                    depthTest={!selected && !hovered}
                 />
             </mesh>
-            {showOutline && (
-                <Line points={outlinePoints} color="rgb(160,160,160)" lineWidth={LINE_WIDTH} transparent opacity={1} renderOrder={4} scale={OUTLINE_SCALE} segments />
-            )}
+            <Line points={outlinePoints} color="rgb(160,160,160)" lineWidth={LINE_WIDTH} transparent opacity={1} renderOrder={4} scale={OUTLINE_SCALE} segments />
         </group>
     );
 }
@@ -491,7 +485,6 @@ function ContourGlobeScene({ mapID, mapMode, currSubrID, setCurrSubrID, hovered,
     });
 
     const someSelected = currSubrID !== null;
-    const anyHovered = hovered !== null;
 
     return (
         <>
@@ -507,8 +500,6 @@ function ContourGlobeScene({ mapID, mapMode, currSubrID, setCurrSubrID, hovered,
                             region={region}
                             selected={currSubrID === region.id}
                             hovered={hovered === region.id}
-                            anyHovered={anyHovered}
-                            someSelected={someSelected}
                             setCurrSubrID={setCurrSubrID}
                             setHovered={setHovered}
                             currSubrID={currSubrID}
