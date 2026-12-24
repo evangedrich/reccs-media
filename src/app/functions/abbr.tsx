@@ -20,7 +20,7 @@ export const parseHtmlWithAbbr = (
             const content = extractText(node.children ?? []);
             return (
                 <abbr
-                    title={title}
+                    title={title.replace(/――/g, '—').replace(/\*/g, '"')}
                     style={{ cursor: 'help' }}
                     onClick={() => onAbbrClick(title, content)}
                     className="active:opacity-80"
@@ -31,6 +31,10 @@ export const parseHtmlWithAbbr = (
         }
     },
 });
+
+// Renders an abbr definition for the popup box, italicizing any *text between asterisks*.
+export const abbrDefText = (txt: string) =>
+    txt.split(/\*([^*]+)\*/).map((part, i) => i % 2 ? <i key={i}>{part}</i> : part);
 
 export const parseWithAbbr = (
     txt: string,

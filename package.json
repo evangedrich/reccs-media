@@ -11,6 +11,7 @@
 		"sync:images": "tsx scripts/sync-images.ts",
 		"revalidate": "tsx scripts/revalidate.ts",
 		"subset-fonts": "tsx scripts/subset-fonts.ts",
+		"font:avoiuli": "python3 scripts/avoiuli.py",
 		"check-fonts": "tsx scripts/check-core-coverage.ts",
 		"update-map": "python3 scripts/update-region-polygons.py",
 		"deploy": "pnpm sync --skip-revalidate && pnpm subset-fonts && opennextjs-cloudflare build && pnpm check-fonts && opennextjs-cloudflare deploy && pnpm revalidate",

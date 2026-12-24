@@ -116,6 +116,20 @@ export const notoBalinese = localFont({
   ],
   variable: '--font-noto-balinese', display: 'swap', preload: false, adjustFontFallback: false,
 });
+export const notoBengali = localFont({
+  src: [
+    { path: './noto/Bengali/subset/NotoSansBengali-600.woff2', weight: '600', style: 'normal' },
+    { path: './noto/Bengali/subset/NotoSansBengali-900.woff2', weight: '900', style: 'normal' },
+  ],
+  variable: '--font-noto-bengali', display: 'swap', preload: false, adjustFontFallback: false,
+});
+export const notoCherokee = localFont({
+  src: [
+    { path: './noto/Cherokee/subset/NotoSansCherokee-600.woff2', weight: '600', style: 'normal' },
+    { path: './noto/Cherokee/subset/NotoSansCherokee-900.woff2', weight: '900', style: 'normal' },
+  ],
+  variable: '--font-noto-cherokee', display: 'swap', preload: false, adjustFontFallback: false,
+});
 // Korean. Its sources are pre-pinned statics rather than subset-fonts.ts `instances` —
 // see the note on noto/Korean there for why.
 export const notoKorean = localFont({
@@ -124,6 +138,16 @@ export const notoKorean = localFont({
     { path: './noto/Korean/subset/NotoSansKorean-900.woff2', weight: '900', style: 'normal' },
   ],
   variable: '--font-noto-korean', display: 'swap', preload: false, adjustFontFallback: false,
+});
+
+// Mongolian: Noto's only weight is Regular, so titles are synthetic bold. Self-hosted less
+// for the letters (most systems have some Mongolian font) than for the joiners between
+// them: U+180E and U+202F only shape as narrow gaps inside a Mongolian font's run, and
+// without one first in the stack JuliaMono claimed U+202F as a full monospace cell.
+export const notoMongolian = localFont({
+  src: './noto/Mongolian/subset/NotoSansMongolian.woff2',
+  weight: '400', style: 'normal',
+  variable: '--font-noto-mongolian', display: 'swap', preload: false, adjustFontFallback: false,
 });
 
 // Tibetan: MiSans Tibetan, whose wght axis runs on the foundry's own scale (Semibold 520,
@@ -155,12 +179,13 @@ export const ingeoTifinagh = localFont({
 
 // Avoiuli (Pentecost, Vanuatu): not yet in Unicode, so the font draws it at U+E800-E82F
 // AND from plain Latin letters/digits. checkFont() applies it to romanized text for the
-// languages listed in LATIN_SCRIPT_FONTS (functions/text.ts). Its strokes run light, so
-// there is only its Black: font-semibold matches this 900 face too, so cards and entry
-// headers share one file and clicking through fetches nothing new.
+// languages listed in LATIN_SCRIPT_FONTS (functions/text.ts). Install a new build of the
+// font with `pnpm font:avoiuli <path.ttf>`.
 export const avoiuli = localFont({
-  src: './Avoiuli/subset/Avoiuli-900.woff2',
-  weight: '900', style: 'normal',
+  src: [
+    { path: './Avoiuli/subset/Avoiuli-600.woff2', weight: '600', style: 'normal' },
+    { path: './Avoiuli/subset/Avoiuli-900.woff2', weight: '900', style: 'normal' },
+  ],
   variable: '--font-avoiuli', display: 'swap', preload: false, adjustFontFallback: false,
 });
 

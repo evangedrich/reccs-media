@@ -46,7 +46,10 @@ export const checkFont = (str: string, language?: string): string => {
         : (/\p{Script=Thai}/u.test(str)) ? "font-thai"
         : (/\p{Script=Khmer}/u.test(str)) ? "font-khmer"
         : (/\p{Script=Balinese}/u.test(str)) ? "font-balinese"
+        : (/\p{Script=Bengali}/u.test(str)) ? "font-bengali"
+        : (/\p{Script=Cherokee}/u.test(str)) ? "font-cherokee"
         : (/\p{Script=Hangul}/u.test(str)) ? "font-korean"
+        : (/\p{Script=Mongolian}/u.test(str)) ? "font-mongolian"
         : "";
     return fontClass;
 };

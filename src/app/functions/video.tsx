@@ -207,8 +207,12 @@ export function PrepVideo({ vid }: { vid: string | string[] }) {
         };
     }, [urls.length]);
 
+    // Embeds are keyed by URL. Switching tabs (media/trailer/excerpt) re-renders this same
+    // component, and without a key React would keep the iframe and just change its src —
+    // a push navigation, the same Back-button trap stopPending() avoids. A newly mounted
+    // iframe's first load adds no history entry.
     if (urls.length === 1) {
-        return <div className="w-full aspect-video border-2 bg-[var(--color-mid)] rounded-2xl overflow-hidden">{getEmbed(urls[0])}</div>;
+        return <div key={urls[0]} className="w-full aspect-video border-2 bg-[var(--color-mid)] rounded-2xl overflow-hidden">{getEmbed(urls[0])}</div>;
     }
 
     return (
@@ -220,7 +224,7 @@ export function PrepVideo({ vid }: { vid: string | string[] }) {
             >
                 {urls.map((url, i) => (
                     <div
-                        key={`vid${i}`}
+                        key={`${i}:${url}`}
                         className="flex-shrink-0 w-full aspect-video snap-start"
                     >
                         {getEmbed(url)}

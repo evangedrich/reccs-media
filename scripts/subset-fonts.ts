@@ -114,10 +114,9 @@ const FONT_FAMILIES: FontFamily[] = [
   },
   // Avoiuli (Pentecost, Vanuatu), not in Unicode: its glyphs sit at U+E800-E82F and are
   // also mapped from A-Z/a-z/0-9, so romanized text renders in the script (see checkFont).
-  // Its strokes run light, so titles use only its Black: one 900 face, which CSS also
-  // matches for font-semibold. Avoiuli.woff2 is the source .ttf with its STAT stripped and
-  // an n+g -> ŋ ligature (ccmp/liga) added, so data can spell it "ng" (ZWNJ breaks it).
-  { dir: "Avoiuli", instances: { "900": 900 } },
+  // Its axis is on the CSS scale. Avoiuli.woff2 is the source .ttf with its STAT stripped
+  // and an n+g -> ŋ ligature added (ZWNJ breaks it), made by `pnpm font:avoiuli`.
+  { dir: "Avoiuli", instances: { "600": 600, "900": 900 } },
   // The per-script Noto fonts, self-hosted rather than pulled through next/font/google.
   // Served whole they were the single worst thing on the site's critical path: 50-190 KB
   // apiece to draw the handful of glyphs in one card title, fetched only once the browser
@@ -144,6 +143,8 @@ const FONT_FAMILIES: FontFamily[] = [
   { dir: "noto/Thai", instances: { "600": 600, "900": 900 } },
   { dir: "noto/Khmer", instances: { "600": 600, "900": 900 } },
   { dir: "noto/Balinese", instances: { "600": 600, "700": 700 } },   // Google draws nothing heavier
+  { dir: "noto/Bengali", instances: { "600": 600, "900": 900 } },
+  { dir: "noto/Cherokee", instances: { "600": 600, "900": 900 } },
   // Korean is the exception in two ways, both forced by Noto Sans KR's size (10 MB, ~11k
   // Hangul syllables):
   //   - Its sources are two already-pinned STATICS rather than a range-limited variable
@@ -156,6 +157,14 @@ const FONT_FAMILIES: FontFamily[] = [
   //     it is 107 glyphs / 7 KB and renders pixel-identically. Excerpts use the full font
   //     in `full/`, which keeps everything.
   { dir: "noto/Korean", noLayoutClosure: true },
+  // Mongolian is a single static Regular (Noto draws no other weight); titles are synthetic
+  // bold. Its GSUB closure must stay: every letter takes a positional form, and U+180E and
+  // U+202F shape as narrow joiners only inside this font's run. The source's hhea/typo
+  // ascent/descent are rewritten to JuliaMono's (0.95/0.225 em; Noto's are 1.457/0.293):
+  // a line's height counts every inline box's font, so Noto's tall ascent pushed card titles
+  // down and entry-header columns sideways. ascent-override would do it in CSS but Safari
+  // lacks it. Re-apply this if NotoSansMongolian.woff2 is ever regenerated.
+  { dir: "noto/Mongolian" },
 ];
 
 // Scan EVERY .ts/.tsx under src/app (not a hardcoded file list): reading raw file
@@ -448,12 +457,12 @@ ${srcFull}
 // italics are always synthesized.
 const FULL_INSTANCES: { dir: string; src: string; weights: Record<string, number> }[] = [
   ...["Malayalam", "Canadian", "Arabic", "Tamil", "Telugu", "Ethiopic", "Devanagari", "Bamum",
-    "Thai", "Khmer", "Balinese"].map((s) => ({
+    "Thai", "Khmer", "Balinese", "Bengali", "Cherokee"].map((s) => ({
     dir: `noto/${s}`, src: `NotoSans${s}.woff2`, weights: { "700": 700 },
   })),
   { dir: "Ingeo", src: "Ingeo.woff2", weights: { "400": 90, "700": 135 } },            // Regular, Bold
   { dir: "MiSansTibetan", src: "MiSansTibetan.woff2", weights: { "400": 330, "700": 630 } }, // Regular, Bold
-  { dir: "Avoiuli", src: "Avoiuli.woff2", weights: { "400": 600, "700": 900 } }, // SemiBold, Black
+  { dir: "Avoiuli", src: "Avoiuli.woff2", weights: { "400": 400, "700": 700 } },
 ];
 
 // Every codepoint in Unicode planes 0-2. hb-subset keeps only what the font actually maps

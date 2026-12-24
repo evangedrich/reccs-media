@@ -20,8 +20,13 @@ const checkAuthor = ( query: string, entry: ReccSearch ) => {
 };
 const getGrouping = (entries: ReccSearch[], grouping: keyof Recc["group"]) => {
     // Define the exceptions for quick lookup
-    const euweExceptions = new Set(["English", "French", "Spanish", "German", "France", "USA"]);
-    const eueaExceptions = new Set(["Russian"]);
+    const exceptions: Record<string, string> = Object.fromEntries(Object.entries({
+        EUWE: ["English", "French", "Spanish", "German", "France", "USA"],
+        EUEA: ["Russian"],
+        ASWE: ["Arabic"],
+        AFEA: ["Swahili"],
+        OCMR: ["Taiwan","Bali, ID"],
+    }).flatMap(([region, items]) => items.map(item => [item, region])));
     // Step 1: Accumulate items into Sets, grouped by prefix or the "EUWE"/"EUEA" exception
     const groupedSets = entries.reduce((acc, entry) => {
         const prefix = entry.id.substring(0, 4);
@@ -30,7 +35,7 @@ const getGrouping = (entries: ReccSearch[], grouping: keyof Recc["group"]) => {
 
         items?.forEach(item => {
             // Check if the item matches our exceptions; if so, route it to "EUWE" or "EUEA"
-            const targetKey = euweExceptions.has(item) ? "EUWE" : eueaExceptions.has(item) ? "EUEA" : prefix;
+            const targetKey = exceptions[item] ?? prefix;
             // Initialize a new Set for this target key if it doesn't exist yet
             if (!acc[targetKey]) {
                 acc[targetKey] = new Set<string>();
