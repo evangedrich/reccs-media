@@ -7,7 +7,7 @@ import Share from "./share"
 import { getCitations } from "../functions/citations";
 import { getTitle, checkFont, isMongol, mongolExcerpt } from "../functions/text";
 import { PrepVideo, PrepWatch } from "../functions/video";
-import { parseWithAbbr, parseHtmlWithAbbr } from "../functions/abbr";
+import { parseWithAbbr, parseHtmlWithAbbr, abbrDefText } from "../functions/abbr";
 
 const allTabs: { id: string, keys: string[] }[] = [
     { id: "info", keys: ["info"] },
@@ -29,6 +29,7 @@ const excerptLangLabels: Record<string, string> = {
     "Yoem Noki": "Yaqui",
     "Sadhukkari": "Hindi",
     "Northern Thai": "Thai",
+    "Akabo": "Andamanese",
 };
 
 // The small all-caps option row atop a tab (citation formats, excerpt language). Shared so
@@ -51,7 +52,7 @@ export default function MediaContent({ entry }: { entry: any }) {
     // Same script detection as the entry title; inside `excerpt-scope` the class resolves
     // to the whole (unsubset) font rather than the title subset — see fonts/fontsFull.ts.
     // "" means Latin script, which the already-loaded body font draws: nothing to warm.
-    const origFont = hasOrig ? checkFont(entry.excerptOrig.join(" ")) : "";
+    const origFont = hasOrig ? checkFont(entry.excerptOrig.join(" "), entry.group?.language) : "";
     const origBold = hasOrig && /<(b|strong)>/.test(entry.excerptOrig.join(" "));
     // Traditional Mongolian is laid out as one field of vertical columns rather than as
     // paragraphs — see mongolExcerpt() in functions/text.ts.
@@ -141,7 +142,7 @@ export default function MediaContent({ entry }: { entry: any }) {
                 <div className="sticky left-0 top-0 w-full flex justify-end text-xs p-3 pb-1 flex items-center bg-[var(--color-back)] active:opacity-60" onClick={() => setAbbrOpen(false)}>CLOSE Ｘ</div>
                 <div className="p-6 pt-0 pb-30">
                     <h3 className="italic pb-2">{currAbbr[0]}:</h3>
-                    <p>{currAbbr[1]}</p>
+                    <p>{abbrDefText(currAbbr[1])}</p>
                 </div>
             </div>
             <div className={`max-sm:hidden ${abbrOpen ? "" : "hidden"} fixed bottom-0 right-0 text-[12px] z-20`}>
@@ -150,7 +151,7 @@ export default function MediaContent({ entry }: { entry: any }) {
                         <h3 className="py-1 px-2 italic">{currAbbr[0]}</h3>
                         <div className="p-1 cursor-pointer border-l-2 w-7 text-center hover:bg-[var(--color-mid)]" onClick={() => setAbbrOpen(false)}>Ｘ</div>
                     </div>
-                    <p className="px-2 pt-1 pb-3 min-w-30">{currAbbr[1]}</p>
+                    <p className="px-2 pt-1 pb-3 min-w-30">{abbrDefText(currAbbr[1])}</p>
                 </div>
             </div>
             {/* Original-script font warmer (see the effect above). Must be laid-out text —

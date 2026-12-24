@@ -65,6 +65,23 @@ export default function Geoscheme({ reccs }: { reccs: ReccLite[] }) {
     const entriesRef = useRef<HTMLDivElement>(null);
     const hoveredSubr = subregions.find(subr => subr.id===hovered)?.name;
 
+    // three.js + R3F + drei is ~305KB gzipped, and a mounted <Canvas> goes on rendering at
+    // 60fps even while `display:none` — so the globe is mounted only while it is the view
+    // actually on screen, never merely present in the DOM. Desktop's default (the 2D map)
+    // pays for neither. Which of the two is on screen is a media query, not a class: the
+    // pair swap at `sm` with showGlobe. Stays `null` until the effect runs, since the
+    // prerender can't know the viewport — the circle around it is server-rendered either
+    // way, so nothing shifts when the canvas arrives.
+    const [narrow,setNarrow] = useState<boolean|null>(null);
+    useEffect(() => {
+        const mq = window.matchMedia("(min-width: 40rem)");   // tailwind's `sm`
+        const apply = () => setNarrow(!mq.matches);
+        apply();
+        mq.addEventListener("change", apply);
+        return () => mq.removeEventListener("change", apply);
+    }, []);
+    const globeOnScreen = narrow !== null && (showGlobe ? !narrow : narrow);
+
     const entries = reccs.filter(itm => itm.id.startsWith(currSubr));
 
     return (
@@ -83,7 +100,7 @@ export default function Geoscheme({ reccs }: { reccs: ReccLite[] }) {
             <div className={`${showGlobe ? "max-sm:hidden" : "hidden max-sm:block max-sm:w-full max-sm:aspect-square"} p-4 border-b-2`}>
 				<div className="relative max-w-[450px] mx-auto">
                     <div className="relative border-2 rounded-full aspect-square w-full overflow-hidden">
-                        <Globe currSubr={currSubr} setCurrSubr={setCurrSubr} setHovered={setHovered} hovered={hovered} />
+                        {globeOnScreen ? <Globe currSubr={currSubr} setCurrSubr={setCurrSubr} setHovered={setHovered} hovered={hovered} /> : null}
                     </div>
                     <SubrInfoWindow currSubr={currSubr} setCurrSubr={setCurrSubr} hoveredSubr={hoveredSubr} />
                 </div>
@@ -112,7 +129,7 @@ export default function Geoscheme({ reccs }: { reccs: ReccLite[] }) {
                             <div className="absolute top-0 left-0 w-full h-full -z-10 flex items-center justify-center"><LoadingIcon /></div>
                         </div>
                         <h2 className="uppercase text-[0.55rem] leading-none mt-1 opacity-50 font-bold">{collections.find(coll => coll.id===entry.id.slice(4,7))?.shortName}</h2>
-                        <h1 className="text-xs font-semibold truncate mt-[-0.25rem] leading-[1.5rem] h-[1.75rem] mb-[-0.75rem]"><span className={`${checkFont(getTitle(entry))}`}>{getTitle(entry)}</span></h1>
+                        <h1 className="text-xs font-semibold truncate mt-[-0.25rem] leading-[1.5rem] h-[1.75rem] mb-[-0.75rem]"><span className={`${checkFont(getTitle(entry), entry.group?.language)}`}>{getTitle(entry)}</span></h1>
                     </Link>
                 ))}</div>
             </div>

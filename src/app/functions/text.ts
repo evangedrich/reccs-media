@@ -19,12 +19,21 @@ export const getByline = (selection: any): string | null => {
 export const isMongol = (str: string): boolean => {
     return /\p{Script=Mongolian}/u.test(str);
 };
+// Writing systems not (yet) in Unicode, by group.language. Their title.original and
+// excerptOrig are stored as the romanization, which reads fine anywhere else the data is
+// used, and drawn here by a font that maps Latin letters onto the script's glyphs.
+export const LATIN_SCRIPT_FONTS: Record<string, string> = {
+    Bislama: "font-avoiuli",
+};
 // Returns a stable utility class (defined in globals.css) that maps to the matching
 // script's CSS variable. Plain strings — no next/font hash — so the result is identical
 // on the server and client and is safe to compute anywhere, including Client Components.
-export const checkFont = (str: string): string => {
+// Pass `language` (group.language) only for text in the original language.
+export const checkFont = (str: string, language?: string): string => {
     const fontClass =
-        (/\p{Script=Malayalam}/u.test(str)) ? "font-malayalam"
+        (language && LATIN_SCRIPT_FONTS[language]) ? LATIN_SCRIPT_FONTS[language]
+        : (/[-]/u.test(str)) ? "font-avoiuli"
+        : (/\p{Script=Malayalam}/u.test(str)) ? "font-malayalam"
         : (/\p{Script=Tibetan}/u.test(str)) ? "font-tibetan"
         : (/\p{Script=Canadian_Aboriginal}/u.test(str)) ? "font-canadian"
         : (/\p{Script=Arabic}/u.test(str)) ? "font-arabic"
@@ -37,7 +46,10 @@ export const checkFont = (str: string): string => {
         : (/\p{Script=Thai}/u.test(str)) ? "font-thai"
         : (/\p{Script=Khmer}/u.test(str)) ? "font-khmer"
         : (/\p{Script=Balinese}/u.test(str)) ? "font-balinese"
+        : (/\p{Script=Bengali}/u.test(str)) ? "font-bengali"
+        : (/\p{Script=Cherokee}/u.test(str)) ? "font-cherokee"
         : (/\p{Script=Hangul}/u.test(str)) ? "font-korean"
+        : (/\p{Script=Mongolian}/u.test(str)) ? "font-mongolian"
         : "";
     return fontClass;
 };
@@ -82,7 +94,7 @@ const rightAlign = (txt: string): string => {
     return `<span style="display:block;text-align:right">${txt.slice(2).trimStart()}</span>`;
 };
 const doubleDash = (txt: string): string => {
-    return txt.replace(/—/g, "—⁠—");
+    return txt.replace(/—/g, "――");
 };
 const strip = (txt: string): string => {
     txt = txt.replace(/<\/?s>/g, "");                                                // (1) remove <s> and </s>, leaving the inner text untouched

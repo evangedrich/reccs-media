@@ -144,6 +144,25 @@ function classifyRings(rings: { px: P2[]; ll: P2[]; unit: V3[] }[]): ClassifiedR
     });
 }
 
+// The flat map cuts Chukotka and Wrangel Island (ASNO) at the antimeridian. Rejoin such
+// halves: where two rings share the cut edge (same two points, opposite directions),
+// splice one into the other so neither the outline nor the fill has a seam there.
+const SEAM_TOLERANCE = 0.02 * DEG;
+function joinSeams(rings: ClassifiedRing[]): void {
+    const same = (a: V3, b: V3) => Math.hypot(a[0] - b[0], a[1] - b[1], a[2] - b[2]) < SEAM_TOLERANCE;
+    const atCut = ([lon]: P2) => Math.abs(Math.abs(lon) - 180) < 0.02;
+    for (const a of rings) for (const b of rings) {
+        if (a === b) continue;
+        const i = a.unit.findIndex((u, k) => k + 1 < a.unit.length && atCut(a.ll[k]) && atCut(a.ll[k + 1])
+            && b.unit.some((v, j) => same(v, u) && same(b.unit.at(j - 1)!, a.unit[k + 1])));
+        if (i < 0) continue;
+        const j = b.unit.findIndex(v => same(v, a.unit[i]));
+        a.unit.splice(i, 2, ...b.unit.slice(j), ...b.unit.slice(0, j));
+        a.ll.splice(i, 2, ...b.ll.slice(j), ...b.ll.slice(0, j));
+        b.unit = []; b.ll = []; // emptied, not removed: holes refer to parents by index
+    }
+}
+
 function build(): ContourRegionMesh[] {
     return allContours.map(c => {
         const fill: number[] = [];
@@ -158,6 +177,7 @@ function build(): ContourRegionMesh[] {
                     return { px: ring, ll, unit: ll.map(([lon, lat]) => lonLatToUnit(lon, lat)) };
                 })
         );
+        joinSeams(rings);
 
         // Outlines + centroid over every ring (holes are stroked too, matching the flat map).
         for (const { unit } of rings) {

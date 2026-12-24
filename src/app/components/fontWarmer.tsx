@@ -40,7 +40,7 @@ export default function FontWarmer({ reccs }: { reccs: ReccLite[] }) {
         const seen: Record<string, string> = {};
         for (const itm of reccs) {
             const title = getTitle(itm);
-            const cls = checkFont(title);            // "" is the Latin/JuliaMono case
+            const cls = checkFont(title, itm.group?.language);            // "" is the Latin/JuliaMono case
             if (!(cls in seen)) seen[cls] = title;
         }
         return Object.entries(seen);
@@ -57,6 +57,13 @@ export default function FontWarmer({ reccs }: { reccs: ReccLite[] }) {
             ))}
             {/* the card's collection label is font-bold, a different JuliaMono face again */}
             <span className="text-[0.55rem] font-bold uppercase">Reccs</span>
+            {/* JuliaMono's full layer is no longer preloaded (fonts.ts): it is fetched only
+                when a character outside the core unicode-range is laid out, which for a
+                Latin-script title means the moment a subregion is picked. Warming it by
+                family rather than by glyph pulls the face whatever these samples contain —
+                at the two weights titles use, matching the per-script warming above. */}
+            <span className="font-julia-full text-xs font-semibold">Reccs</span>
+            <span className="font-julia-full text-xs font-black">Reccs</span>
         </div>
     );
 }

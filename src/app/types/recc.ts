@@ -42,6 +42,8 @@ export type ReccLite = {
   id: string;
   title: Recc["title"];
   meta?: Record<string, unknown>;
+  // only for LATIN_SCRIPT_FONTS languages, so checkFont() can tell (functions/text.ts)
+  group?: Pick<Recc["group"], "language">;
 };
 
 // ReccLite + the fields functions/search.ts matches on and filters group by.

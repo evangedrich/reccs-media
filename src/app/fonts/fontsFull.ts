@@ -102,6 +102,20 @@ export const notoBalineseFull = localFont({
   ],
   variable: '--font-noto-balinese-full', display: 'swap', preload: false, adjustFontFallback: false,
 });
+export const notoBengaliFull = localFont({
+  src: [
+    { path: './noto/Bengali/full/NotoSansBengali-400.woff2', weight: '400', style: 'normal' },
+    { path: './noto/Bengali/full/NotoSansBengali-700.woff2', weight: '700', style: 'normal' },
+  ],
+  variable: '--font-noto-bengali-full', display: 'swap', preload: false, adjustFontFallback: false,
+});
+export const notoCherokeeFull = localFont({
+  src: [
+    { path: './noto/Cherokee/full/NotoSansCherokee-400.woff2', weight: '400', style: 'normal' },
+    { path: './noto/Cherokee/full/NotoSansCherokee-700.woff2', weight: '700', style: 'normal' },
+  ],
+  variable: '--font-noto-cherokee-full', display: 'swap', preload: false, adjustFontFallback: false,
+});
 // Korean is by far the largest (643 KB) — every one of the 11,172 modern Hangul syllables,
 // since an excerpt can use any of them. Still click-gated like the rest. No 700 yet: the
 // in-repo Korean sources are pinned 600/900 statics, so bold Hangul is synthesized until
@@ -128,6 +142,19 @@ export const miSansTibetanFull = localFont({
   ],
   variable: '--font-misans-tibetan-full', display: 'swap', preload: false, adjustFontFallback: false,
 });
+// Mongolian's whole source file is the full face — it has only the one weight.
+export const notoMongolianFull = localFont({
+  src: './noto/Mongolian/NotoSansMongolian.woff2',
+  weight: '400', style: 'normal',
+  variable: '--font-noto-mongolian-full', display: 'swap', preload: false, adjustFontFallback: false,
+});
+export const avoiuliFull = localFont({
+  src: [
+    { path: './Avoiuli/full/Avoiuli-400.woff2', weight: '400', style: 'normal' },
+    { path: './Avoiuli/full/Avoiuli-700.woff2', weight: '700', style: 'normal' },
+  ],
+  variable: '--font-avoiuli-full', display: 'swap', preload: false, adjustFontFallback: false,
+});
 
 // Apply to the element wrapping excerpt text. Every script-font variable is rebound
 // to its whole-font counterpart, so the `.font-<script>` class checkFont() already returns
@@ -136,5 +163,5 @@ export const miSansTibetanFull = localFont({
 export const fullScriptFontVars = [
   notoMalayalamFull, notoCanadianFull, notoArabicFull, notoTamilFull, notoTeluguFull,
   notoEthiopicFull, notoDevanagariFull, notoBamumFull, notoThaiFull, notoKhmerFull,
-  notoBalineseFull, notoKoreanFull, ingeoTifinaghFull, miSansTibetanFull,
+  notoBalineseFull, notoBengaliFull, notoCherokeeFull, notoKoreanFull, ingeoTifinaghFull, miSansTibetanFull, notoMongolianFull, avoiuliFull,
 ].map((f) => f.variable).join(' ');

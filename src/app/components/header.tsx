@@ -58,6 +58,7 @@ export default function Header() {
                 </div>
                 <Link href="/" className={`${styles.title} ${syncopate.className} font-black text-3xl my-2 flex`}>
                     <span>R</span><span>E</span><span>C</span><span>C</span><span>S</span>
+                    {/* <span>R</span><span>E</span><span>A</span><span>L</span> <span>W</span><span>O</span><span>R</span><span>L</span><span>D</span><span>S</span> */}
                 </Link>
                 <button className={`text-4xl w-13 h-13 text-center leading-13 cursor-pointer ${showWidget ? "transform rotate-45" : ""} transition-[rotate] font-light hover:opacity-80 active:scale-90 select-none`} onClick={() => setShowWidget(!showWidget)}>＋</button>
             </div>
