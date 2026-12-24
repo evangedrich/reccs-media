@@ -211,6 +211,8 @@ function fillUVs(positions: Float32Array): Float32Array {
     for (let i = 0, j = 0; i < positions.length; i += 3, j += 2) {
         const lam = Math.atan2(-positions[i + 2], positions[i]);
         uv[j] = lam / (2 * Math.PI) + 0.5;
+        // keep a triangle crossing the antimeridian continuous (the texture repeats in u)
+        uv[j] += Math.round(uv[j - (j % 6)] - uv[j]);
         uv[j + 1] = 0.5 + Math.asin(Math.max(-1, Math.min(1, positions[i + 1]))) / Math.PI;
     }
     return uv;
